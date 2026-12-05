@@ -1,258 +1,258 @@
-# 2026-12-04 뉴스 요약
+# 2026-12-05 뉴스 요약
 
 ## 한국 (주요 뉴스)
 
-- **전국 법원장 회의 "재판 이유로 사법 독립 위협하는 탄핵 시도 반대"** — 한겨레 (2026-12-04T10:38:00.000Z)
-  전국 법원장들이 모여 최근 법관들에 대한 연이은 탄핵 추진 움직임에 대해 사법권 독립을 심각하게 침해하는 행위라며 단호한 반대 입장을 표명했습니다.
-  https://news.google.com/rss/articles/CBMickFVX3lxTE5sMDdkY0pPRzYwNE1JeE5ZaVFVQ1BuQzdRMldrUldPRHNjVWdqaWpYMmNIVi1uSE54WmdPaU5WQnUzSjhiZTNoRXZIcXV2NHVGWEJpakhtV3RWc1dBY0NrNks0d01yeFJzWGI5eW1oWDNmdw?oc=5
+- **트럼프 "미국 내 공장 안 지으면 최대 300% 관세" 한국 콕 집어 언급** — 경향신문 (2026-12-05T03:25:00.000Z)
+  도널드 트럼프 미국 대통령이 해외 대기업의 미국 내 투자 및 생산을 압박하며 한국을 포함한 주요국 기업에 높은 관세를 경고했습니다.
+  https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TNE12QXNaNlI4d2wxQzJhYzBjV0djX2tzZ3FtcjNlTllLbzhFRjZzTkNWaEZWUG44NEpyemlUVjhaeUJzQ0NmaV9Gd3dsY1RaZW1Fa2tudVpuUdIBX0FVX3lxTE9SaUlkVHNjM0JBQWlxS1JkYklXNTNuZzVJc3J0bUJqNkJCaFoxTmdsVUZ3eFRmRmp4OVB2QWFRNUsyUC1wektSQnlwdGhyR0RORC1uLTl0MktjZTloY1NV?oc=5
 
-- **이재명 대통령, 내란 특수본 격려 방문… "다시는 감히 내란 꿈꿀 수 없게 수사하라"** — MBC 뉴스 (2026-12-04T09:48:45.000Z)
-  이재명 대통령이 12·3 비상계엄 관련 내란 사건 특별수사본부를 직접 찾아 철저하고 엄정한 수사를 당부하고 수사관들을 격려했습니다.
-  https://news.google.com/rss/articles/CBMieEFVX3lxTE0tS1Q2RnhaQkNMWE9xMkw5dWkzbmQ5QUhob3YxQXJDbm1aZERsb3BkR0JfQjhNRUR4bDZvbWI4ZFA4MThTeldnd1l2emppeXJRV3dVVVliNmpBX1JCbkRuN3ZhN0VsSXJGTDA5aDVTV1ppbzJ2WkloY9IBeEFVX3lxTE1vak5tSF9SRndUbG1LNjJLT09LOXdLd0xkYl85UlNVQnNLZHNMUWZBRlFZbE9tXzJVX1pacEpucVQwUXJFV040T0MwZHNIZmNhXy0zX2tCbWRZZWd5dFJDTkJUamdhQkJtSWJYMDVwc3QtZjNSdkNybQ?oc=5
+- **이 대통령 "사익 좇는 극단적 선동 정치 연합 심각한 우려"** — 한겨레 (2026-12-05T05:14:00.000Z)
+  이재명 대통령이 극좌 및 극우 세력의 정치적 선동과 사적 이익 연합이 국가 공동체 가치를 훼손하고 있다며 경고 메시지를 냈습니다.
+  https://news.google.com/rss/articles/CBMia0FVX3lxTFBCdE9JXzBtMWRFOWU1RnNISVgxVU9lNUtXX294Yi1oRzByZTNiUF9nWURCQ2lJcndYSDNRcmJ2bURacFZWS0IyeGc0blEzVnhTbGJqMmdIYVRmRkNCd2FNdGpjeFlkWlhEUWZF?oc=5
 
-- **12월 첫 주말 전국에 장대비… 강원·제주 산지 최대 120㎜ 이상 쏟아져** — 한겨레 (2026-12-04T11:13:00.000Z)
-  겨울철답지 않게 전국적으로 강풍을 동반한 많은 비가 내릴 것으로 예보되어 시설물 관리와 안전에 각별한 주의가 요구됩니다.
-  https://news.google.com/rss/articles/CBMickFVX3lxTFBhMjNqUWhiWEY1dXlYMW4wWURQTlRqcWlQUFRISklGNk52aU9sQ2QxdHpiRWwwWDZ0YXVtWVM4eW9nbU96VF8zR09laVV3S2M1ckZ6aTRpcHoxa0hwR0N5ck1aU2VRUGlQbFJMLTJxVHMtdw?oc=5
+- **거제 캠핑장서 SUV 차량이 어린이 들이받아 1명 사망 사고** — MBC 뉴스 (2026-12-05T05:54:18.000Z)
+  경남 거제시의 한 캠핑장 비탈길에서 굴러 내린 SUV 차량이 아동들을 덮쳐 1명이 숨지는 안타까운 사고가 발생했습니다.
+  https://news.google.com/rss/articles/CBMid0FVX3lxTFBReng4NHFKbXVGS3JLT2JxM2xfeHE5eHN4MjBVRWd3Y2huM1U0bEJFYUVqTHRlSmIxNHViTEdIMUROSFVLRkQwMHpZWjk5N1Zma3hVb2Y4YkoyNGtiQzc3UllMUVBuSTVtQXZjeEFoaENGTnlHZjBN0gF3QVVfeXFMUEx6TWpQVGRySWJsQ29ETE9HMTBzeFQydjR2TlEzMmRpUFc5Y0ZnTGtMZlZmUEFHQTdIdHNCd1FMSU9aZTd0eXZqaHI4Szg2SktUTlRrV3lMSDhxX1B3RkFIanB5T2FFemVKWkFhcnkxeXhHcjF2T28?oc=5
 
-- **세종시 중학교 흉기 난동 피의자 35세 김건학 신상 공개** — 조선일보 (2026-12-04T09:23:18.000Z)
-  세종시의 한 중학교에서 흉기를 휘둘러 인명 피해를 낸 피의자의 이름과 나이가 범행의 중대성을 감안해 전격 공개되었습니다.
-  https://news.google.com/rss/articles/CBMilgFBVV95cUxQZVBwX1VfMzMtSWdDMUFNWDRiMG1BN0VPdl81YTNLMzNST0xkOFE4N2NzbGJMU3ZmMExtZjJVNFJvYVBXM3V4aHFUbWFmOTdVOENSLTRocnlMTGk1RHp4NHRpdUg0OHQ3OGNhLVlfY09Dem1manR6eW5hTTdLNWRMUU9OUUc3Vkc5bmt5YjlRZGlqekJnVkE?oc=5
+- **전국 강풍·호우 특보 확대… 태안·남해안 일대 강한 비바람** — 경향신문 (2026-12-05T05:49:00.000Z)
+  전국적으로 비가 내리는 가운데 충남 태안과 남해안, 제주 지역을 중심으로 강풍과 호우 특보가 발효되며 안전에 주의가 요구됩니다.
+  https://news.google.com/rss/articles/CBMiWkFVX3lxTE1nNUp2WUhiVWpKR2RxQ0RZUm12cmZsM1Z6TVBmVU9kbExNZVFMMmFYS3JITlpUWElJaXpPR2xXRjNoRnhyMk5NN29fSmc1dTlBekZqZkpjTndGQdIBX0FVX3lxTE1xbVVYQlZCU25YRV9QOWVzcUlEeHZiZkVBaTE3bDZ1WkFQbzd6MzB4dnE1dzdneUN1TmlSLTdaOTBNOHBLbmQxcjBfLXlRMlVzcm1oTzZRWGdKY0ZHWmZB?oc=5
 
-- **군 당국 "북한 신형 원자력 추진 잠수함, 외형 건조 마무리 단계"** — 한겨레 (2026-12-04T01:36:00.000Z)
-  북한이 건조 중인 신형 잠수함에 대해 군 당국이 원자력 추진 잠수함일 가능성을 처음으로 공식 인정하며 외형 완성이 임박했다고 분석했습니다.
-  https://news.google.com/rss/articles/CBMidEFVX3lxTE5Cb2JxaEdrZTVzaVhVZDFqV212V1NkNVp1dkRLY1FwU3BPSWkxa3htTnVrUk50Yl9QUV8xZDlSV2ZqazdlWmVIOUFXbXB1TXR4dFlOU3FnNXFuNFdmRlc0VWVSTllBNElWc0dSejRabkI0b3BT?oc=5
+- **전국법원장회의 "재판 독립 위협하는 부당한 법관 탄핵 반대"** — 조선일보 (2026-12-04T12:56:14.000Z)
+  전국 법원장들이 한자리에 모여 최근 정치권의 연이은 법관 탄핵 추진이 사법부 독립과 공정한 재판을 침해한다며 반대 입장을 분명히 했습니다.
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxPSVNNR0lqWWxKZTViNHFCOGQ3NlVHTDR5Mk1icTdYTi1fbjVCSS1SbFV1YUcxTk11ZDM4NFZlQl9QRUNQR0ZxemtDSWtoMlFMNHFQSGxpNlpfYVpfZUZodmdXNC1GTlcxZUJpSElhUGhDM2daVHVlb3BNV2hRVFc5bF9SNVkwbjQ?oc=5
 
-- **양자 컴퓨터 암호 해독 공포에 비트코인 13% 폭락** — 한겨레 (2026-12-04T06:23:00.000Z)
-  인공지능과 양자 기술 발전으로 기존 암호화 체계가 무력화될 수 있다는 우려가 퍼지면서 비트코인을 비롯한 가상자산 시세가 크게 하락했습니다.
-  https://news.google.com/rss/articles/CBMiggFBVV95cUxNbkdqMzlfM283eVl4OUlCZ25QZDZPUVc5MDUyU3E3OVlheDA0NWFwdlc1SkFXMWRyM2lDTkVCMGxMWUlMZlUxcHFobUF0VkVIMkR0Ylo5V2pkRnVQUGhJMHRGYkN1eldCdG1WNmZjdDJweldLX05tQlJwOGpKVmJxRFVB?oc=5
+- **한-메르코수르 무역협정 협상 5년 만에 전격 재개** — 뉴스핌 (2026-12-04T21:20:00.000Z)
+  한국과 남미공동시장(메르코수르) 간 무역협정 체결을 위한 공식 협상이 5년 만에 다시 열리며 거대 남미 시장 진출 기회가 열렸습니다.
+  https://news.google.com/rss/articles/CBMiXEFVX3lxTE5LUFk5X2ZKRXBnVXhRQkxvWE1hWjI2aGVsQldYOUY0cmtJMENZNlc3eU50UU9fNGxId1hkZzRHNGZuSWpHNE12eEc5bzNtdVV3c3FBd25xUXZ0MUk1?oc=5
 
-- **OECD, 한국 경제성장률 전망치 올해 3.8%·내년 3.1%로 상향** — MBC 뉴스 (2026-12-04T10:00:32.000Z)
-  경제협력개발기구(OECD)가 반도체 수출 호조 등을 반영해 한국의 금년 및 내년도 경제성장률 전망치를 이전보다 일괄 높쳐 잡았습니다.
-  https://news.google.com/rss/articles/CBMidEFVX3lxTE1DN0VFcnhXVFRDdFpJam1GSndjdzhUc2ZmenpZaWNkR1VGN3hpR2VTOXRHcjVJcjB6Z3hYdWhSUTRHc3IxU051R3BidURFbEVURFAweHlMRENsUFdnc3k5djE1bmVfeEVBWHR0TG9MNlhZZ2Q10gF0QVVfeXFMUE9rQnlCMFJFdEwwMjBFY3ZuSGc1TlNoQ2NnMjhKODRSTFJXc0hULTJJcnBleUp6UXRPel9MMFBIUWJ5MmtRcWZncEtwZHpiVnZHWWNrNTRmdmlLd0pMM1dwSU95ZmYxbHc2ajhFQmhpVDJqd3M?oc=5
+- **국내 언론사 4곳 웹사이트 악성 스크립트 감염… iOS 공격 노려** — 보안뉴스 (2026-12-05T04:12:45.000Z)
+  국내 주요 언론사 사이트들이 아이폰 구버전 사용자들을 노린 악성 해킹 스크립트에 감염된 정황이 포착되어 보안 당국이 조사에 나섰습니다.
+  https://news.google.com/rss/articles/CBMia0FVX3lxTE14QTZrUkdiQmVKX0VVeXh1elRMMzlPZXZ2RDZoeTZ5RXBRLWpXMHBIQlBGd1pxRGdSS1Q3dURVRlpfYTRGQVlFSEZ6TnN3M1NMLWhRbnVJMHJWVC11Sy1jeXA5dl9mdjlyNkFB?oc=5
 
-- **그룹 러블리즈 출신 진, 비연예인 예비신랑과 깜짝 결혼 발표** — 머니투데이 (2026-12-04T13:13:41.000Z)
-  걸그룹 러블리즈의 멤버 진(박명은)이 SNS를 통해 팬들에게 직접 결혼 소식을 전하며 새로운 출발을 알렸습니다.
-  https://news.google.com/rss/articles/CBMic0FVX3lxTE82R2o5aEpfOFBzbHVIUy1pTFpwTFJ3Z0FJdHZfeDA2MTRmbl9odDNGcGFITjdONENaaVlPR1RuOEU5SjdoNkNoZ2tWTGVjT0tOY19qVzNkbVBwakJpZmVWdVJtTHR1RlZWcGFTd1RfTUNWb03SAXhBVV95cUxOZGRqa1FqS0dlZ0ttSHAyNkV0TU93OEluRVlTXzN2aVc3ZmJjdXJpbjVGT2twLWdfME9FNEx1UGI4ZzZ3dmI0Z3NlM0d1Q3o3ZGxub2R6RVF3Zlcyems4SEJYVnlJc21LcWlRSEFmejNyUTRLejAza0U?oc=5
+- **배우 전도연, 크리틱스 초이스 어워즈 여우주연상 후보 선정** — 연합뉴스TV (2026-12-05T05:55:00.000Z)
+  배우 전도연이 영화 '가능한 사랑'으로 미국 크리틱스 초이스 시상식 여우주연상 후보에 오르며 한국 배우 최초 수상 여부에 관심이 쏠립니다.
+  https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB1WDdzOHdkSEJSZ1l2VFczV1NMVnkyRjVIbUpxY3ZVWnV1WUJaWGdPSDB4OHBWajdwa2p1QUctSzNtOFo3cG11LUJGejdVRW03NXJRUWpwQjBqVFg3ZXJuaW03b0kzUU0?oc=5
 
-- **파울루 벤투 전 한국 대표팀 감독, K리그 전북 현대 감독 부임 임박** — KBS 뉴스 (2026-12-04T12:53:00.000Z)
-  대한민국 축구 대표팀을 이끌었던 벤투 감독이 K리그1 전북 현대의 사령탑으로 한국 무대에 복귀할 것이라는 전망이 나왔습니다.
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTE91YlNScGhlekxXN0NOcWR6X3lmZWdjcGhlUWxjZ0V0TXFVb0YxczVGaGhwRjBWa1VuUTdCZE5TdWVNZU9nYUtWRjhiMVpGWUdZNk42b3NhNmR1b3lQeW0zb1dvZlE1Zw?oc=5
+- **FIFA·AFC 실사단 "대한축구협회장 선거, 자율성과 독립성 보장돼야"** — 머니투데이 (2026-12-05T06:01:43.000Z)
+  국제축구연맹과 아시아축구연맹 실사단이 방한하여 차기 대한축구협회장 선거가 외부의 부당한 개입 없이 독립적으로 치러져야 한다고 촉구했습니다.
+  https://news.google.com/rss/articles/CBMiakFVX3lxTE4xNWNXQ0JIMUFVdjdkNTYzbmJwMG9Iek1abURFUkFkTzhGNjE1MmxxRDgzZU5XNE03N19jZUNRVjZIV18wT19rUzVUT1Z1WW01RTBvOTd3T28xTnc5by1WaGFtcGg5MGJuU2fSAW9BVV95cUxOdTVlendrMUUzUG55cTUwMFJ4QjZjenlIdWNSS2wwWDF3c25SZWVnY05JZVZVcE5Xa1VKeUJ6VTRWRWRELThJZGJtRlZfMmptMlBwUlhUcjdia1poR1Q2YmRIWXllcnc1N05neXRKQlU?oc=5
 
-- **혈액 검사 단 한 번으로 알츠하이머 조기 진단하는 신기술 개발** — Chosunbiz (2026-12-04T02:50:00.000Z)
-  간편한 혈액 검사를 통해 치매 초기 단계를 정밀하게 진단할 수 있는 의료 기술이 발표되어 뇌 질환 치료에 전기가 마련될 것으로 기대됩니다.
-  https://news.google.com/rss/articles/CBMilwFBVV95cUxNWldkQ25hS1hmZDNjWGh0RHdzZ2VodDJtRHFmbUJSdFpFYVBQRmNER25ncTBGeEtRZG03UWdUZW5IRTlVTTg2aFJlUW9uclhuRnhtNXlkOHVyMlN4WThCaXgxbC1iUzNsaU9EU0lPd2lRNC1mZVVqZlJVSjliOE9xTGh5OGU2Z1llWXBGSE4wZzcwUV80N3U40gGrAUFVX3lxTE92ZzJOenFNZjRyY1hocnBzdk9hQUhFMmllbEVBMkk2STEyQS1oTTBqSTd3YlNaTFAxcXByMjQ0TFpNZklxaWpNYmV2YU9PcjRzdXIwZC1HelBZeDNSZS1BRDFOZ1NvVTRQMFNEZnRNeG1feW5qODJ6aWM0TGdvODRVV0lSSmhtWjJKOC03WkR2aEwxSmFNbG9fZkpLY3Y4S1oxOGp3ZmxUSWl5cw?oc=5
+- **전염력 강한 코로나19 새 변이 '페리조브' 북미서 확산** — JTBC (2026-12-05T07:14:00.000Z)
+  기존 변이보다 전염력이 한층 강해진 새로운 코로나19 변이 바이러스 '페리조브'가 북미 지역을 중심으로 빠르게 퍼지고 있습니다.
+  https://news.google.com/rss/articles/CBMiVEFVX3lxTFBIaGtfQkllTEM5SUJNWDlZUU9nZWZnOVVqOEExQkF6dlRDZ01Dd0hZVTRmNl9BOThCNmY3YXJpN05Hem9GVlRoNE5vNjRrRGFiSlhwUg?oc=5
 
 ## 별내 (지역 뉴스)
 
-- **법원, 서울 시내버스 기사 통상임금 기준 월 209시간 인정… 1인당 2776만 원 추가 지급 판결** — 한겨레 (2026-12-04T02:32:00.000Z)
-  서울 시내버스 기사들이 회사를 상대로 낸 통상임금 청구 소송에서 법원이 월 209시간을 통상임금 기준 근로시간으로 인정하며 기사 일인당 평균 2776만 원을 지급하라고 판결했습니다.
-  https://news.google.com/rss/articles/CBMickFVX3lxTE5EXzdxMS1ISHpPVFZLYXUzOW9neFJtOEVPb0ZkNHJOZHpUOFpRRUhwZDVBTmlnUE5YTWZZOTZtT2tzVjUtekVIMXNqQlBNUEM0am5FOTBSUjhSR1R3amZwLTljTGoyN2R0SUthVDNHVV9adw?oc=5
+- **서울서 만나는 제주의 달콤함...'2026 감귤데이'** — YTN (2026-12-05T06:29:00.000Z)
+  서울 도심에서 제주 감귤의 우수성을 알리고 시식 및 할인 판매를 진행하는 '2026 감귤데이' 행사가 열렸습니다.
+  https://news.google.com/rss/articles/CBMiXkFVX3lxTE5ybm8za29pRUlIM3Rpa3VPakhOZV9aMjlPZ2dvR2pRM3VCT1NRSFhFNDNveGFYcFBNZWR4ZXRjekkxV3c3blhsaXhtVzc0WmhhRnZ1cTQ2TkV4bFFablE?oc=5
 
-- **서울시, 고양신사선 등 3개 사업 제5차 국가철도망 계획 반영으로 서북부 교통 개선 추진** — 연합뉴스 (2026-12-04T06:51:03.000Z)
-  고양신사선 신설 및 2호선 김포 연장 등 서울 서북부 지역의 숙원 철도 사업들이 제5차 국가철도망 구축계획안에 대거 포함되어 대중교통 접근성이 크게 향상될 전망입니다.
-  https://news.google.com/rss/articles/CBMiW0FVX3lxTE9qME85ZnAxU0tXNFZENXZFOEpoTmFIaTU1THBQbm41MmNDN1VOampBMXc3UTUtRThwaGFtcF91TDNPSnZYNzRRVDRua2tDTFJrVV9KaGlUZm16Mk3SAWBBVV95cUxQRmNSYmlEWEdvcTBkaE5udWNWNTdlMjVaSEpxMi11NUFSU1lfOXlwRjJNczZMNG9nNFFxMTZvWFE2UE5OOGFGVmE1SnhSdVV6UzVtemU2Umg2eDBjeUpqX3A?oc=5
+- **‘인천~서울 30분대 연결’… 2035년까지 GTX-D·E 등 철도망 확충** — 조선일보 (2026-12-04T09:22:41.000Z)
+  수도권 주요 지역과 서울을 30분대로 연결하는 GTX-D 및 E 노선 신설을 포함한 대규모 철도망 확충 계획이 발표되었습니다.
+  https://news.google.com/rss/articles/CBMihgFBVV95cUxNX25hNmNyR2RZVmJpd1pJdlVDSGl1bFdxelJJQ3JNTkIzZzBLaERIdXY3SDhxdVZYMDBlSXdrMDIzX2JKZTg3WmVXU2NMcVB4SGlCeVk0LXpqN1UyTF9fLU5US0V2MEpjUXpuVmtOQ0N2dHBKcDRUZ2xWT0IzdEYxVXFPeXNfdw?oc=5
 
-- **서울 아파트 매매가격 1년 9개월 만에 상승세 정지** — 한겨레 (2026-12-03T14:44:00.000Z)
-  역대 최장기간 이어지던 서울 아파트값 상승세가 95주 만에 멈추어서며 보합 전환되었으나 본격적인 하락장으로 접어들지는 추이를 더 지켜봐야 한다는 분석이 나옵니다.
-  https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rWmZhS3lhRlFjLWkwWGhVN3FVMDlJRzdBYXFTeDN2c2FNU2hsZHN3alJWWnAtQVZLMWR0Q2RiZmdJb0lEY1lkZFpIQmZjbFNNVk9GemI5djZKN0dxZHljdlRrenVOTjlf?oc=5
+- **서울버스 통상임금 기준 209시간… 기존 노사합의 따라야** — 연합뉴스 (2026-12-05T06:10:44.000Z)
+  법원이 서울 시내버스 노동자들의 통상임금 산정 기준을 209시간으로 인정하며 기존 노사 합의안을 존중하는 판결을 내렸습니다.
+  https://news.google.com/rss/articles/CBMiW0FVX3lxTE11UTVlOHZkRnltZHVEanU1QkkwZXpaNk5HVmtlR0dnVWdzTUFQUnZOMV9KVHhBV1lpSlJRajZxTkUxOHpJSkxhRVJrLTBGcFVYR0dvMnlJVDdOX1XSAWBBVV95cUxOOUgzOFQwOTNheHJvdTJOY19LSUE3WWwzN1RsTkMtN242b2I1bFlvelluVHNjUDdVVHlYeVUxNmNtb0hmZzV2aVYyVmVGVEFubmhmeDVVRGV4TmRLM1NiWDQ?oc=5
 
-- **서울 방배동 5층 상가 건물 화재로 21명 옥상 대피** — 동아일보 (2026-12-04T04:58:00.000Z)
-  서울 서초구 방배동의 한 상가 건물에서 불이 나 옥상으로 대피했던 주민과 상인 등 21명이 구조되었으며 1명이 경상을 입었습니다.
-  https://news.google.com/rss/articles/CBMidkFVX3lxTE1fTy1mbWZycUFxcHp5Y3Z2NkFIRHFqV0xkY3djODhWR19VenIxYVl0ZFRSZFpnSm9Ua2I1ZmhndzNZR2Q5VGNISi0wbE93REdNdFY1Y2haQkpJUkUzR2pTYUctRFJRWlMzX0lkS0QyOFYwVGRJdEHSAWZBVV95cUxQMVJSUkI3QWRqNHd5WnQ3WGxIYXFfeUZnVnZkSlloMV9HYnVLY0N6ZVJEc0JYOTNubi1tUVFQVW5ZTEwxQUNLQTJUWk5CdjRMMWlJZWtoMGVWVm1wWloyTVRQclNvdkE?oc=5
+- **게이츠재단 서울사무소 개소… 백신·진단기기 국제조달 지원** — 전자신문 (2026-12-05T03:00:00.000Z)
+  빌 앤 멜린더 게이츠 재단이 서울에 사무소를 열고 한국의 바이오 혁신 기술을 활용해 저소득국의 보건 증진을 도울 예정입니다.
+  https://news.google.com/rss/articles/CBMiTkFVX3lxTE1Fc1JwNThVSWRiLWhvTTZObnBiX3l5NjU2dVFuSHh4eXRiTGdOSGFmVjdpa3B3a0FlbUJ6Zl9KelVpdkk1LUlXcFBmaF9Jdw?oc=5
 
-- **2026 서울빛초롱축제·광화문 마켓 12월 11일 동시 개막** — 뉴스인 (2026-12-04T01:24:42.000Z)
-  올겨울 청계천을 빛으로 물들일 서울빛초롱축제와 광화문광장 크리스마스 마켓이 12월 11일부터 화려하게 펼쳐집니다.
-  https://news.google.com/rss/articles/CBMia0FVX3lxTE1VemVpZ3Yya0xWLVhUVGVmNW50UHhGVVJ5VERKTnhyM213NFN2Zy1SOHBWRndXSTVFSHdqTVRvZ2lJRi1ZMURxQnFsWVVpMnBFaF9VYVRINHZ0NDlvMG5sRElNbVJCMWZ0dlJj?oc=5
-
-- **서울시 120다산콜, 청각·언어장애인 위한 24시간 수어상담 지원** — 서울특별시 (2026-12-04T06:12:44.000Z)
-  서울시가 약자와의 동행 일환으로 120다산콜센터의 수어 통역 상담 서비스를 24시간 체제로 연장해 장애인 이동권 및 생활 편의를 높입니다.
-  https://news.google.com/rss/articles/CBMiWEFVX3lxTE5TdXcwcFNxSFlXOTJjLWRfOGFjQVlvU2RKWUZhelhwaHgtN1o0VWlGeXVyUXFQSEpiTlBaQ3FFVjlfVTU0a2Q4VVFITTJYOG1MMkVrcmZUMV8?oc=5
-
-- **서울 도심 마라톤 대회, 교통 혼잡 민원 반영해 내년 8개로 대폭 축소** — KBS 뉴스 (2026-12-04T10:40:00.000Z)
-  주말 도심 교통 통제로 인한 시민들의 민원이 이어지자 서울시가 매년 14개가량 열리던 도심 마라톤 대회를 내년부터 8개로 대폭 줄이기로 했습니다.
-  https://news.google.com/rss/articles/CBMiZkFVX3lxTFBUeFJzbE0tLWJRQ0pQVnM2enZzdWNPSnR6UzdVVktkdEhMUkVLOVhzbGhzcFlxT2J1Y0tLaEV0XzA0Q2dlRGZpSDk2X3ZFRWlRTmVpc2ozd3hBcWJPZFU0SE54NU5LZw?oc=5
-
-- **서울 관악구서 처음 본 80대 노인 폭행한 20대 남성 현행범 체포** — 연합뉴스 (2026-12-04T11:22:51.000Z)
-  길가에서 아무런 이유 없이 처음 본 80대 어르신을 주먹으로 때려 다치게 한 20대 남성이 경찰에 덜미를 잡혔습니다.
+- **서울 관악구서 처음 보는 80대 노인 폭행한 20대 남성 체포** — 연합뉴스 (2026-12-04T11:22:51.000Z)
+  서울 관악구 일대에서 길 가던 80대 노인을 무차별 폭행한 20대 남성이 경찰에 덜미를 잡혔습니다.
   https://news.google.com/rss/articles/CBMiW0FVX3lxTE0xOWNGMldfWDZYOGg2ZkVNV1RZVlJ3RV9IVjFBOUpYaGs0b295QzFFTzVYSWFrVTRfbVhZcndQN2d1UWIweHZVeXlBRDUxb3lETFNGeHFOMjM1dXPSAWBBVV95cUxQYm1WREM2UUJZMDlrUl9FMFJzSFJsUFVwRnduUFZMZGJDdGUxX2VteWJBbXE0empKcjVMSEtVSmtQejRLVUhUZGZPU01OakxMVmNZNVc0TTJsYV9mT3gzVTY?oc=5
 
-- **문화역서울284, 기술과 예술이 어우러진 '미래 융합예술축제' 개최** — 서울특별시 (2026-12-04T01:41:00.000Z)
-  구 서울역사에서 첨단 미디어아트와 융합예술 작품을 만날 수 있는 이색 전시회가 개최되어 겨울밤 서울의 야경과 함께 관람객을 맞이합니다.
-  https://news.google.com/rss/articles/CBMiWEFVX3lxTE9qcWY1eDhXOTdIVWtnRHpVQlJFcmZSal8xVXowUWdLS1EwdWVxN1RDcTk5eGFENDFiZWJoTXpPbEF6VHdPX2FYU2ZZeE1fNlpnMGswZ3JVdFU?oc=5
+- **국립박물관 굿즈 브랜드 '뮷즈', 더현대 서울 팝업스토어 오픈** — 뉴시스 (2026-12-05T01:30:00.000Z)
+  국립박물관의 인기 문화상품 브랜드인 '뮷즈'가 더현대 서울에서 팝업스토어를 열고 다양한 전통 디자인 상품을 선보입니다.
+  https://news.google.com/rss/articles/CBMiYEFVX3lxTE4xWjhYTkxlT0tJR1d3eFhKeUF1MEhOMW9uQUhrdlFjbEFTamZSY2dfa09BS2tIRlpzdFRJTEpjeHJtVGZqYzV3akVMY0VGaloyenJHOVpNYkJrR1Z1Y01aedIBeEFVX3lxTE1rRzNxMEkybkJobjRIZlMyS0tLMUJjSVhaUnVPaTgzRFROMGpRaXVIMlFfNDFyekIxN2VaWTlMZG9PSFFoUC1yelNYZkpIMWQtRHVuSGhudmxuZUZ3NEVKc0xIWkdOSTVOTW8xOUpseUVjLVo3YXAybg?oc=5
 
-- **서울 봉제·패션 제조업, 차별화된 기술력으로 글로벌 시장 도전** — 국제뉴스 (2026-12-04T12:03:43.000Z)
-  서울 시내 패션 제조 집적지들이 장인들의 기술력과 현대적 디자인을 결합해 세계 런웨이 및 해외 시장 진출에 박차를 가하고 있습니다.
-  https://news.google.com/rss/articles/CBMibkFVX3lxTE95SlMyUW9zWVVRWnpMaGlCRURxcWM5VjJtdWU5WnRMT3pYQTdGakpvNURfeUxONW5vOThBTVhRVGJ2TkJHZGk3ajNFUU5sOWlJdW1DeEJ3WkpSYzI3bW1yLTRJdVUwZ1FOR3paSjJB?oc=5
+- **서울 아파트값 95주 만에 하락 전환… 송파·강남 하락세 주도** — 더구루 (2026-12-04T23:02:37.000Z)
+  대출 규제와 금리 부담 여파로 서울 아파트 매매가격이 95주 만에 하락세로 돌아서며 강남권 매물 하락 폭이 커졌습니다.
+  https://news.google.com/rss/articles/CBMiY0FVX3lxTE1OMjh1U1hKb0x3X0VuNUoxbjhHYnFTSFpiSTZEYWFEdHVBWXF3cUQtUTlxSU5oMW92LUd2Ykg0VFV4S1oxamQwcVFGbkpOcGpWbE9BT2FjWmRLRTdzSW9VY3NrWQ?oc=5
+
+- **서울 1·2인가구 비중 67% 도달… 4인가구 중심 도시정책 재점검** — 천지일보 (2026-12-05T07:10:59.000Z)
+  서울시 내 1인 및 2인 가구 비율이 전체의 67%에 달함에 따라 기존 4인 가구 기준의 도시 및 주거 정책 재검토가 추진됩니다.
+  https://news.google.com/rss/articles/CBMiakFVX3lxTE9VTmRaU1VtaTRydmxDQk9oOVBWZXBSSWFhRWdWMlpnUms2S2tfSElvd3lFTGxKbVFVTVdWY0FHQUlkeU1PQlBUaVdJV1FlQzVHS2YxTlZjSHktcVRObjNjZnI3VW1FV1RoNlE?oc=5
+
+- **서울시복지재단, 내년에도 고독사 예방 및 외로움 방지 사업 집중** — 조선일보 (2026-12-05T08:14:00.000Z)
+  서울시복지재단이 사회적 고립을 막기 위한 상담 서비스 '외로움안녕120'의 폭발적 반응에 힘입어 관련 사업을 확대할 방침입니다.
+  https://news.google.com/rss/articles/CBMigwFBVV95cUxQWm8yX3ZPZmVRQ2xrZkNxNkxyVEJSWGNDNGhBU3pIRURhTlVqcGpPZUVmSkU3eHJEcWN2ZzRUT3NEbThyQ0l2MENmeHF6cWhnVW9DUlZPN00wRi1VekNwRDRUczQxVkNIOGMzaEdjOTBrNENFTG84a3JOZm9zeFRCWTB2NA?oc=5
+
+- **서울식물원서 서울시향 현악 4중주 무료 공연 개최** — 비건뉴스 (2026-12-04T15:56:34.000Z)
+  서울식물원 온실과 로비에서 시민들을 위해 서울시립교향악단 현악 4중주의 따뜻한 겨울 음악회가 개최됩니다.
+  https://news.google.com/rss/articles/CBMiZkFVX3lxTE4xeWhtOXVSS2RWSV96dVAwVU5UVVhsdGtuT0JUOWtPVkhxN2tzaExrdjdqOG5LQWdXbkJsdDlmczJCTEw3ZHVXSU85aWw2RVphWmNhaU9idE5aQWNkWUdudzMtWVh3QQ?oc=5
 
 ## 프랑스 (주요 뉴스)
 
-- **프랑스 외교부, 조작된 정상 대화 록 유포 관련 주프랑스 러시아 대사대리 소환** — BFM (2026-12-04T07:47:39.000Z)
-  마크롱 대통령의 가짜 대화록을 명분 삼아 러시아가 자국 대사를 소환하자 프랑스 정부 역시 러시아 외교관을 불러 강력히 항의했습니다.
-  https://news.google.com/rss/articles/CBMilgJBVV95cUxOY3ZJQUc2c2hTbGRRVDU4RElObmZTNlgzSjRDT0pNQl9rVVVCMTJHVGEzV0otMzY2OXEyeFp0X1NZOG9WUkctYnpYNTNlakRwS1hSR1I1S3pNQ0wzVklLcF8yXzhLVTI0SWgyWkpQcUF4SUx0V3ltVFY4clFrREcyMVFJSVFyMmpLb2lpUHpzdmZ0Qi1RR2xxamF6MTQyQS1qXzRrWWxjcmZNYWVfUldnd0V0NjEyNmhlWHQ0aWE1RVJvZ0VaVjZrbkNkR0ZvSlZDQ1hyZ3p1S2ZEaldLSWtTcC0wMld4TUM2VWVSQnpDTVVWUVpPYXloZmdHWEl4UEszeVpjY2dGMHF4bFpWMDA0aGtZckR3dw?oc=5
+- **2027년 프랑스 대선 앞두고 멜랑숑과 글뤽스만 세 대결 가열** — Le Monde.fr (2026-12-05T05:00:32.000Z)
+  좌파 진영의 대선 주자로 꼽히는 장릑 멜랑숑과 라파엘 글뤽스만이 각각 대형 정치 집회를 열며 주도권 다툼을 본격화했습니다.
+  https://news.google.com/rss/articles/CBMi_AFBVV95cUxObjVBbV9oTjNZaG8tZlBiSGFkQzdsem1CN3JybWRQWjFBd2FmUTdRX2ROTThvU0NWQy1jSHpsNlloVnlfZEVWSW44NGo3Nk1idXJuZHEyTEE4SHZxVk04TDVSb3IyTm10T0hnekZ1bGVhSXNpSXI5ck8xeGNSNUNtRXBXOUtvQnRPYVZfcnRPVDdfOHB2ZlJKbTloZjlyaVpYWWx2dU52UVNGR0wtOWQxYTRzRjEzRVY1czdZdWpSRkVMT0FUZmtzU1hBeWlCQTlIem1ZQ3NMb1k2Qk1VRTRHbmNyNVV5bzg2SHZrMEpmeFJCTU9KbW9nTEtlMkk?oc=5
 
-- **다비드 리스나르 칸 시장, 프랑스 정계 차기 지도자 선호도 톱 3 등극** — Les Echos (2026-12-04T06:01:25.000Z)
-  여론조사 결과 우파 진영의 다비드 리스나르 시장이 뛰어난 행정 평가를 바탕으로 차기 대권 후보군 가운데 선두권으로 급상승했습니다.
-  https://news.google.com/rss/articles/CBMi_gFBVV95cUxNSVJhZ1Y0YTJPdmthaHdxdy1IQmxGRGJpYXRkdzBlU1Y4MzFwV1VvaG5iakRTYTBkd1hiZzBTZ3ExVXdGNnBteDBmSTQ1ZTljNm5KQ0drZWIyTmF1VWp3WEVxZlJxa0tSRmxWMFBzTk1naXcybk5RMjlIeDVpc0JqazRsTG5ka3E0eTlDcU5DSFhxbUxEOHdWWTNWWUcycTlzYS1LNm5IX01LRTBvWU1jVHdrTi1BWW5iUUMtcDdKaUtSeElWcUEwUl9CYVI1QjVlTERodzJ2MTRqQ0NGNjNGLTBWd1ItUTI2MFc5djEwVVJhS2NSTVExSW0yWkNuUQ?oc=5
+- **사르코지 전 대통령, 항소심 유죄 판결 후 첫 심경 발표** — Le HuffPost (2026-12-04T15:46:30.000Z)
+  항소심에서도 실형 판결을 받은 앙리 사르코지 전 프랑스 대통령이 판결 사흘 만에 억울함을 호소하며 상고하겠다는 뜻을 밝혔습니다.
+  https://news.google.com/rss/articles/CBMi1wFBVV95cUxNcDdLeGZwTUJRWUprV05SYkllcmg3YkJ1MzYxcDZsTUlmOUlqM05GOThuWHdMT2dOZUMyVEtGb3dzSThzVDBQUFNQU3MzNzZzVWFwclFaX0tNeGo5cllUenFIbDB0V1h5X0VuLUdrTWU3ZEdPZlBPQXJSRTZpRjlLaUh6aFoxUnVuWUx1SU5CNzAwUlpaSXdXSnhTS3pBNzJVejBGYjNrQXB6V29ZQ3BqTU9mU1hReWVOU0FxR2F5cFk3Z0s2U29ZeW8zTmZRMGk1S0w3Mm1BQQ?oc=5
 
-- **프랑스 텔레통 기부 생방송 시작… 희귀 난치병 희망 전해** — Le Parisien (2026-12-04T05:00:00.000Z)
-  근육병 등 희귀 질환 치료제 연구 기금 마련을 위한 프랑스 대표 자선 방송 '텔레통'이 전국적인 관심 속에 개막했습니다.
-  https://news.google.com/rss/articles/CBMioAJBVV95cUxNY1dGTWI0bmh3eW9YMnAzZjllTjRfS2k4SlRjb0hhd3ZSekxtYWVIaVBWX1pYMEJYa3Z5UDlnWDBqOFlHVGVFdU5xbkVXNTV1TDdOVVZFa0pZR0Iwak9fYjVxUjVpTEhJbDlFaWNnQ2dfZjlKT2xocjdqMjhjTDl3OUNLbl80dDVfMjEydG95X3lDUExxalZJTFZGM25ZU3h4eXFQdDFkdTNtZV9LdGprSGJaOThXS2lKYmRka0ZtdG1HZkVQcE5mc0p6RWkyMXFqeWVMdzdBMGV5VVZyNDVfcXhuSnRpTUlLRlhpNFFfNllXTW5pLTVuY09VX0xiVmltaWl2MzJ1RF9sbXEzank1RGxfU18yWnNaTEJBajVnYlM?oc=5
+- **클리시라가렌 시의원 자택 앞에서 무차별 폭행당해 입원** — BFM (2026-12-05T06:26:54.000Z)
+  프랑스 사회당 소속 줄리 마르티네즈 시의원이 집 앞에서 정체불명의 인물들에게 심각한 폭행을 당해 병원으로 이송되었습니다.
+  https://news.google.com/rss/articles/CBMilgJBVV95cUxQY0NQQVREdERyRjMzeTdORGZic3ZFTVM5U0dIS2dTdDR6d2hFVU9pdUdDZ05EYl9DRWU3LWlRTTN2eVB4ejFJZWE4eTdsWXhUbVZITFc5Tk1kM0JoSUthZnV6dkMxenlnQnF0Z1hwZnJ0Z1dDQjhVMXYwczlKZzJvTS1XNWxwZWtlX0Q4MWsyeVFaT1VVTXM1REJKRGxuRGVXZHVSVTFBbDVsQWpJellZa3hHeFJlWmJNN0c2enpINXJCVEl4NkVTS2JDYXpOYVMyaTRybFZ3S2dqNlc5QXdXNFp3T2NZdXotQTVYNmVHSmNwQ1k0T0tDcXVucUx5TFB3aFVjRHppdVI0LWZoVW92SDVxemdjUQ?oc=5
 
-- **프랑스 중앙은행, 비과세 저축계좌 '리브레 A' 예금 한도 변경 반대** — 20 Minutes (2026-12-04T08:59:00.000Z)
-  프랑스 중앙은행이 국민형 저축 상품인 리브레 A의 예금 한도를 조정하는 방안에 대해 금융 시장 안정성을 이유로 반대 입장을 분명히 했습니다.
-  https://news.google.com/rss/articles/CBMiswFBVV95cUxNVmZlMHJUMXhNM2h3V2tITkNWbU5Sa1ZneGtLSUMxcWM5UklEeWoySVg4MF96SEhvbm5QcGYzUE1SZjRxT28zRy0xSjJPUng4T1dxSHRPVWhxRUdwdFktUlpCaUUyMVZvMzduQUFRZEFwZGNCOG1jUmdLMGNob2hXcGdVc0JCbEhQa2ZqbXQtenR6NGxXR1V6a3hpRWY4em1yYVlfUGF4WG1wT3FrS1NBR01MVQ?oc=5
+- **가뭄과 폭염으로 프랑스 수생 생태계 및 하천 어종 대량 피해** — Le Monde.fr (2026-12-05T08:30:54.000Z)
+  지난여름 이어진 기록적인 폭염과 가뭄으로 프랑스 주요 하천의 수온이 상승하고 수량이 줄어 하천 생태계가 파괴되었습니다.
+  https://news.google.com/rss/articles/CBMi-AFBVV95cUxPT0Z5cFdyOGdRZms4eDF5RElQUEM4dHhsNGdoeThtaWFvTURKRkhvMlRycHo0R3F3TlpPaGpQdFY4SElTTmNLRFM1cURVSGxDUXJNVjJlaVZhUy10M043VHZpR2tBekJrYlRsR1VYaU5vMnBIZmF1NlU2RlR0SXZPTHBZa19jdHhyTzdUQnpraGtTQ0owOXFtalR5N2hJaHduVGVCdXJuQm9xRzJKZzV4cFpOQlpyTEtZQ3JkNWN0MUExeXAtdU1JQm5oQVVSNDBFNmhvRHBkZEFGSS1sR0NfNXJScURoSkN5RHFyM1hJbDRoVHVpUk1kTA?oc=5
 
-- **프랑스 아동위원회, 어린이용 AI 개인정보 침해 장난감 판매 중지 요청** — Selectra (2026-12-04T06:36:30.000Z)
-  인공지능 기능이 탑재된 장난감이 아동의 프라이버시를 침해할 수 있다며 당국이 조속한 제품 회수 및 판매 금지를 촉구했습니다.
-  https://news.google.com/rss/articles/CBMijAFBVV95cUxOcURIS3NIZWV3NWdUZHVvQ0dhRC1tdlpMMHVnTFVkMlBXTS0xVTd3MUh3ZHliaGpVRjhlTGhHdkhfc3M0SzcxYzI2anRNVzF1NzlILVg0ZWRDa3BwdFpyMGtLV2NXcTE4WUZUQ3VHZ0RNekpkUUpQZlVLenV1bDFCZjlKelBoZmJpc3E1LQ?oc=5
+- **프랑스·영국, 러시아 '유령 선단' 제재 위해 EU 회원국 설득** — Euronews (2026-12-05T07:42:06.000Z)
+  프랑스와 영국 정부가 러시아의 제재 회피용 유용 석유 수송선들을 차단하기 위해 유로존 차원의 신규 제재안 마련을 촉구했습니다.
+  https://news.google.com/rss/articles/CBMisAFBVV95cUxNV0ZqbUNndHlxblZZVDJqTE12N0d2VW11YnB2T0tnLVo3V01Tai1kbTJHMmI3ajJENTJ6WUY4SmNNSUZ3LUpicGVNOTh4VlY5aFJMQXVETGVRci00eWJ3UU5mNWM3bUtzZ2JsUFZXbmp1WmNuMXhiN0dXZW45Y291dmU5WlRFQnd1NFBOenFaVkhyOWFxOFdSS095Ull5OGd3aFdHYzBtQk11YkotVjFSRw?oc=5
 
-- **프랑스 국민가수 미셸 폴나레프, 새 앨범 발매 및 무대 은퇴 투어 발표** — Le Parisien (2026-12-04T07:02:00.000Z)
-  프랑스 음악계의 거장 미셸 폴나레프가 신보 소식과 함께 팬들과 마지막으로 호흡할 작별 공연 일정을 공개했습니다.
-  https://news.google.com/rss/articles/CBMirAJBVV95cUxOVUtMSHlnWC1TT2xOMFNSZWNhY0ZodWFqM0Y3UFdLcGJoOGpvckxnblF4Wk55NU96emVlY2JtbUVBVkFBNmx4X2dhWFpRdTBuWGN0TUtWaEtycG14YzNoaUFENmtFRHhJODZJOG9kN1EtVnhfWkpwSE5zZnlFTktlbzYzcEp0aHF2QlhBSFZHQUNDdW5jSzc0RVFRS1ZrbGdIZVJ2OHk2cG1sR01tX1Rlc3A2TUtZU3p2V1ZZcVUxbENJem9MZDhVNWdteHRHb2ZCbzhucTJOWnUtNjhnZmxDbjA2MHJ0NkRqdkNRNjdFVnhXcWk5dmFQaW9GNndPM0t4ckJjLWZMZnliMTBNZVNld1RRUnN2QW54NlN5TzFGUUVTXzNNMk9XUWVZeFI?oc=5
+- **프랑스 기업인협회, 정부의 태양광 지원 세제 혜택 축소안 반발** — Le Figaro (2026-12-04T21:33:23.000Z)
+  프랑스 최대 기업인단체 메데프가 내년도 예산안에 포함된 태양광 관련 세제 혜택 폐지 조치에 대해 대통령에게 반대 서한을 전달했습니다.
+  https://news.google.com/rss/articles/CBMigAJBVV95cUxOSDJFZS1FVzhhNUVvcXg4WU1xR2d6TVpWUzA4MEZjWTV6U0k0d1J2cVVhZzQ0dHMwYWhERHB4UTZIcWFoM3hld1RWNmY4bk1YeWtudlFGU2VKQVh5aFBjeGFkZUNINktHU3NiaE5rdFlaNm9DTm95ZWNzMHVNSzdrZ2tISEZKQ0dmRG5tN3QtbVRYcHN5VmZzVkxOQjZTU293Q0xQdXN6dE52SkxuTlAwSnRKNDRjTDV3aURUNU02NnJPbUlBdDVFdHdmX1YySFVCaXJZZ0lpekVQWFpSTHVRbEVpRnZPU09sZnNkSXZ5VVF1c1NRWU95U0tXTlpDNkN6?oc=5
 
-- **수영 스타 레옹 마르샹, 세계쇼트코스선수권 다관왕 도전** — Le Figaro (2026-12-04T12:14:21.000Z)
-  올림픽 영웅 레옹 마르샹이 숏코스 세계수영선수권대회에 출전해 세계 신기록과 계영 종목 추가 메달을 노립니다.
-  https://news.google.com/rss/articles/CBMikwJBVV95cUxObnN5MnlLUUMwemFjaHg0R2pJUlB4T2JMYjdCT0t5UXlROVBUbnE4djdTb2M3YklnalAteGU1YWIyWjlwNk4xN05IUnJ4NnRvekZCYnBTZG1qWUZxTHRjNVdOWkJkaWxGQTByZTUxcnRZZHlFMlBwY3c0dGlMT3cyb2hrTlR0ZzFMcXRIX2FOZERyQlpYR21LT0tnS01pQ29mYjNmT3ozSTRBUXltbG5FdFU0VjhRWk1NRzNzZmtjLTJkQWFNVV9jR3NPUTluanlEMzIwTWxsRHplT3BlR2Iwa1dNZUxuOFNTOFo2R0lxLTFwY1JFc1k1WWYySWdCN0ZiSmdGcy1VaExtaVhVMlJ0VGMtaw?oc=5
+- **유제품 거대기업 락탈리스, 프랑스 낙농가 원유 매입가 인상 발표** — franceinfo (2026-12-04T19:37:28.000Z)
+  세계적인 유제품 기업 락탈리스가 사료비 상승 등으로 어려움을 겪는 프랑스 축산 농가를 위해 원유 수매 가격을 인상하기로 합의했습니다.
+  https://news.google.com/rss/articles/CBMikgJBVV95cUxQSzR3ejNGUWswVFBRMlRTdDEwY1JkZWxHUlVJcEQ3c2NWQTVmUU9SaXlvdk0wRktHRFN3NkZ1UXFFbmtuMDljODkyMVlsNGl2UThNMjBNZE5mdjB6ZzR6S2RXTVNhUkRZLXdTY3JIVzhVNzc0MC1ncEVEcHJWYklTRWJzWVBVUTUycnZQSTJGenI2cW5GNTJjSW5CS3VwdnhYVzJtRTlKYjBReGhsakZ4ZlJ1b20yRC1JdjRKYVZKa0VQQmg5b2Zfa08tZXl5NmhQeTBNRlhiVjU5alBYZDRzWmlLMEJVenhGaTZmQmI1N0l5RmVKSENISXhyR3g5T2lEWE9wajdLaHhueWdHakpZNE1R?oc=5
 
-- **프랑스 하원, 녹색당 주도 유방암 예방·노예제 관련 3개 법안 가결** — Midi Libre (2026-12-03T14:51:00.000Z)
-  야당인 녹색당이 발의한 유방암 환자 지원 및 주거 안전 조치 강화 관련 법안들이 국민의회를 통과했습니다.
-  https://news.google.com/rss/articles/CBMikAJBVV95cUxOd05QSzAwNHIyc2xLdnVyRDUwb2FiQV9WYlc0ZVNTRVlIWnA5dmhjZENDdTRvbElhSDM4ZFZ1YzJMZzhLSXQxVTlvLUx3UkZCbG9pSVdBbVRpS2NPVXc5TkMxYVJBZGVKelZoWEtVQ0hlQ0VzVjdnaXpvYm1KTFozSlg5ZTZCb1FsVUF4dURZOUU4RTF2SHNrYXB2bmhrRlpuZlJ2elVWZ2xQcnV0bWJRRE5vNnpQVXJsc1NFamRvN2JiRVR5QWZhVUJzTVQzZjFUczFrZF9NV1FsbGtHN1hUa21JRFBRU0M4NUc0Wnc2VWg5aXh4elhjRmN6dkVrb2hFTzBsUWFrQXNrSmxrWlZtSg?oc=5
+- **프랑스 대표 자선 행사 '텔레통' 40주년에 장자크 골드만 참여** — Orange Actualités (2026-12-05T07:14:36.000Z)
+  희귀병 자선 기금 모금 행사 '텔레통' 40회를 맞아 국민가수 장자크 골드만이 특별 기증품을 내놓으며 참여를 독려했습니다.
+  https://news.google.com/rss/articles/CBMi7wFBVV95cUxOQXIzV3NCUmIwY2M0Y1RqbWdFSkhtaVBiVG5aQWVtMXpYaU9RczRvd1FWcmpNWXkta19xYWhmZTNtVUFrMnEyczdsVU5GRlJNYVFZdXVMRllUb0hrZ0JqVkdZcTB5WUY2TmU1dXI5QlZGM09LZjNSNkdvQ0d0N1FROWd1UXhyODgtc3pndl9NLWpORWtoS2RZZndQWF9reUhRYzdlZWFZNnJaZUZJUVZOOEE5dVduQ2lVMWt4RFNXd1pDWmM3WlBtSWVEc0NmdHFMeTZHY0JFQzdLVjN1bUNhcGUxSHdrZU5WSXJ3aGV3OA?oc=5
 
-- **프랑스 전역 계절성 독감 유행 급격히 확산** — La Chaîne Météo (2026-12-03T14:55:13.000Z)
-  겨울철에 접어들며 프랑스 전역에서 계절 독감 환자가 급증하고 있어 보건당국이 백신 접종과 개인위생 강화를 권고했습니다.
-  https://news.google.com/rss/articles/CBMixAFBVV95cUxQU3BsOGhCUjNocU1FdW51aC1wTjg2ai1XamE5YWU3NkVGcGktLTQtdHBFM3JmWS0yQUQ0MlNxa25yUmFtem9ucE50NlNNWXdNY3o0LVhGUkxwTmRBOEN6SUZTc0R6ZjFfUDZQYkhyNUFpakdmUllOYmpuTi1KdFBRWjlqMWl1TmdWbWhweVhSdzZVeW11OE5fMmFXaFZxTFlwbWVaLWJRc1VOc1pOcVRSSzdXZ2VKUHZuRlVQSS12MmNrREU4?oc=5
+- **프랑스 프로축구 리그 1 중계권 갈등 및 방송사 변경 논란** — RMC Sport (2026-12-05T06:33:22.000Z)
+  리그 1의 중계권료를 둘러싸고 자체 스트리밍 채널 운영의 실효성에 의문이 제기되며 디즈니 등 대형 플랫폼으로의 중계권 이전 주장이 나왔습니다.
+  https://news.google.com/rss/articles/CBMimgJBVV95cUxNSURKdGxReVVwWDZzeGVpNEI4TGFnb0QzX2RianJkdDhGZTdERGtXSGhQMkZwbFd6U0txLURDU2VrTU5hM05faG1HN0RzZ29pMThxUVc5aXlTQ194TFhRaEl3RFB0Z3Z5OHM4UDlVRjZzbEN1enBJUjY1TzZEV3ZlSHB5S05YNHJodjl5M1pfVVVYZlJLYWFxVEpLRVVkLTAyTjMxVm9HOWJOaWMxbFEzenJGRXVzYTZQV1g2N1k5T0JVckZIUEE1YUJwVkVrN3VWYm52NVlDZmtwTi1qcGtDc1pIVGJBb3JpNDZDcDVEcXJ2Vm1YYVlMMEViTjd6TVFCZ2FIaG8wTzNSMzZuY09FajVfanF3SlFhNEE?oc=5
 
-- **NATO 미군 사령관, 대러시아 방어선 구축 및 군사적 압박 강화** — La Croix (2026-12-04T05:15:10.000Z)
-  북아틀란틱조약기구(NATO) 소속 미군 고위 지휘관이 러시아의 안보 위협에 대응해 유럽 동부 전선 강화를 강조했습니다.
-  https://news.google.com/rss/articles/CBMiygFBVV95cUxQR282WW9WYlk0OWZ3VlpQamR2SzEyUFNPNnVocFhKR1h0WlpmUXJQWDh0SVhqbHpHTHd1QjItZkxUVzcwQWtjb3ZvbHFheEcyZ2J5eWkxbWpONmstSUdMVm9IOEUtakRuSUZfQ0R0TmJyckJrVFhzcEZDTDhsRWdLSTRHTl93SERUSG9XY250M1Q1WS0yRW1IcUVXZm56eC1wODdNWGJTX253QVZ4ZWp6eXJsU2Z0cDhtWmk1RzQ5bkhRbTJsalpXcjBR?oc=5
+- **겨울철 독감·코로나·모세기관지염 동시 유행 경고** — Le Parisien (2026-12-04T17:22:21.000Z)
+  프랑스 보건 당국이 성탄절 연휴를 앞두고 3대 호흡기 감염병이 동시에 확산함에 따라 병원 내 마스크 착용 의무화를 다시 권고했습니다.
+  https://news.google.com/rss/articles/CBMijgJBVV95cUxObHEtTHpEVHR3S1otQ3JqNUloNldxaGZHY2hnN3ViakszMHR5ZFRVMWpEcUFwdHN6Q0c2MWg0OWpQMGs1RElpOXlpLWxFaDlFdmJKV01KWGhrTkZ5TzVvNHpmdi1vYzhxbHFpb09sSHl0bjdqOFpVcW9ZRkZ1dXQ5YXVaZFFselZydUJBWDQzeFpDOUlWNFUwRi05Nk90QmVWeFNQOHR0WV82MnRNSkFFcmpKak9UbmpuTnlEcFcwdmNxbnBGeDl1WTJKNkRYRmhDZE1ZX1d0RlBXelVFYW9tTzBDN3pwckI0dnFTaHRQRjNIbFZOY1hreHcxMnF1eUllUlRrRURqX2FJTzhiWGc?oc=5
 
 ## 파리 (지역 뉴스)
 
-- **스웨덴 출신 환경·친팔레스타인 운동가 안드레아스 말름, 파리서 체포** — Le Parisien (2026-12-03T22:10:26.000Z)
-  소르본 대학교 강연을 위해 파리를 방문한 스웨덴 학자이자 환경 운동가인 안드레아스 말름이 경찰에 체포되어 정치권 및 학계의 반발을 사고 있습니다.
-  https://news.google.com/rss/articles/CBMi-gFBVV95cUxPX2JMcFlZU2x4allHbTVldXdsQm1namEydGtqX214NkRRbWJSdko5b0VfTG9rRVpQNHdxSnhJSng5NnFLMEJRcjc4TlFUaFNleDJEb1NYWWFNZ0Rna3lNSHJ4NFVJWENRdkE3bXZXelNsd2JqNTkzTHhhazY1UGtKcGNuSzVuNkFaX1h6MDdxS0JjZXFiT25heXBVRFZYV0NXVWtTTVBITHRTVzB2SFhncFM1XzdjQmVNZXR6blY1bFhYejY1SFlFbDZxY1cwODc5dmlkaWRpbnRvMEZFSk9xOHVCaHkzM2loc3VsUmdrbGlTSFBWS3VBU3VR?oc=5
+- **파리서 체포된 스웨덴 환경학자 안드레아스 말름, 국외 강제 이송** — Le Monde.fr (2026-12-04T21:46:17.000Z)
+  팔레스타인을 지지하고 급진적 환경 운동을 이끌던 스웨덴 학자 안드레아스 말름이 파리에서 체포되어 본국으로 추방되었습니다.
+  https://news.google.com/rss/articles/CBMijgJBVV95cUxOTTRBR3JxQVNVSmthT2lEODFIVDlBZDN2cURUSjNYZDhJOUszci14WXB3dTktUTFSOFZ1WnlmWlNPX21xY0lOZmJLWThqTkVOaTRfYjU0Z3R4Z0d5dkNBV3IySW1ocEJuS1ItSUxYcmFjUG53dk5BeGpVcG1mX3hXSXR4Q2RZNGNRUXdyZTVyYWhWN3FOTVVGOGtwbEg2RG1vUmcwcHpSSmxMSjJBUk9UVXV0YUZaZGJoTG40Wm1YZlJvLW90QlVSOUJQOTlPYUgyeUZfUlREUFdFQWkxdjlUcS1aZWpPYmNQUndlTEZ3N0tlREdGZkVHZWRlejZmLU9GdzUzVVdGN3NGR3gwa3c?oc=5
 
-- **파리 앵발리드에서 트랩 인종차별 테러 희생자 국립 추모식 엄수** — BFM (2026-12-04T12:35:55.000Z)
-  인종차별적 테러 사건으로 목숨을 잃은 희생자를 기리기 위한 정부 차원의 추모 행사가 파리 앵발리드에서 진행되었으며 훈장이 서훈되었습니다.
-  https://news.google.com/rss/articles/CBMi7wFBVV95cUxOYlRpdU1Ud2tpM1lLUnJVQXBpUWdEZHFzU2NvWWZIN0psbDJUTldaazNDWGdWWlBaWEV5dzB0TkFIOGU5RXRJNXFkaEhaZWxTMkp1d0swZGxzWmhnM0o0WlhuSWFoRExEQmx0S1RBb1Q1WVFGX1VNVjlHZXBPb216NVZiWlpYaDYzbW9GVk0zU05URHJJNDgydkgyemFMdDlEQ1FYcGhRVG5yYW5pZWZUeHVVLVp1MUstYmhfUThaRm5aX29na3NxZ0d4ODFwVkdIZ2ZPenpoVW5MLVhER2xhRjdLcUR2WFFtZGNQUV9Baw?oc=5
+- **PSG, 툴루즈 2-0 완파하며 리그 1 선두 독주** — Le Parisien (2026-12-04T21:54:02.000Z)
+  파리 생제르맹이 퇴장 악재 속에서도 툴루즈 원정에서 승리를 거두며 리그 1 10연승 행진을 이어갔습니다.
+  https://news.google.com/rss/articles/CBMi_wFBVV95cUxOV0haWU10c1RQam9SWWxFMUdKTldhN082MXNjX2F0UUhReWw3YzVOam5HSHpZNFNQcHAxTU9mOUhlRGk2WHVrSFl0enlsVFFyc1JvXzcwNGhEcC1ReFJkWVBIVElySHVEcktnTGdJQTZOd0tQWEpleFZaQkpFTXRiRXh3bmhFcVRRTEZJV2ZpS2pVNHJwVUlEM3lFcnNlNVdVSVZTQ1pwODA2RmdhRHNKQldyclVkcHpwNFdldXNKQTA4enVFbGZjbjBCRFZBQWpWaDNORWtQS1ViTVRHSGZvWktEYjVDRF96WWJGTmpEY2VRY1ZnMzl3VnBoSkhvbUU?oc=5
 
-- **13년간 허위 병가 내고 급여 챙긴 파리 법원 서기 재판행** — Le Parisien (2026-12-04T13:00:00.000Z)
-   무려 13년 동안 병가를 내고 사기 및 문서 위조 행각을 벌여온 파리 사법부 소속 서기가 결국 사법 심판대에 오르게 되었습니다.
-  https://news.google.com/rss/articles/CBMilAJBVV95cUxNbWg0SW5teTQ4SVdZUVRXUlV3VlNYM3VQUTh1OHJtY2I1NzFpVG14X2tTRmE3aTR3Q3lSMzd3dTdKeFl3TXd4QWpZZjN3V3ZxQ1R1VkhycWk5YXpoaFFJS1Ewd0ZqblAtTUstei1xcjdBVjJjZktFem9qSk1qYUlDaXA0V2JVbHRSMXZLR2NiM0hhLXR0WVNTV0RVQ1I0S3IzMFFoY2dsV21sZWZGQ3RJd0Z5dEJhTUJIM1g3dU9DWUgyaGdXV2lZS0x2S1ZfN3NJbEhFZVN4NmZfbi1HRDc2SDN2cUpLdnAwOE01cGNXazljOU5FRW5MVHllQ0JKeXl1ci1pa1o2cTlNdHA1VkVHbkl5X0U?oc=5
+- **인종차별 테러 희생자 추모 및 인종차별 반대 파리 행진 개최** — Le Monde.fr (2026-12-04T15:13:43.000Z)
+  최근 트랩 지역 인종차별 테러 희생자를 기리고 차별에 항의하기 위해 수많은 시민이 파리 도심에서 추모 행진을 벌였습니다.
+  https://news.google.com/rss/articles/CBMi4gJBVV95cUxOY1pJRW9WajNYeGVNTWFyS2lrR0FBTXdVTzFYdDhjM1NVTGxVX0s2UTBJQzNibWxkQUJOaFZ3ZWJlMEZBYkZ5UVRpZlpwSUUzSk9BQTBkTXEtcjZTVGlVa1R5Sy1xVHJUWktrWkdQbjRNbm1NN3BPaDdmQTh2ODFQZU9IcERrQXpRVUJWSlBrWlBUNzZwenAzUGdSc0FZQXRoYWZkcUVndDhGN2dITl9Ed1VFdHNhZ1dtMkctc2xRUmczSkFJTmdGRUVIbzNVVUUweG9jbWRkZ0ZvaGE3dzRFMGRrMEpWVldnX3JScG80REpLM0RDZzJucXZxVDZ5RG1hYlVuVHdmV1F3T00wQnpaT1kxVmNVUHBCU1Q0Q19naGp6QWFrSi1RaUNyWEk3Qmlwd3VHTldTdW9zWkRSWjhEY0hhQjZLOGdMYzZzOGliQS1vUFFpblpxa3FZYkZ6ckgtaVE?oc=5
 
-- **파리 바스켓볼, 바이에른 뮌헨 제치고 유로리그 8연승 질주** — L'Équipe (2026-12-03T21:17:31.000Z)
-  프랑스 프로농구 파리 바스켓볼 팀이 원정 경기에서 바이에른 뮌헨을 꺾고 유럽 최정상 클럽 대회인 유로리그에서 8연승을 기록했습니다.
-  https://news.google.com/rss/articles/CBMiywFBVV95cUxObGxPWG5mbFNuQnBVeDh5UUtwcEhpcHUyNFVLTHZOLVFDSnF0MHVBdGRGQWsyMkl3SVhacGVHekdibExUV3B3QTlaTmhNSldZMDMwZlNSQ2w0N1JlLXAzYXZlRHBaYTRUY0xvdUpEQjc2d3FZMDV5dUswYWtKT2NSM2RCa3NLaDRad2IyNEdMN0lISWlKVjJvX21fZDBoYUlKOWdWVmp4SEdUbGNjcUYtb2luS2lRREZ2aXVKa3prNmdaMUlEdEpiVXMxMA?oc=5
+- **소형 화물 과세 영향으로 파리-바트리 공항 화물 운항 중단** — Libération (2026-12-04T09:22:50.000Z)
+  저가 직구 물품에 대한 세금 부과 조치 여파로 파리 바트리 공항의 화물기 수송이 차질을 빚으며 운항 중단에 이르렀습니다.
+  https://news.google.com/rss/articles/CBMimgJBVV95cUxPbnc3eFE2T2hXU3libF9YNTJ1REdFSy1odndhZ01ySzBJa3htZTR2ZVVsdy1kanVQb2pRdzhjdERPTjhXa3pOZU1VVzhTOV8tTlRlaUo5STdzT2NBU1VDdUxfSlVoOVZNYzM2b1BKZE14TUZIdFZmYUNURGtVWHY2TGlRb3BVNUdCYm9wQk1oaVE0ZVhrN3pwbkIzRnZkN09QY1pINjg5SWFtTzFRSWNRMmlTYnJCLTNvS1AxeDViTjNUOVlkR1lUaGVGeWxEay0xemRMSVlpT3I0NERzMFhyS25GbDJ0QlFraEtXb3BOWldFYU92dXJoUk1GczlzTW9WQUt1WG1jSXNUbGtzQlkzVnBNcHN2aF9YNUE?oc=5
 
-- **노트르담 대성당 현대 스테인드글라스 교체안 두고 문화재 논란 격화** — Libération (2026-12-03T16:06:23.000Z)
-  화재 후 복원 중인 노트르담 대성당에 현대적인 스테인드글라스를 설치하려는 정부 방침에 대해 미술계와 비평가들의 거센 비판이 이어지고 있습니다.
-  https://news.google.com/rss/articles/CBMinwJBVV95cUxQZTF4eU9EN01MdnZKU3c0QWNQSmh0YWhHRjF1MnJ1b3ZodkNmX3pLWmtJNUkzZWJlczlvTEFzQmFacXJwakZKdFllelpQWloycTVmLV96cExmQ19VRmtMVzU0SEJwVHZ5S01BeXdaQTUtTE84eXBPWFhEWWdxZUQ2N0RJd0JUMjc5Tmp2VjNKd0VQZ041a3A0anJJTGJvUmFLVlZEd0Z3LVNWU1dxYTBwcEhKemhMaWctd0hFR3dqVHItQmFkS3B4YWJPZUNqaVZxSFd3T19zWXV2RzdDSEIxcTQ4eEJ4X2tmRGdfaHNuT0Vucy1FUXdSRFZEMWMtblJiTURLTWdRMG5xS1E4d3JMSVRxalhCVnlITW8zWExtcw?oc=5
+- **파리 오르세 미술관, 화려한 장식미술 전용 갤러리 개관** — Le Monde.fr (2026-12-05T08:00:09.000Z)
+  오르세 미술관이 수년에 걸친 준비 끝에 19세기 및 20세기 초의 화려한 장식미술품을 선보이는 신규 전시관을 공개했습니다.
+  https://news.google.com/rss/articles/CBMi4wFBVV95cUxQZEhEcG9iLTVTcWdFWEhmVl85Wl9zN1Rwa29HZnJ6Y2RpVmVSXzlxcmdvMlk5STRwYkZiZjZhRkk3YWtidlZsY3I1andzdlZEMHVkRDVtQnJnbFhmS0hGZnpHWXlIQzdLZlZveFljeXpGX1FteVk1RWtvODgzX2Y5eDF4RE8tRjhsM1lva2N6VkJCMDZiU2ZpeERhT3lSQVFfQmt2dkM5T0VkckFHRnZMUmJ4M01RQU1NVUY5WkhyR1BaUWlMMUFnaVhycjBIeThkR1dvWjNJc2p3RDIwdlFvd2toOA?oc=5
 
-- **파리시, 쓰레기 소각재 오염 위험성 보고서 사전 인지 사실 인정** — Libération (2026-12-04T11:17:35.000Z)
-  고형연료(CSR) 소각장에서 발생하는 대기오염 위험성을 파리시가 이미 환경 감시 기구 보고서를 통해 사전에 알고 있었다는 점을 시인했습니다.
-  https://news.google.com/rss/articles/CBMinwJBVV95cUxNT1lFRTZQUGZfcHlEMjd3M3BseFkzNzZCUTNQTFMtSDl5X1NUWlVmY0JMY0htSmk4ZWplWmpQM2xQb1FYN1JSeU9UMU1EQWJaejJtVnBxa25wdktDcXNlc0F1aEZtcDFxeGVDZW1DYUJIU3BNal9QSGhvWkVLR3NNU21TbmVSNHREa2ZaRUUweWZvRUwxakdxTzl2WTA4aTFYNEJLQWFxcWxjSUxxdXhfMXNtMndsSWU4bzFkNUZtVGQ5OTNnZWlGWDRnNTRmcm9rSHNaZ2dzcGw0X2NwSkJzd3J6aHI1TDJqa3hlZGVHWE9TUUhtc0d0ZERkaVZwQnFmYWM3VU1JSENtY0xsbndKM0dBVnZNeklFckJYNm9KMA?oc=5
+- **유통 공룡 리들, 파리 시내 신규 슈퍼마켓 공사 착수** — Actu.fr (2026-12-05T08:01:26.000Z)
+  독일계 저가 슈퍼마켓 체인 리들이 파리 도심 내 유통망 확장을 위해 신규 점포 개점을 최종 확정했습니다.
+  https://news.google.com/rss/articles/CBMi6wFBVV95cUxQSFpQZjBraDJIOHBhOS1kUXNlV05sbFFvNkpURWJnLVN1OG5KVjE1b0ZwdDlCdTZkUWhBUmhNdWJmQkQwOUFfQWxfMmhTTkxySlgyLUNKTFZHU1FqMjhaSE90NU1RYkY5c2ZvdG16WXA4WWxGZ0hPSkh6V0p3S0dvYk12YXAyOXRJRUswX3dVUTdHRWEzQTVCMWRrRE4wU0EtNzNURVZMd3VWR2dvQU9mN1JRSS1RcEpDX3BSZzFkNlZaZWZibWp3SGlYaVNLQlloNzRCY2Z2T200bHp3ZWhRV0QxQzE0V2x1Y09z?oc=5
 
-- **파리 BHV 마레 백화점, 영업 중단 한 달 만에 재개장** — La Croix (2026-12-04T12:09:27.000Z)
-  경영 불안 요소로 인해 약 한 달 동안 문을 닫았던 파리의 대표적 백화점 BHV 마레가 내부 정비를 마치고 토요일부터 정상 영업을 재개합니다.
-  https://news.google.com/rss/articles/CBMiqwFBVV95cUxNRHk4dlUzZGtacUp4NWNNZEFVMW9RblN6VDlCOUFNR0VwNE1SNnlhR253V3VSWTZvSGdGZ1lBRjY0SUFOSXRNbWRaOWtELVl1QXVEMzFLeml2Q2s5OVI1Vlp2VjRnbjBaVDljUm9PVHlvOWx3TXA1N1I2d0hpQ0tUSEVXR1I2OHp4NW5BYVdNYmRQUkIzcThqX21HdGtpN3h2RG9kbU10RDJEUzQ?oc=5
+- **파리 소재 병원, 프랑스 최우수 비만 치료 기관으로 선정** — Actu.fr (2026-12-05T07:30:01.000Z)
+  최신 의료 평가 조사에서 파리의 주요 종합병원이 비만 환자 전문 치료 분야 전국 1위 평가를 받았습니다.
+  https://news.google.com/rss/articles/CBMi_AFBVV95cUxPYkw1TmJ4di1tWmttOWtkcmRPWVNLeXFwVTZmaWIzOVp3d0JHMEp5UER0R3JYMzFBd2Ntb1J5Y01BN2drTEt6VGRPTEp5TEllZHpQZ2NQSFZaSk94U2pDWkdPS0twVFZhaEVaejFFaDk2cG5CeEpxamtzZ0dOdTNXVmNsaU1YZVhrRnI0QnVpb0FCaUs4dkN6WUNsQm84UFBjQUVWVTg0Ry1qZ0ZRYzdOOFBrZG5lRVVWbEZXbWFHaFNhU3R5NmJKSG15ajBqZlE2NXExbVpISWp6Q2NpMHNpRThhNGVUTlVyVkJJVE9aT2ZiRFRkeUZXUWVXWFU?oc=5
 
-- **법원, 파리시의 마약 중독자 모임 제한 명령 무효 판결** — Le Parisien (2026-12-03T18:25:00.000Z)
-  파리 경찰청이 치안 유지를 이유로 특정 구역에 발령했던 마약(크랙) 투약자 집합 금지 명령에 대해 사법부가 과도한 조치라며 취소 결정을 내렸습니다.
-  https://news.google.com/rss/articles/CBMiowJBVV95cUxORkJRZmlQWmlDS0lSdXo2Z1BOcTZNbjRmUTE3T2dWOGVyM1I4YUV5S0wwa0Z4dmIxcV80SGpILWJKdmhBeElQWUw5Ti1tZzNDQXotU0EwTGhheXFhQlhyb0JuVjNnNUgzZWdLQXViRTVaQ0dkMmpja0ZJN0hQZGJBVG8zSjNiVUtac1hVSzhuVXdSYlBZNzZrQzN1MDExd3NBcnhxVkdqUmwyMVlHaUJtT2lLTjQ1V3ZtQmZ2eFJLY0p3RjNxcDVzcmdJZUUwblRlZ1h6S2tkaERBQ1RFaWtva2x0VzFSODFLb0ZUalFVRkM0YXAxbFVoM01haVVwdEw5THI3enFMeHYtNy16dndNYVFrWTJkblc2Y0tZU2o2THp6X2s?oc=5
+- **파리 방과후 돌봄 교사 281명 정직 처리… 성폭력 수사 여파** — Le Monde.fr (2026-12-04T15:46:06.000Z)
+  파리 시내 아동 대상 아동학대 및 성폭력 혐의 등이 제기됨에 따라 방과후 돌봄 인력 281명이 대거 정직 처분을 받았습니다.
+  https://news.google.com/rss/articles/CBMiogJBVV95cUxPM01Ha2d4UmZIaG9qQ0NBY1lfazBTUDZoOXRPY3YzeVZEQk1sMm1TNEI2aXNqdXBtYWxFeWxMVmYtQk5tRzVBWnRYSi1vT3dkVlIxWEZ0ZnJSazB4dGtPT1B2dUlmdDhlZFZhZFVCYzJ2MWd5ay0wWlA2alpGRk5uX1M1X1VjaHE0N2E5NGFRaC1TYkNpLXNiQmo2Y0o0eTZ6bzZieDc3Q0NNemFvWktYTHJDeGFaT0pjWjBzUUlGcGdkQU9zUlFHUzhxQldwa0Zmaml6UFdic0hESTVfbC1Od016Ym13UWNSSExqTm44N3NhZFNfZ2JBN0lHRnM4V3l0UTRETXNSYVNLMk84QWlocE50SWU2XzJzZGdIVjB0RkhvQQ?oc=5
 
-- **일렉트로닉 그룹 저스티스, 'GTA 6' 공개 기념 파리 특별 DJ 세트 선보여** — Fun Radio (2026-12-04T10:11:12.000Z)
-  세계적인 음악 그룹 저스티스가 신작 게임 GTA 6의 대대적인 성공을 축하하기 위해 파리 현지에서 뜨거운 라이브 공연을 펼쳤습니다.
-  https://news.google.com/rss/articles/CBMiywFBVV95cUxObXRaYUZmWUlHbmZMcVY5bEFQbllIc2toMDZFMDdHdDdteUpQX09sY3g0dC1VWDUydGM3YXRHY2piSlBoSnByM1h0c2hBa1RGZ1A2VUhHTDVwRnA1VVlhT0lSMEV1TDlrM2Z3SWpaZW5kaE1KYnRkd05vZTR2VnRUVHNXWmkyMEhJMVd1dWNZSnFiVi0xLWJuWUJNeUlMWG0xMnNsNGJ4OFlyOGo0SlVUTWZodnVrbE8xRkNqQjQtNy1wVjE4SEo4SDZzSQ?oc=5
+- **우버 도입 15년… 파리 택시 산업 및 노동 환경 대격변** — Le Parisien (2026-12-05T05:49:00.000Z)
+  우버가 파리에 진출한 지 15년이 지나면서 이용자 편의성은 높아졌으나 택시 기사와 플랫폼 노동자의 생계 불확실성은 심화되었습니다.
+  https://news.google.com/rss/articles/CBMiuAJBVV95cUxPOXVJbUpDU181UXhVaTBCT3MtOWJGbFM1QVlKcWZRXzl0MlNnbmdXLUlhUUNFcllCNUZsNlRqMy1MMlZ0aUl4aFhSUTBaazYzVTFjNXY3cWRhcGJZWDZ3RllnZlZYb2hJdFl1bVJhUldXdTFCSktUNU9PazdOZ3RWS0dfTTVkTG41bmdkNzJ3M0xPWGNCdzhmOVpSLVVuejhrTU0ydDRnRS1XR01LMUpEcHJZQV81U09lQTZBRDFzRzVmclpzbHhuRThrNVJmN2tOWVhHbGNVSTZKakVWbkV2V09YLXNHV1I5Wm1EOGQtZDZMb21tN21zSEtud2dxb3oweldkNlc4WjVnaDgyRGtVbTkyXzhUeE5kVzBOOTlLbHRMNWNoZDd6eXowNUYwNWQ0ZmdwNEEyaHo?oc=5
 
-- **파리 버스 뒷문으로 유모차 싣다 벌금 150유로 부과받은 여학생 불만 호소** — Le Parisien (2026-12-04T13:00:00.000Z)
-  승객의 유모차 탑승을 도와주려 버스 뒷문을 이용했다가 승차권 미태그 등의 이유로 대액의 벌금을 받은 대학생의 사연이 알려지며 대중교통 규정 논란이 일고 있습니다.
-  https://news.google.com/rss/articles/CBMi6AJBVV95cUxPTGRodHNnTDQtM3FoLWZtbnFlVjgwY0RSVTlwM21KSXJLWGpydmtLdXB4QkFKMk9VRzI1MjJMX0RCQzJxblpINENFMlVlMTFJQlp2WTQ5bmdmVVctWFBvTGxMaGVYVEdyQW5fUUwyQWxCRlpENFRXX1ppVUFvT3pRc0RQeVowWlJmd21rMTR3a1lMcDZWdThDSEYwWUpucTJmcng0dTV1d1pjREcwQ2M1VzdkdTFpekhxWWk4N2lsdVRsNll6VzVJblZDOHVUc3pNVTZ3RldDQUlMUmxJNF8tR2daMlhodFBwVDNlYk1zRTdqemx4RGItNTRHOHpxTDZ2S3RmZm44Rkp2b2w4YzZIdC0zODc1MGFnZjBSd1BYR09yQW9oTVpHNUVSaWxnUE0wVmRYQjIweHJjY09LVDRaZEJRMzZWUmQydlhnSWxDdEM3S2xpcDVBTEFhOC1IQjVzSHJEZXo2WFg?oc=5
-
-- **오르세 미술관의 숨겨진 가족사: 방대한 예술품이 밝혀낸 흥미진진한 족보 추적기** 📌 필수 포함 — Télérama (2026-12-04T12:00:12.000Z)
-  오르세 미술관에 소장된 대규모 예술 작품 군을 바탕으로 한 가문의 숨겨진 계보와 역사를 파헤치는 소설 같은 탐구 과정이 조명받았습니다.
-  https://news.google.com/rss/articles/CBMi7gFBVV95cUxPaWZwMTlYMEhyZVFQUHJpYTVCNXJPd0pHOU5zT2dLWlN2REY0UUZMXzh4bFNZZ1pJaTZXSnFCdnBaSmhSVmI2cThWdmRPOVdCZVl0TjlsaC1OaDZtMHNlVVFrNlV2aDRCeUhTdmFVczA2Nko5akJZMXVUUUF3YU5EeVQzZ09xSktTeHZ4NlEwaXE2eTNON3pka1RoVFR4eVNfdEtocXZVUlgwVHZ5SnJHNUFZRnlnclY4dk56c2RKbllMaTZRakdaT1A1UHdQVGJ5dVJSYnhTanF4RndXV09MZUxVUnRfR3ppNWwwWGhR?oc=5
+- **파리 '어돕트 AI' 정상회의 개최… 유럽 기업들 기술 주권 우려** — RFI (2026-12-05T05:43:24.000Z)
+  파리에서 열린 인공지능 정상회의에서 유럽 주요 기업들이 빅테크 기술 의존도에 대한 우려를 표하며 유럽 고유의 AI 생태계 구축을 강조했습니다.
+  https://news.google.com/rss/articles/CBMi5wFBVV95cUxPOXc2d2FjMmd3Z0V2MzNiSjhVNGhOZTMtMWI2TVdUWExLRVZzbTUyb2RadkpLR0F2R3VCQkJBM0JoSWt5LUJPd2R2cHZaWnV2RHluOFlyeGRwQjhUc0o1cWZ2ODFxeEdONzRoSGtPbmJsN3dMcjBSS3R3QlZCa0xVSVh0NGJWR0oweXBoYjI4aGVNX20waVpBdzRFdXc2SllIdlBaS192eFlsaGhCYnppeGJXN0hhdTFSZDBtRndlSFdvVTR1WVB5bDRvb3lRZ25TLVFMN2EzRGpzVnlXaEZOaGpSS1FMMUU?oc=5
 
 ## 미국 (주요 뉴스)
 
-- **미 연방법원, 트럼프 전 대통령 추진 '개선문' 건설 사업 재차 제동** — The Guardian (2026-12-04T07:02:00.000Z)
-  워싱턴 DC에 대형 개선문을 건립하려던 트럼프 행정부의 사업 계획에 대해 또 다른 연방 판사가 법적 절차 위반을 이유로 중지 명령을 내렸습니다.
-  https://news.google.com/rss/articles/CBMinAFBVV95cUxQa3l4V1J5cUNLWHNuSVBJaXNIMVNJOFhrUEtqVjh4UFNhckFLeEtiaHpTakkzVEZPbzhFVXRhbl9rSzRJODFzdGJISm1CeURYZ1ZQQXBnTUFqUWdzb2R1TmhibXcxTXRmdHRtdVYwSVk1bWE0MEY5X1ZyRHREXzJCTk53bEJqd0pFdFNsaWo5RHJTa2w2bXAzNTlQM18?oc=5
+- **트럼프, 신임 백악관 대변인에 마이클 왈츠 전 안보보좌관 지명** — The New York Times (2026-12-05T05:45:09.000Z)
+  도널드 트럼프 대통령이 차기 백악관 언론 소통을 총괄할 대변인 자리에 강경파인 마이클 왈츠 전 국가안보보좌관을 전격 발탁했습니다.
+  https://news.google.com/rss/articles/CBMioAFBVV95cUxOeVRDWlJFOXRxR3lFT2JPNXRTeDkwMHJfWFJKS3YwQnY1SVFDeFFKZkllUXllbmVDeUF0LWNHRUNoalZJOTdfN0Z4OXdNNHdMZS1lTTNSZ1NPRXlyeUJTemNjWEhqQWlMMEdacjBUNHFtME1IRndGUVRYYVFxRFR6cHNvcUdKOWRXRnAxRUFlZTc2d1pZbElVeE1zSFRzM0Ut?oc=5
 
-- **트럼프 대통령, 에너지 및 인프라 인허가 신속화 법안 서명** — Reuters (2026-12-04T07:54:20.000Z)
-  에너지 개발과 국가 기반 시설 공사의 규제를 대폭 완화하는 새로운 인허가 개혁 법안이 대통령 서명을 거쳐 발효되었습니다.
-  https://news.google.com/rss/articles/CBMisAFBVV95cUxNVGlmRW80dlVtRWlyTk1yNVlubGZxdmk1dHY5VFI4WWtLWDlENzlQMVM0dk5HSjNaOTI1MFMwbVJOQkxXeWpRdVRhSHY5d1EwZ2xSMUNoNkc0bFFzM3JLYThnYkZBT2lsTlV3b1FyT2JFa0V1bWxZY1VLQ0dMWG1LdWZ6cTVmdTB0b2oxenVObnRNRjRPc0dtekFnM2hwQmdpNmVVMFEwQXJ0eU9iU2NCYw?oc=5
+- **미 공군 F-16 전투기 이란 인근서 추락… 조종사는 무사 구조** — Reuters (2026-12-05T07:49:54.000Z)
+  중동 호르무즈 해협 인근에서 작전 중이던 미 공군 F-16 전투기가 추락했으나 조종사는 무인수상정에 의해 신속히 구조되었습니다.
+  https://news.google.com/rss/articles/CBMiugFBVV95cUxPaEpFRVBXWlZuTWFoTjF0NDVJamMxcmR5NUZIMENuelJaMU83dURHQjlkbGdZbUxpRFVtVnpKZzdTU2FLLUdJWE1rTjdneEprWXpLdzVNa0cwN1dXS0RuZFFUUjQzNGw5VHN2alJhclZjRmo1VWU3N3VUQXNJamJqemlFUS16LVd1cnY3M3VjSkVQSDYzYWp2S0VoclVVcnRZSXpTNU9LYUZKR0ZvZE15NGYzUzVFQ3BFd0E?oc=5
 
-- **젠슨 황 엔비디아 CEO, 미 상원 청문회 출석… 주요 발언 주목** — CBS News (2026-12-04T12:19:14.000Z)
-  엔비디아 최고경영자가 미국 상원 청문회에 나와 반도체 공급망 및 대중국 기술 수출 제한 규제에 관한 증언을 진행했습니다.
-  https://news.google.com/rss/articles/CBMif0FVX3lxTE5ZV2p1OGlFVkFjSnl0SXM2NEFTNWp1VTE2UW9McG02YlNpdVVvY2Y1Y0Riank4N0tiRDg2ZEx2TUtjM09INkcwRDNtR1pNc0kwWThaNExGUzRaRjRlOFM0OWJQaktxYWxGREdsNkNWb3VuRFpBdkJUMG53M3RTek0?oc=5
+- **미 대법원, '포트후드 총기 난사' 피의자 사형 집행 최종 허용** — AP News (2026-12-05T03:05:00.000Z)
+  미국 대법원이 13명을 살해한 포트후드 군 기지 총기 난사범 니달 하산의 총살형 집행을 정지해달라는 요청을 최종 기각했습니다.
+  https://news.google.com/rss/articles/CBMiugFBVV95cUxNOU1OU213cGJwWXdycFBsT1R6VXcwR0paX2Zza0J2c3Q1d2RxSVA5M2ptMWJidDlJNmlqTnRwQjZ6QjJpMGNwN0oxTm5aQ0VTWkZsMC0xaWN2X2QwWi1OQlFhNE9ycmI2dWluQWQxMkozNGFjZDBVZjczOFlhbzlMVlFXUEQ2Y1kzblhRUVpsblltX3l4RVdILTNEMl96Z1F2OTcxcWlSUHA4OUt3Q3laMlU1clBnaXRySGc?oc=5
 
-- **오레곤주 대법원, 강화된 총기 규제법(Measure 114) 합헌 판결** — Oregon Public Broadcasting - OPB (2026-12-04T00:54:38.000Z)
-  대용량 탄창 판매 제한과 총기 구매 자격 강화를 골자로 한 오레곤주의 총기 규제 주민발의안이 대법원에서 유효하다는 판결을 받았습니다.
-  https://news.google.com/rss/articles/CBMikgFBVV95cUxPOV8wMGNQMVcwN0FRRV9TTG51YTlfU0plaEFubGZpbGNsZFh4ZDVuMUFaQV84ZDRRYWVaWTdveFY5a19YVnEtMkIxWWsxcHlRSlNmZlhzUXcwOW5NMHduSDJ3YktXYVpHU2NVS3EzR1J0V1FGdEZGZ2R0VHhBRXJGNWNIYjU5MlRjaTA4bDZ5Z2hxQQ?oc=5
+- **존 볼턴 전 안보보좌관, 기밀문서 유출 혐의 형사 재판서 선고받아** — NPR (2026-12-04T22:43:13.000Z)
+  트럼프 1기 행정부 핵심이었던 존 볼턴 전 국가안보보좌관이 재임 시절 기밀 문건을 취급한 혐의와 관련해 법원 선고를 받았습니다.
+  https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeFBYdjJHc3o4VHV5cTc5cjlITlBIZ2pQanAxV1J2Z2F2QUR0Z0RfYl9XWnlYVFcyS1E5ZllRNXpPU2tsd0tkdUxYUFlQU01xV1ZvN2VORGc5djdTelRQVWprLW9wRU8wWlBvSHZMelV2ajRTeF8zNEtGSXVONl8tMG9sX1pnSTZiVTMwWW02NU1NZHVZYlFRRXRwOG4ySTB5X0JTTUFmX1NqME5tb1FVaDZZLUd0YnBCbUVlUVNDNWNlVXplMUJOUQ?oc=5
 
-- **캘리포니아주 검찰총장 "현행 주 사형제도는 위헌" 공식 표명** — The Washington Post (2026-12-04T07:48:22.000Z)
-  캘리포니아 법무장관이 법원에 제출한 서면을 통해 사형 제도가 헌법상 평등권 및 인권 기준에 위배된다는 의견을 냈습니다.
-  https://news.google.com/rss/articles/CBMiwwFBVV95cUxPQXFIN1BhLXJBY0U2UHd6MnpLSloyTzhiNGtyc3NLM0VrTHl5TUJOeTJwNnRKNEpnWXdsbVdyR1RpazUtb19KQ1dlQTkwbGRxMlBfNm5LSjlxRlhzbFVpc2xGZWNCUm1CWlhWYlRUdjlRZDFPRUJnWVhVeTFiR0ZKZS00TVhEZnBsMDg3YWpVVFFtTGItVFluRVIzaUVPTklFQ0tNbk1saFZndXhJMWVMWUZmaExiVXJqT0s1blNvSERic0U?oc=5
+- **엔비디아 젠슨 황 CEO, 미 의회 청문회서 기술 유출 청문 조사를 받아** — NPR (2026-12-05T03:49:54.000Z)
+  미 하원 청문회에 출석한 엔비디아 젠슨 황 CEO가 대중국 AI 칩 유출 및 공급망 논란과 관련해 의원들의 집중 질문을 받았습니다.
+  https://news.google.com/rss/articles/CBMihwFBVV95cUxQVTZkZEx5MktGcUR3RXMxOFRnc3ZaZHZxX1VoejlMZjV0Nm8tNkVvaUVOcTBsUjdXajVKMnlYUHd0VklULUc2M2FEc2ZPajR5UDAtYWxadGQ5dnhzWVVWZWM1anpHTTdiMndBX3pVM2wxaHdKeEozcGNFSVRwSnlQcjJzczdyTEU?oc=5
 
-- **뉴욕증시, AI 수익성 우려와 고용지표 발표 앞두고 혼조세 마감** — Yahoo Finance (2026-12-04T13:09:30.000Z)
-  오픈AI의 매출 정체 소식으로 빅테크 투심이 위축되면서 다우와 나스닥 등 미 주요 지수가 등락을 거듭했습니다.
-  https://news.google.com/rss/articles/CBMivAFBVV95cUxPMnE4UkVNYnJUb2NiT1c1VnI3NGduVk9QeHk1U2RlempuYzhlMFNCOWJqOEhKeGFObmNHSEdLTHdqN1gzZENmZzB2QXVFRzBaVC1YVWR0Z1EtOHMyR0JsaURvWTlCYWRVRVpkNXU1dkZaTTRfbzVObzlzcFhKZF9qRWpETHpYWHVRRFRMajdGNUlpd0ZIR2hNSkRwNWZaQl9VRW1lLVE3eXE4S0wzakQtYlU5Tm1UaWtjVnpBRQ?oc=5
+- **'투자의 귀재' 워런 버핏, 고향 오마하서 비공개 가족장으로 영면** — AP News (2026-12-05T05:56:00.000Z)
+  세계적인 투자자 워런 버핏 버크셔 해서웨이 회장의 장례식이 고향인 네브래스카주 오마하에서 가족들이 참석한 가운데 조용히 엄수되었습니다.
+  https://news.google.com/rss/articles/CBMikAFBVV95cUxQQTVzT3JNQ2xsTExiOTJRSjQzcTFWZ09nXzlvN0pKb192enFrcUtpUThqSTAySmpKWEhiNHpVOWNJbUpaamlRNnlmUGlXVTJOTTU4Q0FrTHV6YVZyWVpPaW5PWmMxb1IwUTFyclFWellfU2NnekVHbVlfTmJIVlExZ1h5ZEpjNFB5OURncmk3TVo?oc=5
 
-- **양자 컴퓨터 암호 해독 위험성에 비트코인 5만 달러 선 위협** — Reuters (2026-12-04T10:26:59.000Z)
-  AI와 양자 컴퓨팅 기술이 블록체인 보안을 위협할 수 있다는 우려로 자금이 보안 자산으로 이동하며 비트코인 가격이 급락했습니다.
-  https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5
+- **TSMC, 애리조나 파운드리 공장 추가 투자 증액설 일축** — Reuters (2026-12-05T06:35:13.000Z)
+  대만 반도체 기업 TSMC가 미국 애리조나주 신규 공장 건설과 관련해 기존 계획 외 추가 투자를 늘리지 않았다고 공식 밝혔습니다.
+  https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5
 
-- **미론 언론 선정 '2026년 최고의 TV 프로그램 TOP 10' 발표** — Slate (2026-12-04T10:50:00.000Z)
-  한 해 동안 평단과 시청자들의 눈길을 사로잡았던 2026년 최고의 미드 및 스트리밍 시리즈 10편이 발표되었습니다.
-  https://news.google.com/rss/articles/CBMirAFBVV95cUxQMlRkZ0hLQjd3aGQ4NWZNSW8wSlpCTUN4RzdENVIxQ0Ywbk85RTJESVhSRHZ5ZnNCeDRqTTJKdWZqeWdoUnoyZzJLcW8xZXVMZFlxU0ZDbFpOcG5iMFdFaEdpSmNrMzJhdTI5Q1o2NGxPbGV1VFNCVTJNbktxXzJRdmh5NXEyMEtkNkl3eDJSd210Y2QzTzZJOVoxYmllbGMxN09wU1R4X3JiUUI0?oc=5
+- **스페이스X, 플로리다서 팔콘9 로켓 성공적으로 발사** — WESH (2026-12-04T13:32:00.000Z)
+  스페이스X가 플로리다 우주기지에서 우주인 및 위성 수송 미션을 수행하는 팔콘9 로켓을 성공적으로 쏘아 올렸습니다.
+  https://news.google.com/rss/articles/CBMinwFBVV95cUxOYjlaTzNKblA2YUpQeF95bW9BUGVyN2JzMG1uZnhmWU9nLTByZUMwNmxJSWRFWDh4T2VSVFlDeTlVUmw5RjJ4X0FPT3F5dzRZMDdnaENXMjRzT0FYVGYyanBXekNjQndkelJXMHVOUEVtbGVqUGNtNFpIWG1vbW1aNUFYaDQ4ckJsT0dzT0NoZGZ2M3FUdWFreEVhMUdvZG8?oc=5
 
-- **NFL 캔자스시티 치프스, 램스 꺾고 17대 10 승리** — NBC Sports (2026-12-04T04:21:26.000Z)
-  목요일 밤 펼쳐진 NFL 경기에서 캔자스시티 치프스가 짠물 수비를 바탕으로 LA 램스를 제압하고 승리를 챙겼습니다.
-  https://news.google.com/rss/articles/CBMirAFBVV95cUxNUnZsYTNLV2l5MkNVS3gzUFhQbnlJYk95a3ZnTkhXV3VBU1d0LVViTjVmT3J3Tkg2dnd4LVhMNmlLSkhTOUUwYl9BT1A5OXdBRWpkUTMzSTdfUTJMLWdPV1NGdzBCMlhaeXViSjhCdWlGdm5abzFxR3ZoaThSSTRKYXBJdnQwaHlRb213YTVGQ2h4ZWFHcW4tMzQtREdER0NEWkNoT0hqUnJmMno3?oc=5
+- **뉴욕주 홍역 확산으로 어린이 두 번째 사망자 발생** — WSTM (2026-12-05T05:16:42.000Z)
+  뉴욕주 일대에서 백신 미접종자를 중심으로 홍역 바이러스가 확산하면서 어린이 환자가 추가로 사망해 보건 당국에 비상이 걸렸습니다.
+  https://news.google.com/rss/articles/CBMilgFBVV95cUxQdE5jdjkxR2JKSkF3NTNBMXQxR1BNdTVzNFkwZUZ2N19DV09tdkM3UXdIZ1pFNG9fdFB2ZzVuX1hlRnlSVmhCcU5PbkNZbzg5VkFRbWdEbnJXS2lnQUM5eXNpWjhxZndkYTViNHZGUTVTNW4tcXZjTGR0WnhBMmFjSEVDeG50aHBDRjBOU3UtRlpVano3U3c?oc=5
+
+- **연말 모임 및 쇼핑 시즌 맞아 미국 전역서 독감 환자 급증** — ABC News - Breaking News, Latest News and Videos (2026-12-04T20:48:51.000Z)
+  추수감사절 이후 쇼핑과 가족 모임이 늘어나면서 미국 내 독감 감염률이 예년보다 한층 빠르게 치솟고 있습니다.
+  https://news.google.com/rss/articles/CBMinAFBVV95cUxOMFBTZVlhUHFCRjAyU0hDc0YzY1M5ckctX3lTQ3Z2bktXc3hiU1Fqa1hTbFhhRjFPemlfdjRhZVhfVW9FM3JiY2dxWk5RMldzQU9yMnBkWUI4S18yYm5NbG9YVm5tdzByU3l5dndsbEVyZ2NpX0NBOHl2Ni1zWTFRbE5IenZEUl9qbmlvekg1UGQ2cWVlTS1YMVpmVU7SAaIBQVVfeXFMTXB2SzItTkZ0RGVXaTRkY24wMEdQWGt6YWRNOWVOMENxZEhKTExIYlhsbHRJaFJndUJYN25KNnRQM3kwajZsblhRT216VEdQWi1YblFnOEFfVjl6N1Btd2t2X2hRRmJvXzBzanBSQkdpSjQxWllMM25HWGo0RlU0Z3ZRQmg0cWRrUXpCN2FQc3V2b0NrNWZhMU5ITFlCamtrWjNR?oc=5
 
 ## 오스틴 (지역 뉴스)
 
-- **오스틴시-텍사스대, 역사적 '뮤니' 골프장 보존 위한 획기적 합의 도달** — City of Austin, Texas (.gov) (2026-12-04T01:51:27.000Z)
-  오스틴 시와 텍사스 대학교 오스틴 캠퍼스가 오랫동안 개발 논란이 이어졌던 역사 깊은 라이온스 뮤니시펄 골프장을 보존하기로 공식 합의했습니다.
-  https://news.google.com/rss/articles/CBMiqAFBVV95cUxQV0RIWFJ6U3VRM2VXdlVOY3E3Wkd2akZha21HS3lKOG1DeUQ2TlJZVHliMmZCNGdCYVpqTHB5LWFFd2dDQVY4T1dSclNNS0tUUFdJRlcxRXJvMjdJekowd0s3d2x1MlZ2M1A4U2FJVkduVDFidzhCS0pKSkxiVFMwYW5VcXhFVW82aFFHSU50RkE1a0dLSDRrX2hwaENrUzNmYmRvRHAyRy0?oc=5
+- **아폴로 글로벌, 오스틴을 글로벌 산업 재흥의 중심지로 낙점** — The Business Journals (2026-12-04T13:47:00.000Z)
+  대형 사모펀드 아폴로가 텍사스 오스틴을 차세대 첨단 제조업과 산업 혁신의 핵심 거점으로 보고 투자를 확대하고 있습니다.
+  https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQnAzcWVNTmg3TGgxQmlJX3JYMjJTR3FsN0hjNFpIZmRNNjhFX3lTWmt4czVwVHRUWjFEMmp5S1N4YW00YVlvNEFGUVlxNFB0WXdpQmdtbXdEZTNWVGxTTVJUS2Jmc1RHTjF1WV9taGhoTnRURXN4WkVGODZhX3VEcHBwMW1zMFYxeDhScXkzWW1qNlhuRlZKbjJseDNFWm8tTk95bi01TnU?oc=5
 
-- **오스틴 제조 공장, 우주 탐사 테스트용 인공 달 먼지 대량 생산** — KXAN Austin (2026-12-03T21:28:04.000Z)
-  우주 장비 및 로버 시험에 사용되는 인공 달 표면 토양을 톤 단위로 제작하는 특수 생산 시설이 오스틴에서 가동 중입니다.
-  https://news.google.com/rss/articles/CBMinwFBVV95cUxNdVhVLUNKaVd0SEVwRjFIem1HUGFuNmViMUE4Q0ZHYXJpeDFlTl9LdjVpUE5KYm5rZUpOLThDdzFDVFd0Sk9tLXhuNmZnYjMzNVF4bTNxdWpxRnlJeGlqczVldlJUc0ZUUTJWVmZ4ekJHT1pZUndxajFrODUtT1ZmWGdSM2NZTlJtb3JCR3NYX1dLVHBZdmtvY3dFQWd3U1XSAaQBQVVfeXFMUDNuTWxkU0pUX3ByTHdwdjhVczREY09KbzZhMW8wV0l5MENMT0JMX3VwbzllZGFHX1I3eXVZLW5nRy1OUHNUS1owNUlYV1B2RHpta3JRWGloQVlhOUI1NURmMlo5SkZ3akhBOVltQmtKQWRudVQzRzlhUVlEbTBEZ3BBWjZiQUx3M3JFSmlScVhxMno1dTA3NUM0YWpzWmRoOUI2VEc?oc=5
+- **오스틴 학교들, 태양광 발전 시설을 교육 현장에 접목** — Yale Climate Connections (2026-12-04T11:59:00.000Z)
+  오스틴 학구 내 학교들이 교내 태양광 발전 설비를 활용해 학생들에게 친환경 에너지 체험 교육을 제공하고 있습니다.
+  https://news.google.com/rss/articles/CBMirgFBVV95cUxQdGFpckVvbldzc21ZNXJBYWZ5R2gtUWdyTFhBOEt2X0lrRVVDV2IwLUMybjRPaUZmamlnbEI0U08wQzd6WGpIdTV0ZFVyYV9waW91eTBaQll3VFEzVFhlUU5acGotQ0ltSWZUa045UWZKWkR5UnhZUDh4eWN3NTl3ZjkyZk1rUERLMEJGS25SLUNXbU9WYmJCOU5BakxPNW5vOGt6UkJXTXlrclNrSkE?oc=5
 
-- **노스 오스틴 다세대 주택서 불… 주민 다수 대피 소동** — KXAN Austin (2026-12-04T03:04:41.000Z)
-  노스 오스틴에 위치한 4가구 규모 연립주택에서 화재가 발생해 거주민들이 긴급 대피하고 집을 잃는 피해가 발생했습니다.
-  https://news.google.com/rss/articles/CBMickFVX3lxTE1McmRyWGpCLUZaLU50TnRYbVhocjdiSkZyQ0Zqc3NDaGdTRHlvTFRMSlphVDgycGJvOWhQYzRZVDIya21Gc0pnamFVYWU4LWpRelU3emhHN0FFVEtDOHlFazVrbnNtNzdPTEZ4cEExQzk4d9IBd0FVX3lxTE81cjRTR1hILTd3UG0wX255YXNTeFFPRTNlU1NlY0FVeVRBUWdzekxyeVI1bm5GRGpGdkpFamRsSUx2ZUp6OWNVZnJiRkN2R1QwWlJ3Z3FUMGhMdHJrZFI2Q0I2a1BXUndKUkRjd3liU3BGdTl6TWdr?oc=5
+- **오스틴시, 단기 임대 숙소 허가 절차 간소화 시스템 도입** — City of Austin, Texas (.gov) (2026-12-04T15:00:00.000Z)
+  오스틴 시당국이 에어비앤비 등 단기 숙박업소 등록 및 면허 발급 절차를 간소화한 신규 온라인 시스템을 선보였습니다.
+  https://news.google.com/rss/articles/CBMisgFBVV95cUxNb1NJRGJrTTQwTUdOVWhuM0RZQVNnYmZLeFFFYy1CMzdxZGlsc1hWakFfazcwSGlQNEI0SURNc3I1RVFNaF9kM0dFVjZNX3BsRmZBcjZpVF9zUGRqQm5KZDloNTZNUWN5LUQtWkhTakc1Q1RrMXl4enVPTld2Ujl3dnVjMFlua1ZtNWNvcEFzS0Z0NW9pQ0tLb1NUaDZ5Smx4b3oxUWtPUmUxNTNNWHJiVnhn?oc=5
 
-- **방산 AI 기업 아르마탕, 오스틴에 10만 제곱피트 규모 시설 설립** — KVUE (2026-12-03T17:15:45.000Z)
-  프랑스계 방산 기술 기업 아르마탕 AI가 오스틴에 대규모 신규 첨단 제조 및 연구 시설을 건립한다고 발표했습니다.
-  https://news.google.com/rss/articles/CBMi0wFBVV95cUxQdGRHdFoxVlgxOUY3TXFONjdsVnA1TElIQU8xY0FrVDB5QXpUUUxaNVh2MHh3Q2RZNG1kLTNWNThMWEZTalkwcktrVW45bkZFVXU1a2tjNDdLYkxIeFFVeFg0V0d5TUptVnA0Snc5RWNpY2JoLUVMcGtjaldMbHdXdkdhYWF2bFJUUDh4N0VtZXBPVWE0NVRTX0pCaDc4LW1xbVBINzh5dGIxVnprUnZBejdxM0dpSHk0c1p2Y3hvaDg1MVBsVkRXTlRkS1FzdTRuTHNJ?oc=5
+- **오스틴 시의회, 붕괴 위험 건물 긴급 철거 신속 절차 승인** — KVUE (2026-12-04T21:46:24.000Z)
+  공공안전을 위협하는 노후 위험 건축물에 대해 시가 신속히 개입해 철거할 수 있도록 하는 조례 개정안이 통과되었습니다.
+  https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOGJsbUJUZjRPV0F2djhqU3ZQYU5pWHFlSjBHb01WMVRWVEdsZlBNMFFUdjRCUFNpWFd0LWhpWjhINU1zclc5ZHcwbUpQZnhCSTBsd3l2Z21HOGFNMmtQUkx1SUVrXzZ4bGg5RUZtc1lSRWU4RzVYdGxrR2FRQzVHRE1XbURELTFLU3Y1TTkwQ2twdkdBYTBSaE5ybnVGcVVWNFRXOW51THNvMXZCZXN1VjYtcXRDUko0MDVlNjdvYlNrNkZuNlJRd2VYWWNObVY1elBSY2FjcW9mUXptQVNiVFZxelZ1TW5BT2hWSkhn?oc=5
 
-- **오스틴 예술 단체들, 시 지원금 배정 변경으로 재정난 봉착** — KVUE (2026-12-04T00:51:27.000Z)
-  오스틴시 보조금 심사 결과 발표 이후 오랫동안 지역 문화예술을 이끌어온 단체들이 자금 부족 문제를 겪으며 대책 마련에 나섰습니다.
-  https://news.google.com/rss/articles/CBMi2wFBVV95cUxNaU5fSFBzUFpTaXVjcGs5TXFlVVhlY2ZyN2VjeWlSOElxOEUzejJWWkszWVV6NlpybnpQMWxUcFkwVnIyM2dPRlRoZjRQV1RMRVNZRi1weVNwOUl2a3NSQ2RFWlpucnlXNTFZLXF0emZ5VllMbjdhdmNKWW1yclJjZEJTbUxPeGZ5NTZxSTBRT3RHUms5YkNZSHlMRDdxcGFULUE4VTNRWFFTRXRqZS1kaHY2UjJGSzQ4aGxLdW1tc0VXMnJ1Yzg2RkgxM1JDTlZGUHM4THhobU1RSG8?oc=5
+- **오스틴 델 시턴 메디컬 센터, 신장 이식 프로그램 전격 중단** — KXAN Austin (2026-12-04T21:35:59.000Z)
+  오스틴의 주요 의료기관인 델 시턴 메디컬 센터가 운영 효율성 재편을 이유로 신장 이식 수술 프로그램을 종료하기로 했습니다.
+  https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWm1vRU9hdUlTNmdPRW9ZSXhoeklWUndOd3UwR092M1hXemNvcHdwaUh0VUlKZG1fdXNlV1Z4STMwdFZyVzhpREZWWDgtaEVudklRYTF5d2lYeDNRVjVZME91MHE0X0lLVW5MVktTcDhsTHRvNWZPMG1LOXpLMktxbWtlRFpnUlRab3dlM0Zka19Eejh1YkoyNEltNjJ0NDJNTWdRTXhycGRzd9IBrwFBVV95cUxPWkVRcW90RDZHc2k4MWRBVUZIMU5HMUk0c1JYa0xMNjFvT29yc2YwLXlWUUlpZ0s0anZSQ1pqWElQWHg2QWpwM0ZyMjRFTXFEd0RXV3VTbG9vOHN4UkxQeHlCWS1KZ0E2QlJvSmNDWWNldUQ5ZVFLa3NpNW50V3BleWVsYjU4U01uakhSYTNQU2Q4akMyMG5RcEMta05WWmctVG5jS2pJOGM0WkRieFJn?oc=5
 
-- **오스틴 맛집 '칸제', 다운타운 역사적 건물로 매장 이전** — KVUE (2026-12-03T19:44:45.000Z)
-  지역 최고의 식당 중 하나로 꼽히는 카리브해 음식 전문점 칸제가 오스틴 시내 중심가의 고풍스러운 건물로 장소를 옮깁니다.
-  https://news.google.com/rss/articles/CBMisgFBVV95cUxNbXlfMkxRMXlRYXVMVTNZNVZJc3M4QVkxTUJtZTQzalFuMmc5OGpTWVNQbHdUVTNsSmlPVWFWMkcxMWJ1aVprb2RNR0RKWFhjaTVndTBZTnV2aWxYR1h2R1p0cThQaFN3ZGFUcU5jX1N1QzlkTE0zYVB4WFEySGFsNFNOUXpCdTBnaTdXUWJlMWlMa0FvMThMWF95YlJWM2xQUDk2T1lUWWlyVmNKNkdMWm1B?oc=5
+- **오스틴 시의회, 시영 공원 내 AI 감시 카메라 설치 안건 승인** — KVUE (2026-12-04T21:39:44.000Z)
+  공원 내 범죄 예방과 시민 안전 확보를 위해 오스틴 시의회가 지능형 AI 공공 감시 카메라 도입 계약을 체결했습니다.
+  https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVDE3U2h1aGJrOUpyTWo1YjN6S3BKMDBpb3JyRFlCZUpSbzdlcS1zRW1XcEJ1MDZsbDhma0N0RnNrZFI2aFNHT01UNXpCbGZlaDZSRW1lei1heGpFb1owSTR4OHZqeGQyVmRJMF9YUHFadWw4dzdEREVqdWV0MzlhcWk4ZG8wTVF1V0EwcENDaGk1YlVudUdWdnAyZnU5MWM0ZVdkQVVqdGdxZ0tfQk1GTkkzVG9qY1ktaEdvZC1mNGZfbHAzUEVPejFwOWg4UWZlQ0NWWTJDUTJBeFVOYmt3ZEhHaGVaV0NrR01pVl93?oc=5
 
-- **오스틴시, 한파 대비 응급 쉼터 운영 위해 비영리단체와 계약 체결** — KVUE (2026-12-03T21:40:02.000Z)
-  다가오는 겨울철 혹한기에 취약계층이 안전하게 머물 수 있도록 오스틴시가 방한 쉼터 확대 운영을 위한 민간 위탁 조치를 완료했습니다.
-  https://news.google.com/rss/articles/CBMi5AFBVV95cUxNQjBqbWlXODI2LVFzV3lEUXN6NjFiZ0lfOXAwSnJUeWtDdXBqTDc1T2t3RjNoVDZ1a2VUMjhGajRlSkI2Q1BCeXZzRklMbjdmandHQ1ZfaGxiWUtXd0xVOWEzWTZfSVg1cGV0MmRIdUtRdXBHZ2xFRTJSSW5RNnQxazFCODN6UV9ib0dZdGVpRWRaczdqbzBuRnlkeHd0QUwwd3dfaXAzM2FVaWIydzRla2I5R002aUY4Q19QN0REZWhDX3lnVDRjZTE5akxFQ1RTVGxBbWVpUm5oV0lCWVhPTTZubXk?oc=5
+- **오스틴 브릭 컨벤션 개최… 대형 레고 작품 전시** — KVUE (2026-12-04T14:00:24.000Z)
+  이번 주말 오스틴에서 유명 레고 아티스트들이 참여하는 브릭 컨벤션이 열려 가족 단위 방문객들의 기대를 모으고 있습니다.
+  https://news.google.com/rss/articles/CBMigAJBVV95cUxONGxJbF8xaDdvRV96bk5zUWlJeHhYNmlySHNES1Vkdk5ucXNEbFZiWjBGcV9IVmVxdkJ0Y0tHdEpPLXJRd0Y1ME9QemxoYUNFamdIRk5KeXJ2T0ZXYUNyaTN5UHlMMUQxRUVyeUM1TFdxVWJ2MWxUVkFuaFVwOGo4Y3BoXzRvX1Nna1N5aXhUX1dlSmpBQnNqZFdmY0RjOHlOMGVhM3gxc00xdjEwOU02M3hSTWdYcTBSSFBTREVSOXhFN3VqV0NvX3RBTTRLMVYtSnlBMHFvUjJBSUJ1N3ZzLUFlNFRSOFUzTXlBQ180SFQ3S0twVHRFM3Y3QXdFRUVv?oc=5
 
-- **오스틴 시의회, 공원 치안 강화를 위한 이동식 CPTED 카메라 도입 승인** — FOX 7 Austin (2026-12-03T21:47:58.000Z)
-  시내 공원 범죄 예방과 시각적 감시 강화를 위해 오스틴시가 이동식 보안 카메라 장비 도입 계약을 승인했습니다.
-  https://news.google.com/rss/articles/CBMikgFBVV95cUxQZnE4M0ttZ3JmT1dSai1nczBmYzNqd3RkRkZjQzB0VUxxbkN5VWZDSXQxS1QxNWp1TlNYMDZycXJTTGRVNGFkZVIyVDctTlJmNTlpQ1pKYXVPeDdZYkxvQ19fbW1GZzkzd0NYMXNrX09SR3FqelNfWXgwSHlfSkZaMDZDeV9xbWlEdnJSNHNzbFh0QQ?oc=5
+- **I-35 고속도로 공사로 오스틴 주요 산책로 구간 통제** — MySA (2026-12-04T16:58:34.000Z)
+  텍사스 중부 I-35 고속도로 확장 사업 진행으로 인해 시민들이 자주 이용하는 오스틴 인기 트레일 일부 구간이 일시 폐쇄됩니다.
+  https://news.google.com/rss/articles/CBMinAFBVV95cUxOYjFFcXF4eXZJYmNyR1pWTlVTV1otWHB1LWNOOVhUcjJhQUREaW9Ja3ZrdFg5dzBGTFVUZVpJUEd0ZjVCeHk1dzJXYng3RnY0dTN1RnFtenpTcWFQR2RnN2pRaTdmMUtMQmpLVzlObVU2Rm9rZE4zdWZNdm1LNFJyZHNFUW1KQ3kzQjlXaGVuQXN5VkZLYmZFOEp2S2k?oc=5
 
-- **오스틴 레이디 버드 호수서 시신 추가 발견… 경찰 조사 착수** — KXAN Austin (2026-12-03T18:59:17.000Z)
-  레이디 버드 호수에서 또 한 건의 시신이 수습되어 오스틴 경찰이 정확한 사망 경위와 신원 확인에 나섰습니다.
-  https://news.google.com/rss/articles/CBMitgFBVV95cUxNZzl2THJGX2NoUXg0eGFrYWpKdDdqNU5wVjF1a01WWnJKNFFWSXNDM3dxX25nR1FzSTdKanRkeEg3aHZyR1VWLWpxeFEwa1M0VUJ6UV9QTWJiSF9qeVpjMjdpbk45ejdTNk1DbjhKWXlCTGR4OTVHSEVCTWNpZ1JXMnBYd0s0bkFQY3ItMTZPN0lIUExYZS1VQ2xqeGFVdjhoOEtFZlk5Z2RQdHptSWtveHh5cXE3UdIBuwFBVV95cUxOaFQ1Q19iaTlRdC1MMFhxcVVDOGQyTjdPbnZLUXl5UHM4cm9lU0tRWjBPOWUwV3IxR3V6bk1WZ3FJSnE0NUk4SzFadlMyQW9ZY2xGY3dyT1QtZnp3cmZacFBuaE1Wb2NhVDVEU1gxT19idUlZblhkaTdsOVlXMWh0b0tiU0twa3g2ank3OWFkZVVDTmxTd3dVUEJHdlJKR2cwbjVPU2l5MG1sOGhpa0dnVU5zbFBKaXZGcmxr?oc=5
+- **오스틴 시의회, 역사적인 무니 골프장 보존 협약 체결** — KLBJ-AM - Austin, TX (2026-12-04T16:55:36.000Z)
+  인종통합의 역사를 지닌 오스틴 무니 골프장의 훼손을 막고 시 소유로 보존하기 위한 시의회 계약 안건이 최종 승인되었습니다.
+  https://news.google.com/rss/articles/CBMingFBVV95cUxQUlB6UDEtb0lDdEVmT0ZCSXpDX1h0OERlWXd1ZE1xZ2tJTTZEb0M1LVpCRDl6eFFfdXVKWEdtc1N0OHViQjA1bTg3NUJRRnlMZGh2WVdWV0gxYzRzSUVuMVlWMnc4RFZjT3Nqa3RmRG1OaUxzbkVna3dsTXdVYm5SNW85VUgtT25LVTkySUMzQV8xVnlVM3RBYzh5M0Nidw?oc=5
 
-- **오스틴시, 바턴 스프링스 교량 재설계에 400만 달러 투입** — Wisevoter (2026-12-04T04:20:36.000Z)
-  노후화된 바턴 스프링스 도로 교량의 개선 및 보행자 안전 강화를 위해 시의회가 400만 달러 규모의 설계 예산을 의결했습니다.
-  https://news.google.com/rss/articles/CBMisgFBVV95cUxPVnFWMzhueUhlN0RMSGltOXFqbENPby1zQTFuLWg2X2tOamtWSUlYaFBLMEItY21Bbm9NeE50NnB0VkNaRW5fWWFEbVdZODllX1JualRiRktjaXF2RnVDOTlpRm5JaDlOaWpPWmMtQmR3N0ZrQ0pZSHBtOVhWejF2eFdHbGZXdVJYS0ZpRmlqWEFqbWRTbm92b1p3djJELXJfY0pDVjFBSUUtZTBwclVadXNB?oc=5
+- **테슬라, 오스틴 자율주행 로보택시 운행 구역 외곽 부도심까지 확대** — Teslarati (2026-12-04T19:51:18.000Z)
+  테슬라가 텍사스 오스틴 시내에서 실시 중인 로보택시 서비스의 지오펜스 구역을 외곽 대형 주거용 부도심까지 확장했습니다.
+  https://news.google.com/rss/articles/CBMilAFBVV95cUxPbDBVLWxuN3F0N0xlZXVOTHZIaWJKeUQ2SDZSaUR2UjVuRGJoZlJsU2l3c09KelRQX2xXT3FjMU9SdWhqdmdFaWkzcTkzdDVkdFU1VTJNQW5NQWplbmhCN3ZnbzJXOUViZ1daZ1pXbWtBMS04V2F0bWV4S0FfS0dVOTNFa2xOdTc0cEU5VnJwT3JIQU5F?oc=5
 
-- **오스틴 시의회, 역사적인 '뮤니' 골프장 보존 결의안 최종 승인** 📌 필수 포함 — KVUE (2026-12-04T07:06:12.000Z)
-  오스틴 시의회가 역사 깊은 라이온스 뮤니시펄 골프장을 보존하기 위해 텍사스 대학교 측과의 신규 개발 협약을 포함한 보존안을 의결했습니다.
-  https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWUZNRVdvWGdpb1FsTUMxYU1Wb2NrMTc5Q05MQW0xNkQyVUJxc3d6aHJQVnYzUmhnbHFCcmJ3UVI1ekNQdHdodzZuWDhVZjBOZXBBUENHaEd4RndkMGhZYTZjMWNxR0tkVjFZS1FlTGtHME5JenIyZGRVM2ktSVpSUmgtTXp0UFdWblI4QldxRU1mUTNPVXRSYWJ2RG1Idm0wUnkxX1BtTkFXSFFzSlEyMUFVTWdrU3J3MFFBYm4zVTJLaFk?oc=5
+- **리하이대 미식축구팀, 플레이오프서 스티븐 F. 오스틴대와 맞대결** 📌 필수 포함 — The Morning Call (2026-12-04T20:18:40.000Z)
+  리하이대학교 미식축구팀이 NCAA 플레이오프 무대에서 텍사스의 스티븐 F. 오스틴 주립대와의 중요한 일전을 앞두고 각오를 다지고 있습니다.
+  https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeGJzbTZXbHdlY2tsOTZNMGhPeXdPNUQ0Y0JiSmhoVG1QY1hNLTl3ZFNYOXZhY1pHTjZ6c292aXhnQ3ctdDdtN1dySTFXV2hkbFh4VEhmeHFWb2x4d3hTRmlTUjgzTE9YWmtpOVdSX1otMW1CQ3J2eU5TQWpNTlBoQjdGN1RseEUyWnhDX0UtcUp5NTllQnE5VXV3ckJ2VXhkT0V1bHE4QzY2QUhfeE1UQk9ka3EzOVpJQzg4b1pOZktxTkU?oc=5
 
