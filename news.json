@@ -1,468 +1,460 @@
 {
-  "generatedAt": 1797531315327,
+  "generatedAt": 1797574861352,
   "seoul": {
-    "fetchedAt": 1797531315327,
+    "fetchedAt": 1797574861352,
     "articles": [
       {
-        "title_ko": "서울 아파트값, 민간 통계서도 하락 전환…96주 연속 상승 마감",
-        "summary_ko": "서울 아파트 매매가격이 KB부동산 민간 통계에서도 하락으로 돌아서며 96주 동안 이어지던 상승세가 종식되었습니다.",
-        "source": "뉴시스",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBIZDhzSjRncDFFb09FSTdWZGZGSWpxZG5MZTNYcXEtcl9qZllCQUNMSW0tTVVuZ0JyR05oU1ZRSnFuM01Yd2VHdDlsOEYzbkEydmJEZVM0dFJPNS1wV0t1ctIBeEFVX3lxTE8wM2tBTEhsdnpFRnBXR1ozOUotOUltanZaNjFtaTZRQ2pJWUlJZHJkTGFQOVd0SDdVd3M5amRKMUEwem9VdXVBNXhqZlB5N0RDRGdiZTNRemxIVmxDaDd0VEUtdjF0akhBWjNibVZ2WUExaHByczRqeg?oc=5",
-        "publishedAt": "2026-12-17T08:20:00.000Z"
-      },
-      {
-        "title_ko": "서울중앙지법, 23일 전체판사회의 소집…조희대 대법원장 탄핵 논의 유력",
-        "summary_ko": "서울중앙지법이 오는 23일 전체판사회의를 열고 야당의 조희대 대법원장 탄핵 추진에 대한 법원 차원의 대응책을 논의할 예정입니다.",
-        "source": "연합뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAzekR5NGJuYXJ0SU9CLXVzc0hMckxZc1F6ZktBUnR3YnVoWVhmaC1lTjRRdUJraUYyZWVfRWptN1NLMUhGdHNkaVRVWkJYWG9vTGRqNUpTUEhDT0XSAWBBVV95cUxQZl9rX09FWnp6eHIyVWlSbkdQZHpObzdnWGt0Zm85bVJkN0ttRlM4ODZPSTJ1VEl0Z2o5eDlKVFhOeVBBd0ktQ283Z2VfNVItUzA3a0Z1WjJzLUM1LVNiQ1Q?oc=5",
-        "publishedAt": "2026-12-17T09:21:28.000Z"
-      },
-      {
-        "title_ko": "동대문 야경 밝히는 미디어아트 축제 '서울라이트 DDP 2026' 개막",
-        "summary_ko": "DDP 외벽 222m를 화려한 미디어아트로 수놓는 연말 빛 축제 '서울라이트 DDP 2026'이 막을 올렸습니다.",
-        "source": "뉴스1",
-        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBtNU5jZnBnUkZEY0xZVkpVci1qTmRkN2psaklhdjJJRmV0SmNoWUZWa1czZTFMaEtqeE9hSVFrRU9PbFlBOG1hTlg5RQ?oc=5",
-        "publishedAt": "2026-12-17T10:20:02.000Z"
-      },
-      {
-        "title_ko": "[날씨] 전국 찬 바람 불며 기온 급강하…주말 서울 아침 영하 4도",
-        "summary_ko": "비구름이 지나간 뒤 강한 찬 바람이 불어오면서 주말 서울 아침 기온이 영하 4도까지 떨어지는 등 한파가 찾아올 전망입니다.",
-        "source": "연합뉴스TV",
-        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBiOE43UXNBSzdQQzVwRG1JVkdISFNHb0laTXc5SlJpMTg4VEtJdUJ6SFFhWkFycVIzSWlmZHVSZFVYdUZpekpQTWVYZnpBVWtTSzBuaFNYTmt1Rm1MUTY5MldQTE01UnM?oc=5",
-        "publishedAt": "2026-12-17T07:14:00.000Z"
-      },
-      {
-        "title_ko": "FC서울, 강원FC와 ACL2 8강 진출권 놓고 'K리그 맞대결'",
-        "summary_ko": "K리그1 FC서울과 강원FC가 아시아챔피언스리그2 16강에서 맞붙어 8강행 티켓을 다투게 되었습니다.",
-        "source": "연합뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5wd0FxMTVNRzZQR2xkOFJ5U0szUWc5WVBybm1tUGdiVS1rOUkwa0tBR3ZYem1IbC1LbFlwUzFVYWNYN0lLWTFrZGt6ci1XVDNuSDMtLWFzZXZ4SzjSAWBBVV95cUxNX1VMZnowc045N01SUXNFUDR4OVhST2xpeTNRNzlLTlpqckpTVkhDckgwYW9Qb1B6dHRrZ2x5SEU4TmNJV3UzT01EMkk4aEFaOWc0bUFGVzFOQmFTWUJrSk4?oc=5",
-        "publishedAt": "2026-12-17T08:20:56.000Z"
-      },
-      {
-        "title_ko": "현대차·기아, 서울경찰청과 2차 교통사고 예방 업무협약 체결",
-        "summary_ko": "현대차·기아가 서울경찰청의 사고 정보를 내비게이션에 실시간 연계해 후방 운전자의 2차 추돌 사고를 예방하는 시스템을 구축합니다.",
-        "source": "Chosunbiz",
-        "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE42VmdseHdwZG1BVU1yQ2ZXZzFLYUhJeFAyXzZIMzN3T3ZvMnExb1ZLV19KUmZWX2dPdjNGcUw5UGYxb0FRZ0FXT2VPeFp4WmJGMGVkU2E5NDJiS2ZmaWVpYVhHRkFCUC1MbkREcHc3YUl4WHMzc29ya3RkN0VKek0?oc=5",
-        "publishedAt": "2026-12-17T07:04:00.000Z"
-      },
-      {
-        "title_ko": "서울시, 고립·은둔 청년 지원 공간 '이음라운지' 사전 공개",
-        "summary_ko": "서울시가 외로움 해소와 사회적 연결을 돕기 위해 조성한 시민 소통 공간 '이음라운지'를 미리 선보였습니다.",
-        "source": "서울특별시",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LLTFOaEdiRlhNMnBMYjdwRzc0OEtKZlRHbDJiUWdMWHgtUlowRVhPS1p2U2RLcE1CVkZCVzRTVlBfSjBoOGYxTDZXY1RRR1k3SGY2WUh3cEk?oc=5",
-        "publishedAt": "2026-12-17T06:00:24.000Z"
-      },
-      {
-        "title_ko": "서울시, 청년 50만 명 대상 생성형 AI 이용권 제공",
-        "summary_ko": "서울시가 청년들의 디지털 역량 강화를 위해 청년 50만 명에게 AI 서비스 이용 권한을 지원하는 사업을 추진합니다.",
+        "title_ko": "서울 전역 및 경기 12곳 토지거래허가구역 6개월 연장",
+        "summary_ko": "정부가 서울 전역과 경기 12개 지역의 토지거래허가구역 지정을 내년 6월까지 6개월 추가 연장하기로 결정했습니다.",
         "source": "경향신문",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kNFl6RjNEcktJWGZBVjAwOExKejYwdDhIMkluSlYzU3VWejdfNUI3UzB6YnNHMXZad2pxV2FUOXVzMUktLU9Ua2V3ejdPS3RBNmpnZUh1MzM3d9IBX0FVX3lxTFBfVUNVeFFHWmJkQ0xwRldBYWtlTnpGU2JfU21PNzlGQ1dBVjhsNjY4RW1qNDVqMnZ1ZlpuTkhocmY5MHV0VFNkMzFVNFZUMFVEYUtyMDVSNnE2TzlWMmxV?oc=5",
-        "publishedAt": "2026-12-17T11:42:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9mQXpTanN1NFFqLVFZMDcxU1U5clR5dm1NdGpTWXRWWi1ZNW4wX0NTb3dHeFRzVXY0YTB6aXRlUXJ3UVJnZG5sMXRFSENTbEFFcUg2M0ZvNTZFZ9IBX0FVX3lxTFBFYl9kTmIxUlozTS1tajk4Y2ZsN2dPZS1RWWY2anV0T2QteTdJbDRoY0Y1bGJualdGLVZ4MnBaT3RjU0xNbk94OGRxNmkwSHRCcFVLRjFnU0xyUHk4bVEw?oc=5",
+        "publishedAt": "2026-12-18T05:06:00.000Z"
       },
       {
-        "title_ko": "서울 홍제동서 5중 추돌사고 발생…1명 경상·50대 운전자 입건",
-        "summary_ko": "서울 홍제동의 한 도로에서 차량 5대가 연쇄 추돌해 1명이 다쳤으며 경찰이 운전자를 입건해 사고 경위를 조사 중입니다.",
-        "source": "뉴시스",
-        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE03SFp5M3hmYWhXb1FlM0l3bTJfU3kxazJMTWF4Y2tpU3V2Y1c1MlBUclVNZ2RJd0J5bFJqeWVMRy1XM1otTk9Jd1VhcjNQTzNkeHpyY0oyZnFJcDRieTV3SdIBeEFVX3lxTFBaR1BDYXJSU0p6OXh5SlNkdTh3RlZQMm16Qk1HVy1KUG1WeVhZR2Rrcy0yeW10ZDRkXzdxS2pZWUtBM0tJLTZkR25zdTFJVHAtcXUwakxLVkVwT3BfWDNqejJFdHBHOTVYSUlTdXBHYlkwMWI2ZkdLQg?oc=5",
-        "publishedAt": "2026-12-17T09:34:38.000Z"
+        "title_ko": "서울북부지법 전체판사회의 개최… 사법·재판 독립 논의",
+        "summary_ko": "서울북부지방법원에서 판사들이 모여 사법권 및 재판 독립 보장을 주제로 전체판사회의를 열고 논의에 나섰습니다.",
+        "source": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE0yWUpSdDh5YVA4MllWU3BoeEs3VVhoaVBaTHNaVldUbFRBWWRHQm1NbGpoaHVpblI1ckxGVGV1cUhvMm5FY2N4YzJVWkl4R093SFBZYUlKbE9YNWPSAWBBVV95cUxOMDU4T09fYjd0WGR4TGxtWUluZHpvSl9MdUhvbUtmSXhtM3FDYVFvekljNTYyUUxtSWlfaENRajlVTmJHdWhSTWFjMWE3UmVHN3hsQ3UtdktoVUcySFo0M0M?oc=5",
+        "publishedAt": "2026-12-18T06:12:37.000Z"
       },
       {
-        "title_ko": "제4회 서울희곡상 대상에 박홍열 작가 '송달된 것으로 본다' 선정",
-        "summary_ko": "서울시가 주관하는 제4회 서울희곡상에 박홍열 작가의 작품 '송달된 것으로 본다'가 최종 수상작으로 선정되었습니다.",
-        "source": "더프리뷰",
-        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9LMktIUUFfSWsyYVlmMWRUaXM4ZnVUVkpCTGVIZndOQWFoT1hPRzZUWWZZeUZrX19xZkY5S2hKekp2eHFsUy1GUzJ4bWJ1M3ZEOE9aY2pLWE9hc2xIdUhHQkltNzFUOS1uY3JaQjN3?oc=5",
-        "publishedAt": "2026-12-17T15:17:00.000Z"
+        "title_ko": "겨울밤 수놓는 '서울빛초롱축제' 개막 및 관람 포인트",
+        "summary_ko": "서울의 대표 겨울 축제인 서울빛초롱축제가 개최되어 다양한 빛 조형물과 미디어아트로 시민들의 시선을 사로잡고 있습니다.",
+        "source": "서울특별시",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iaHJkQUhIUFhOa29WZU93ZzBfcXZ0WV90eEw5a2dOR0sxdXo2U2draVI1QVdiVjhTS21wYktNZkZ0NFdJS0VJbkdnaDJQVVhnRGZXd09mb1A?oc=5",
+        "publishedAt": "2026-12-18T05:50:38.000Z"
+      },
+      {
+        "title_ko": "서울시, '세계 5대 도시' 진입… 2030년 글로벌 톱3 목표",
+        "summary_ko": "서울이 글로벌 도시 경쟁력 평가에서 세계 5위에 올랐으며, 서울시는 2030년까지 탑3 진입을 목표로 도시 정책을 추진합니다.",
+        "source": "SBS 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5BWkNoWTMzdm1hYlpZa2RqVlVJVkFaN2tiZklCTUh2cm5aMGh5NUhxcjhSdG0xanQ3bllld0JMV0tLa1BPam5TRUI3Z25GT3oyMV95MXFpM3c3dHhFRXZTcGthaWRSRUsxaWfSAWZBVV95cUxQa2w4OGlfUVVVZ0tzLXkyMFVlX0g1ODVSZThHMTQ5VmpGTmk1N18zZHphQURiVFNsM2VxWGlidVByTWxGSUZlNUpWNENvdDJTa0t1QmFaWU9lUF9jbTN2RVFYdWVGbUE?oc=5",
+        "publishedAt": "2026-12-18T03:36:40.000Z"
+      },
+      {
+        "title_ko": "서울시 교육복지 '서울런', 강원 홍천으로 확대… 9번째 지자체 협력",
+        "summary_ko": "서울시의 온라인 교육 지원 사업인 '서울런'이 강원도 홍천군과 협약을 맺고 전국 지방정부로 확산을 이어가고 있습니다.",
+        "source": "서울경제",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBDZ3Ywek8yc2hGNnVsWW9xOUE1V3VJY1dUNlRXOEQ2cUFvSDZZRjdncHEzZEV1bUVJQjJWYXJXSjR3OEZMTzB3R3kxbUJpUTUzZHfSAVNBVV95cUxOUC1teUM1WjJEaFV5RHJNTE94alVfTnRlaE1vWUJ2NDROOEk5Ny1xTHIwa3pPc1piNHpLRkM1aTF0emtGM2dQUkhXYkV4ZTVyUmVtaw?oc=5",
+        "publishedAt": "2026-12-18T01:30:00.000Z"
+      },
+      {
+        "title_ko": "서울 동대문구 전농동 여인숙서 화재… 2명 중상",
+        "summary_ko": "서울 동대문구 전농동의 한 여인숙 건물에서 불이 나 투숙객 2명이 중상을 입고 병원으로 이송됐습니다.",
+        "source": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12ZGhhSEhxSG0wSkE5RzQteGw0VmNXRy1qVTFCczZ6cVVWNnJWbnhQMTlFQ3d1VFFNV2VfdGY2c0o4MGhENkd5LUdqcHVFeHd1QkFWeGdRQVFXdWY1SVhzYnhSeHNRb3pkMVowd0ZMWC1MXzVSbXdSTw?oc=5",
+        "publishedAt": "2026-12-18T05:36:33.000Z"
+      },
+      {
+        "title_ko": "서울 도시고속도로 5곳에 AI 돌발상황 감지시스템 도입",
+        "summary_ko": "서울시가 도시고속도로의 역주행이나 도로 화재 등 2차 사고를 방지하기 위해 인공지능 기반 감시망을 구축했습니다.",
+        "source": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE84YTB3M1h5cU95bzBWbzFuc21oNE5rSEQ3eGJwYnc3LXB4WlZpUlRlXy1CODJibkxWNjVnVTBPb0hYRW1SNWNmd2Y0dG1CQVYxVDQyN0xySGJseU3SAWBBVV95cUxNSkZEa09Ndk9ZNmFyYmozdzI3dGdtbjd4VzRsb2QzaVh3UHFicVMyRkl2ZG5xeS1GQ1NDZkdBaEEyOURFR3ByVWtQcjh0M29BQU0wczZ1U2tRSWY0MnBLN3Q?oc=5",
+        "publishedAt": "2026-12-18T02:15:01.000Z"
+      },
+      {
+        "title_ko": "김동욱 서울 도봉구청장, 1심서 벌금 90만 원 선고받아 당선무효 피해",
+        "summary_ko": "선거법 위반 혐의로 재판에 넘겨진 김동욱 도봉구청장이 1심에서 벌금 90만 원을 선고받으며 구청장직을 유지하게 됐습니다.",
+        "source": "미디어재단 TBS",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQlpFYXg3RjB6MUJ1dTIzZ1p1UTlRRDAxb0hDQ3hNcFRHa3FPWnIzZjR0NEhJb29IZ3dMeGI2ak55bVl0MktXWWNPcDNNSm5MVmt4LWtTSmJvYlE3aTFlR1dlMUw4YVBDSkhfXzl6dWZxNzM3a215WlF2bGpnTFlURzRDWU9JQQ?oc=5",
+        "publishedAt": "2026-12-18T04:39:00.000Z"
+      },
+      {
+        "title_ko": "서울 청년 50만 명 대상 유료 AI 서비스 1년 무료 지원 사업 시작",
+        "summary_ko": "서울시가 청년들의 디지털 역량 강화를 위해 유료 생성형 AI 도구를 1년간 무료로 사용할 수 있는 접수를 개시합니다.",
+        "source": "포커스타임즈",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBIN1hpdTlkSlpGdG1NQ2VUTmdXUG9YNnFrYV91NmszMWFQNXJfTC05bTNHRHp1aUxxQVRNbE5GQXI0eUxhdHBRdVhpZHZsQ0dicldVNnJQRm0?oc=5",
+        "publishedAt": "2026-12-18T03:10:33.000Z"
+      },
+      {
+        "title_ko": "FC서울 안데르손, 전북전 환상 중거리포로 K리그 '이달의 골' 선정",
+        "summary_ko": "FC서울의 안데르손이 전북 현대와의 경기에서 기록한 강력한 중거리 슛이 팬들과 전문가의 선택을 받아 이달의 골을 수상했습니다.",
+        "source": "연합뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5FNGJYZXE4eHZ0bUhkV2tMdzE5YVprVzlsRmduMG9XOUdLUlRIX0E5am55OU1LMm9tRjlXc2NhelE4V0Yxb3Y4WUhiOXFKVFE4X21DN2xBdXJLMHPSAWBBVV95cUxNYVJmdUdadmV0T0V2N1dUQkQtNkVyZHpiVnFaV3U1TEJwRVcxcldwU195OEUyVGdSYnhEYVBIWFpWOUkwdUZnVUgzN1BRd0JMWkVNNjJ0dmdUOG5xYmk5Ym8?oc=5",
+        "publishedAt": "2026-12-18T05:31:35.000Z"
       }
     ]
   },
   "paris": {
-    "fetchedAt": 1797531315327,
+    "fetchedAt": 1797574861352,
     "articles": [
       {
-        "title_ko": "파리 경찰청, 19일 대규모 시위의 '레퓌블리크-나시옹' 행진 구간 금지",
-        "summary_ko": "프랑스 경찰이 19일 예정된 전국 시위에서 폭력 사태를 우려해 파리 중심가 주요 행진 구간을 금지하고 정적 집회만을 허용했습니다.",
-        "source": "Le Monde.fr",
-        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxPNGdlWW9fcEZjRmNuY2hIai15cWRWQUFrZ0g4eTRQcjhPYmxXZWlXRzNFNE85OTY0RS1pM1FzMU44M2RhczVRVXJTSWUxWHg2UUdzUjBla1dsaGQ2bWlRZ2ttSGdfQXktMXI0THA2SDRMbGtlWWk5ZnhMQktELUF0cnk5STVEbEZsaG1vdmIyc2N2TXZUWUgyMUlneG5DR2xjMDRIR3FSM04zVHBLX201cjlYN3hXaWIyQ3BkRVVaZmlzZ21EUjl5blBLTWF5d1ZXUkFFdTJxeldMazNNZHZXZWIzMGZrUFh2ZFl3M1dCQnZoQ3RHd01ycFp6cTdLeThjSC1zMWxpRzZ4cko0MEJxX3RtaXlkamFRMGZXOXQtR21LcklOQ1FoSmFraXFRUQ?oc=5",
-        "publishedAt": "2026-12-17T12:49:00.000Z"
+        "title_ko": "파리-툴루즈 철도 노선 탈선 사고로 200km 구간 심각한 손상",
+        "summary_ko": "파리에서 툴루즈로 향하는 주요 철도 노선에서 시험 열차가 탈선해 대규모 선로 손상이 발생하며 연말 귀성객 교통 차질이 우려됩니다.",
+        "source": "Le Figaro",
+        "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNMXBSQmt6RXpfOFRsX0RPTnhLNWpJbEJpWG5ZUkpkTlM2WTJuenpGRGU4WGlwSGhnTjZXNDJBbTFYdTFycGhmMG5zckhNNmpNODV0V21mMEZmTGxFV2ItVU10V0xiNUk1YUROZXNYUV9kbDlpMHRNVXI0SWtvRHZWbllWT21XbkVwOXZ3b2o0ZjR2cl9Tang2SHIxSURvLWNZaU4zWnhER0NDYV9vM1QtOUxWMTFzTTF5c01hdUZsT2t3R092T29udFplcWNfMGROMFR3Ug?oc=5",
+        "publishedAt": "2026-12-17T19:05:32.000Z"
       },
       {
-        "title_ko": "파리시 주차요금 인상…유럽 주요 도시 중 최고 수준 기록",
-        "summary_ko": "파리시가 대형 차량 및 SUV 등에 대한 주차 요금을 크게 올려 유럽 수도 중 주차비가 가장 비싼 도시가 되었습니다.",
+        "title_ko": "12월 19일 파리 대규모 시회 집회 앞두고 당국 경계 강화",
+        "summary_ko": "프랑스 경찰 당국은 파리를 비롯한 전국 70여 개 도시에서 대규모 시위가 예정됨에 따라 삼엄한 경비 태세를 갖추고 있습니다.",
+        "source": "BFM",
+        "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxORFZyTlhfdHp0cFNvMDB0WDNzd2dWSkFnYnYzTFZyVGlRQkZvVlRBTlRUVEI3Y1diUEVaQnR3ekJJbDFfZFdZTl9WSkpibzJaeWlFVHJ3TVhncXlqY1R0Uy0xWXczTkZraWlFWW53cFZNU2RVYTlTTklEWll2Y2c1UEFWU092ek9aUnk2Nzd4Z2U0Q18zSlY3SVctOFlXaDUtYW5NZWM0Q0diM0VnYlJGcWFPaGpCbXRMSVdZMzRjcUhKaEFaSUxfRXVrRWYweUl5a1FTdzllTU5rcmpEc2szOU5oWVNEbXF5dVhaQ1IwUmgxNE14M3lRWDVEdnkyVGJrUXppdnhJRnZCXzdMb0JpZ2w1TmRybUV6ZkwyaVZPaFRraUt6OXY0ZUpwZG0?oc=5",
+        "publishedAt": "2026-12-17T20:43:40.000Z"
+      },
+      {
+        "title_ko": "파리시 주차 요금 인상… 유럽 수도 중 가장 비싼 수준 기록",
+        "summary_ko": "파리시가 도심 차량 승용차 감소 정책의 일환으로 주차 요금을 대폭 인상하면서 유럽 주요 도시 중 가장 높은 주차비를 기록하게 됐습니다.",
         "source": "Les Echos",
         "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMms2alZXQ05JV3lkb0xVNENNUV9XeFFndGZkdWF2bkFFaVc1QVFjZ21JODRKUkc4azRiUE5Vbzg4aHBtYWxkd0E3NUdXeGlaN2dvMlppNEVQWWpKaldtRUp2N1dpWFBaMkRFZTVnWC1nbXJFRDgtU21pQzJ0RjVUa211N3BTcF9ROUJsTFNWelJzRzQydGtzUV91T3Q1aXVJZi1Rb3lnNnMxVEREeDVMRU5rYnIzcXNZcFNpcDJWWTVxc0NFWDY5S1ZuaFgzQU9WMG1wckF2OHVJRGdkeS1fNA?oc=5",
         "publishedAt": "2026-12-17T15:20:49.000Z"
       },
       {
-        "title_ko": "노트르담 대성당 새 스테인드글라스 교체 둘러싼 '위법성' 논란 과열",
-        "summary_ko": "노트르담 대성당 복원 과정에서 기존 스테인드글라스를 현대 작품으로 교체하는 안을 두고 문화재 보존 진영과 관계 당국 간 갑론을박이 이어지고 있습니다.",
+        "title_ko": "파리 랑글 타워 최상층에 몰입형 예술 체험 공간 조성",
+        "summary_ko": "파리의 새로운 랜드마크인 트라이앵글 타워 정상부에 관람객들이 감상할 수 있는 미디어아트 기반 몰입형 전시 공간이 들어섭니다.",
+        "source": "Beaux Arts Magazine",
+        "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxOMHUwTWxhTERzZm9ONEkxYzY4THg5cHVyU3huQThua1hlTlR6aEdLUXlSSl9mb3NJTTR6R2tERGZxSEw2VFJoY2hTWkJYRWdpeHpaSGVFNm9BRjdibU5sZGtDaWVpamg0UFV2eDFqLS04d1Q5RkY0TEFqSWpuZTFPMl9rbDhWd0xUb0tmaVNhQjl5dF9IVl9LUEhHa2RUc3NpWmxmeWpfakhZUFhsRWM0UjFEa3BMbXU5YS1ic0NYU1FvQmFueFV6cnRVOF9seEFYdmtJUVgxc09ZOGZSUDV1d3RyVDZuZkFLcTU0enE4N2t0NnV4ZGdGZ2xCTFNYdw?oc=5",
+        "publishedAt": "2026-12-17T14:00:53.000Z"
+      },
+      {
+        "title_ko": "마리 엘렌 파비아니 변호사, 파리 변호사회 회장으로 선출",
+        "summary_ko": "코르시카 출신의 마리 엘렌 파비아니 변호사가 파리 변호사회의 신임 회장으로 선출되어 회원들을 이끌게 됐습니다.",
+        "source": "Corse Matin",
+        "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOcnJFbDQ5NjlySTAtcHBSRTl3ZTU3MjFaZEcycmNlVE9VN3gwQ2M3akJVbjRmVjBYdVBadFBSbE55X1hEWDI1el9rYnZSLWIzd0ZGRl9NX25EUUxZS2FNbHNrOEpRWHU3TWY2bENLSW1MMVZielNJX3FYelhEbjh0RWJ5a0RGSXRHUFlwTHpyTlozX2Fmc0lzUnRrZ1NmY0Vxb2M4Vnp1WGNKTFRoZFY0dEdiTWphd3h1SEpwVA?oc=5",
+        "publishedAt": "2026-12-17T21:30:00.000Z"
+      },
+      {
+        "title_ko": "파리 호텔 돌며 관광객 가방 턴 상습 절도범 체포",
+        "summary_ko": "파리 시내 주요 고급 호텔을 돌아다니며 투숙객들의 짐을 은밀히 도난한 전문 절도범이 경찰에 붙잡혔습니다.",
+        "source": "Actu.fr",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOQUNVNzJFS25Bb2ZYWllBbno0U0ZncndscDhhcEY2RHgzU0pMbXN2Zk5SdkN0R2E5WmFjbTVTSVRFRlJBbDdMMEtmU1lBWVpVOUEtRWNLRzN2aUxqUldVdHpXdTh5ZHdUZjdBQzRoRlltUUMyY2k0UGFqcWtyVTBjcnlyLTVFZXc1X3ptN2YxSU13N3U1Ylk5RE9la0VvOGFYNUtkNU11ZkpiV2ZHZzVmbll3UVdWUVlZWTVuNXRhZEtVYmk1dWFiUENacUZRTml6cTRia09WWnZFTkpZb2FRNXRPNm9zS1NVdjN5YTBPVE0?oc=5",
+        "publishedAt": "2026-12-18T05:16:02.000Z"
+      },
+      {
+        "title_ko": "노트르담 대성당의 현대식 스테인드글라스 교체 논란 격화",
+        "summary_ko": "복원된 노트르담 대성당에 새롭게 설치될 현대 작가의 스테인드글라스를 두고 위법성 논란과 문화재 보존에 대한 공방이 이어지고 있습니다.",
         "source": "Le Figaro",
         "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQdERXYmp4bEdoTEdSZHI1ME1rTnpXdGpXTERHNHppVE5xeVhZc2x6dTZUaGFaQ3V6T3VnUEo4TzFhSHEzV0RmOXdreFZrSzlsUk5RcWRFaTBLV1I4XzBqSDRYQ1I0UFZheEV5MURNSU9yOGRUMHdOVzJQWFBPWkVFWlNBRlBrWTI1SHkxVjJoYW5mZHU3aTBXcE16bE5OMGRvS25kNVdoM2NXLVVzUXRSR1hjeTl2ckpPQndBOFg2TUN6LXo4ZHBKcDhGV3FqSVRBX01VVW9tS3BBSThwV1FraTZ1am9XZk0?oc=5",
         "publishedAt": "2026-12-17T16:00:22.000Z"
       },
       {
-        "title_ko": "연말연시 파리 연극 무대, 다채로운 명작 공연들로 관객맞이",
-        "summary_ko": "겨울 시즌을 맞아 파리 시내 주요 극장들이 신작과 classical 연극 등 추천할 만한 다채로운 공연 라인업을 공개했습니다.",
-        "source": "Telerama",
-        "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSVlsSWhnMU02eFU0dVJZc043OUV6cmdDNzI0NUJoT1lGZEFMbGVKYVM4WU1oZmZZVGdGcEdnWkl2S1I0Rlo5Xy1sZDhhWkk2bXJYUEp6S0MwWTlUemg5SE84dmRmenRldHRCaHJvSFMwaWhqZ2NJZEU4Nk55ZjJGTkZrYTIwNGNuclNJam1QVUNiWnQ2WnNLRWxDdDh3UHBmLXllQjZ1Q0VwcEZiZDdWZHNrdzZfUVE5Z2I2azBn?oc=5",
-        "publishedAt": "2026-12-17T06:32:00.000Z"
+        "title_ko": "파리 명품 백화점 BHV, 매각과 존폐의 갈림길에 서다",
+        "summary_ko": "파리 중심가에 위치한 역사적인 백화점 BHV가 경영난으로 인해 새로운 인수자 찾기와 운명의 결정을 앞두고 있습니다.",
+        "source": "20 Minutes",
+        "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTTVSUk9XVm9LNGxHQ0tSMjY1djkzQ0hkeVhkdERIcHcyMXNaRkxGZXNIQ0hicmxJdGh5Z2lIYXhzM1dadVY0VFRPMFRWM0ltbjI1T3NfQjVTMWc5R05vTENkUV9wLUlvSmcxbnkwS0dhUHEwQXJ1cEwzX0ItaGRvR3QzcGdMbUNmOThhSC1rTXM3NURnQ1dSZE9PYkxCM3VG?oc=5",
+        "publishedAt": "2026-12-18T00:37:00.000Z"
       },
       {
-        "title_ko": "전기차로 재탄생한 시트로엥 2CV, 파리·리옹 이어 브뤼셀 진출",
-        "summary_ko": "프랑스의 명차 시트로엥 2CV의 전동화 모델이 파리와 리옹에서 큰 호응을 얻은 뒤 벨기에 브뤼셀 시장 공략에 나섭니다.",
-        "source": "Turbo.fr",
-        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOMGVjdWtfYkJTellHQ3RQTjY5aDRacUxVc0YwOFo4OW9raGJmTWwybnk5a3RPZmIwV3E5VEEtOGpqNzh4Ml80OGF0TlZUeGtyX1FUT2RDOGlWV1kxeHhrWDFHa1FRQzhPQ21zaXNnRFUxRE5KeEtTVXNBZGdfZllSekgyNEgyUTU3ZGFtcjRLU2c0MHduM05aSzRhSzkzMm93ZzVnZFl5bGFyVE95U09Bb3ROclRmRmVhdG82SHc3RVVoREJRNU04ZmMxYVd6bWR3TWZxRnUtYw?oc=5",
-        "publishedAt": "2026-12-17T10:27:44.000Z"
+        "title_ko": "파리시, 한파 대비해 알 드 블랑 망토에 노숙인 200여 명 긴급 수용",
+        "summary_ko": "파리시가 겨울철 추위로부터 취약계층을 보호하기 위해 공공 전시 공간을 임시 시내 쉼터로 전환해 노숙인들에게 제공했습니다.",
+        "source": "franceinfo",
+        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaWY4SjBNX0M1Yy1STWYxellaSEFFbDNQcVMyVmVuXzJiRzd0Y3Q5MnZLWlJKU1lWcUdFSk9kaERmMTBxQlhIdUtKU1o0MVF4VnVUdndhalkxNTNnRkNrdGE2S0Q4TnFiaW1RZW9nY2FkcnpZelZJLTVoSG9iNm5qV1U3QUFuMjBqZHF2enRzNXpUR1o5ZkxpRF93dEtXNDE0VHk1OUlDYVlteFk1b3BCMnFiVDRHRTlONmxBZ3docm9XdFdXbS1yUXFJRkhSeHNxMVduTUVSa01OdDlFblRLQXA0dENaeW1peXktOE9TWkU1RjZVY0c3ZXRCSGU?oc=5",
+        "publishedAt": "2026-12-17T06:50:34.000Z"
       },
       {
-        "title_ko": "파리 샬탈 고교 봉쇄 시도 중 빵집 주인 봉변…2명 체포",
-        "summary_ko": "파리 시내 한 고등학교 앞 시위 과정에서 인근 제빵 업주와 충돌이 발생해 경찰이 현장에서 2명을 체포했습니다.",
-        "source": "Le Figaro",
-        "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQMDZNZ3NCUEVvUVk1MjdMdmxKS3VpU0tDakhGb1NfVlotV3hHaGxLa0JxSjZLcWVaLXRjYmxrN0JMR1dEa0x1NzNCWU1TY2dCNjZZWTdzM3FvSnVrMDZYWEp1RjVXV3JxbkU2d3dMVi1QdmMzOUxxNmVLY1B4bmU4eWplTFVBZklodHROb0hoVVpHb2RKNXEyQzBuZndVUWg5X0NMTGhpRTd6RnFmRkxzYkhSSHhpYTBhTTVaYjN1aW9DMkU4SWxpMno1a21aYl9iZEEzUWxSbERIMmZjdFRrVmtlWG1DdDN3UTlV?oc=5",
-        "publishedAt": "2026-12-17T15:15:14.000Z"
+        "title_ko": "대형 썰매장과 관람차가 펼쳐진 파리 크리스마스 마켓 개장",
+        "summary_ko": "파리 도심에 55개 오두막 부스와 썰매장, 대관람차를 갖춘 성대한 크리스마스 마켓이 열려 연말 분위기를 더하고 있습니다.",
+        "source": "Paris Secret",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1qYnNIUVY4cmNYUEVNWDNyejh5T29rczVpNW1QZm9mMW9mQi1JSTZyWVN1dnI4dlVaVmNnem1hem9RYTNBcjVidlpvZUFRdkFld1hrMGtPVHdPTllLaWFSTTRIWi1henM2dVE?oc=5",
+        "publishedAt": "2026-12-17T17:00:00.000Z"
       },
       {
-        "title_ko": "파리시, 노숙인 300여 명 겨울철 긴급 임시숙소 수용",
-        "summary_ko": "파리시가 기온 저하에 따라 시청 앞 광장에 모인 노숙인과 아동을 포함한 300여 명을 공공 시설에 긴급 입주시켰습니다.",
-        "source": "Le Monde.fr",
-        "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQSW9FUlB6V2E2YTBXY0t6bnZIUGVYMER5TU5ZUEZlT0htdGdvTVlUTkxhd1JJYXZQcjJPbHJZNW04OGlWV1ZOZlVnRV9ROXlVQ0tUa1BMQ3VDNmMwVXJoY2dERjNhWi01Q0FrZzJKQ1QxQUxYSENjVWVrVVVqbzZfVkVPUk9KSEV3YW41d1MtR2hkMkwzR1NrcXluOFVaNmRXWng1ZWVlRTVoQVBobmdCQk5uNnBhM01ocGFPeE1WNFJTQnE2bktEdGtiSVY2TnVPYW5weGVnalJKU1FRMzY1OWJ0bjY0eHJzMGRXdW1pMjk4TzF3V1RqWDloVmY?oc=5",
-        "publishedAt": "2026-12-16T22:02:47.000Z"
-      },
-      {
-        "title_ko": "파리 생제르맹, 인터콘티넨탈컵 우승하며 세계 정상 등극",
-        "summary_ko": "PSG가 결승전에서 마멜로디 선다운스를 꺾고 인터콘티넨탈컵 트로피를 들어 올려 최고의 한 해를 마무리했습니다.",
-        "source": "Le Parisien",
-        "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOaUxLMTJjbWpwQW9xSTRheXM4dWlyMzBYNGZsVE5CN2VLb0Q2RXYzMWoxdkRTeEpLeTZ3SUxNZGFZSUZyZ0VKaXNqU1pZNTVzMDlZdE1ibUJhUnpBRE1TVGNGUUZ0b1B3SThmTGNNaGtCY1pfMGVFdjZuY2FUS2hwUnZNVm9jdUlQRGM1Q0JjdTY5cURSeFgyMGw2Nm5jYkVvNkZydlVvUmtIYi0xVzZ6N1ljUjlFMjlSZ3JsSjJzeGMtUmdUTXAxTDJEcGpYcHZfVVQwNVJjUGRLVVp0bkV5eE81UnRIUGtob0tmNXhtZG94dFU1Z0g4WVRsYkx1QmswRzF4R3MwVU5PUQ?oc=5",
-        "publishedAt": "2026-12-16T21:27:25.000Z"
-      },
-      {
-        "title_ko": "파리시, 시내 8개 수영장 인공지능 익사 방지 시스템 철거 결정",
-        "summary_ko": "파리시가 오작동 및 효율성 한계를 이유로 시영 수영장에 설치되었던 자동 익사 감지 시스템 운용을 중단하기로 했습니다.",
-        "source": "Le Parisien",
-        "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOeS1NYVpsczU5SUpHNzdvSTJDUlpOa2JYREdreWdMOC1OUzVsWVFBZmY5aTZDdjJrd1phU21NQWV0SGpDUDVXYzdxQzFxWUt5RzhOeGlUNjZqMFVIakcwZGlrbFZWc3oyMWw3ZkdPdlhSb2NIRk1lbGtOWHhUWDRQSjFPYUQ4MUZTZkJTWF9zTVZmeF9fbTZrcUszU2lBSnFVMVpEYjNoYnNFTWVvQnZhMnpUdUNqZ01aLXNla0tIRmdJSlVHSnlFdHJpeUd4YjFhZFlhQ2xMcVNZMFY1b1dmclVTQkdlQU92Q29UZlJhTmtTbDlUckdBMUg2TUJzc3lsbksyVEdENmpTdjc1TFcxVUtHM2I?oc=5",
-        "publishedAt": "2026-12-17T06:35:00.000Z"
-      },
-      {
-        "title_ko": "파리 공항 노사 극적 합의…크리스마스 파업 전격 철회",
-        "summary_ko": "파리 공항 경영진과 노동조합이 성탄절 연휴를 앞두고 임금 및 근무 조건에 합의하면서 예고되었던 파업이 철회되었습니다.",
-        "source": "Le Figaro",
-        "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPVXZVa0kzcUt5bkNJYS10emJFTUVmekdlSW1ZZU1vZk5YV1BoRVYxcjVMWlZlSjR0Um1DOHlaWlBnVWxLQ3BzSDItdE5hVDBKS2p1dUxDUjFiTlU4TTVmVTRnekVvWm4wVjZic3dFb2M4NWtic0w1WkM0b3hnQV80OV9oUkxCaFYyWlJPaWFLNnNDUHpEMnJrWWVPdmkxdnRMcmFGUDJCWHp0WVVia0dmUmgycUhfeUlWdzV4MlQtZDIwNzgzMk4tZEtobnphVEFzUXhGRFVWTWNhQ3FOSWxGNm1XZlNTZw?oc=5",
-        "publishedAt": "2026-12-17T05:42:44.000Z"
-      },
-      {
-        "title_ko": "오르세 미술관의 이동식 전시 트럭, 오트루아르 지역 순회 방문",
-        "summary_ko": "파리 오르세 미술관 소장품을 탑재한 이동식 미술관 트럭이 오트루아르 지역을 찾아 문화 접근성이 낮은 지역 주민들에게 작품 감상 기회를 선사합니다.",
-        "source": "Le Progrès",
-        "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVDlMU1hjU2c3RUJQeXA0YlFMb1Z2bjBwdjM2UW1TRHZEblpMdi1OeHMtRlYxRjYtUVIyM1dqWUtTeHJTdjlkNzdyMDNVNGoyeEJUTkkxbWYwaElaNmRJcnZFX2JUQ19XQmJ5UnU2Yy1KVW5OYWhlQTZjbjJfZy1xbTNMSnhTQWcwSEVIZ2p5WE1oUzF2YjRzQ3ZoY2lEcHlFMVdZRXVuVjJSTmFGczJDd3dn?oc=5",
-        "publishedAt": "2026-12-16T11:00:40.000Z",
+        "title_ko": "카사트, 모네, 세잔… 파리는 '전시 과식증'을 줄여야 하는가?",
+        "summary_ko": "파리 내 주요 미술관들이 유명 거장들의 전시를 쉴 새 없이 개최하면서 관람객 피로도와 예산 낭비에 대한 비판적 논의가 제기되고 있습니다.",
+        "source": "Connaissance des Arts",
+        "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPVmFVZ1F0UHUxSDRTQjZTeUd3LVNPUWp6aVlkZ3dJMXZ1UWdtYUg1d0U2Q0laX05wdDVHbE1aWGxVM0NPVGJrR1Z3TXdWYlcwV3dlN0Q1RnJoUEZQMnNWTFU5VlhoaEdPX3dQVnI0ckV0QXNhV0VkSzBwTzFJa3luMlV6cFFEUmx0VnJ2TEg4Y1Y3Y0YwR2dIVnk3TmxsNUNhVUdhVzFWaHZWTjhfaDY2TnItZm9Idmtqa1BmQjAxUGQzcFFIOTM5VXRNOVF1YVhlR2RiV2NVYw?oc=5",
+        "publishedAt": "2026-12-18T06:00:03.000Z",
         "pinned": true
       }
     ]
   },
   "austin": {
-    "fetchedAt": 1797531315327,
+    "fetchedAt": 1797574861352,
     "articles": [
       {
-        "title_ko": "미 주택도시개발부, 오스틴시 주택 지원 프로그램 주거권 침해 조사 착수",
-        "summary_ko": "연방 주택도시개발부(HUD)가 오스틴시의 주택 정책 및 노숙인 지원 프로그램이 공정주택법을 위반했는지 조사에 나섰습니다.",
-        "source": "KUT",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPSmpzRUtXaFlFbXBxOWNlU1VaWG1HVFdoMGNJRWszckpWai01akNmbnFwQ093VFJHMk5ub3JHRWNJcEs2UjlGcG5sVURjblZWYzJTRWdsVEhzcXQ0c1FmMXJ1RjNQYy1hSUFIeE5aZ2hySjJSTlloQ2t2X1JGNGNhbmQ4OUVJMGlnSVJUNDdGMU5vQjV6eG9iVTN6WFM5WnBiRGpNMF9IWQ?oc=5",
-        "publishedAt": "2026-12-16T22:52:07.000Z"
-      },
-      {
-        "title_ko": "오스틴-베르그스트롬 국제공항, 텍사스 중부 경제 견인차 역할 입증",
-        "summary_ko": "최신 연구 보고서에 따르면 오스틴 공항의 확장과 여객 증가가 텍사스 중부 지역 경제에 막대한 파급 효과를 가져오는 것으로 나타났습니다.",
-        "source": "Community Impact Newspaper",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYlhBNFBtQndzSjV6WUMwOGRWWVpqa3RTY2sxdUk3R1dpNThDOUN1cXBRLUtmeWxRQ0pmb0tJbG9DTFRBUDU2NDFheEdfYk9Fc2FkMDg2NzNqMHhhR19JUVpMSTRTOGpNUmlYd05oVHE2TnppSS1ZQjJ6MUt6d0JfbVNZN0dqanUxZkZwTDZmZzNzemRJd3EzR3JlbElIbUF5V1FBLWVsQUFmSmh3aU1UREJISVc3LUJRRS1zWEt4bno3bXJY?oc=5",
-        "publishedAt": "2026-12-17T14:14:18.000Z"
-      },
-      {
-        "title_ko": "오스틴 다운타운서 유혈 칼부림 사건 발생…1명 사망",
-        "summary_ko": "목요일 새벽 오스틴 번화가에서 치명적인 흉기 난동 사건이 발생해 1명이 숨지고 경찰이 수사에 착수했습니다.",
+        "title_ko": "오스틴 다운타운서 칼부림 사건 발생… 1명 사망",
+        "summary_ko": "텍사스주 오스틴 중심가에서 목요일 새벽 흉기 난동 사건이 발생해 1명이 숨졌으며 경찰이 용의자를 추적 중입니다.",
         "source": "KVUE",
         "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOLWh6cWxaVVhuTmE4Uk1BMC1wODd2SGdOQlNkakJHYnRWaDh5SmZRX2VCRmdqYl9XaDNaMGFJZFFKSTMtRm14Z1hjc0J2Yzgwb3hvZFdfSlBmMldmQVdzd3VoU3R0UUZua0RrcTNPdkJHY3pqY2hFajVOOXQ3TjVEQTFtSFZlZlpkOEMxam5mYW81bzFQeDRQNEJEZmZFZ3BWbnhYeFFmNDBPRG9ELVpzYTM3Sl9HRmhtNHczcnFUOVB0NmpEcURXbEdiZFAwSW9SdDFyemNIYlBWUlBsU0VrSXMzazdFaFB1WkhNbUY1VWdwekh3a21ISlF3?oc=5",
         "publishedAt": "2026-12-17T12:56:27.000Z"
       },
       {
-        "title_ko": "테슬라, 오스틴 본사에 무인 로보택시 전용 충전소 신설",
-        "summary_ko": "테슬라가 오스틴 사업장에 사설 사이버캡 자율주행 차량 전용 충전 시설을 개설하고 운행 규모를 확대하고 있습니다.",
-        "source": "Tesla Oracle",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNMVhweURRWVBrcVJ4aDFVZy1xdXp3WHM0TmxzVTE5UWo1Z0xERnBBVzFxU0diQnVCME1mZmdxcjQ3ZXI1MWNnWlFvcUk1YkNNNklDVGRyUmYxWDFKNTltaTM3MGVqaUoxRVZBZmlyS0Y2di1Qb3lDa1ppWmVmQWptWHpqLUxPdmdLekgxc3JsckM4bjB2eEwyRFJoMzl0aTQ2SkN3cXBXdnZpUHBMdndNaUptQnRJTGEzMnRaOUVaUnZkcWhNYnJPYW1tcWwzWHMyQ1JEU0VhZ0M?oc=5",
-        "publishedAt": "2026-12-17T08:33:07.000Z"
+        "title_ko": "오스틴 100대 기업 중 테크 기업 비중 43% 돌파",
+        "summary_ko": "오스틴 지역 주요 고용주 분석 결과, 전체 상위 100개 기업 가운데 정보기술 분야 기업이 43% 이상을 차지하며 테크 중심 도시임을 입증했습니다.",
+        "source": "Austin American-Statesman",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPM1BMSXJIajVXTnZuYVdMalNJSTNVQl9QeE5vSG9feTZTWWlGQU5TTXNEZkFGcXk4c0ZiM0dyTFpmWDBIZW1oZWlQbmlNUzRhSTFYekxxMUVjRE9NV3RyNU5PRFNESzBuRDBaNkNxM1JZX0xTekh3ZkotRnhkN21wSFRyWHFWeWZoa3NrWA?oc=5",
+        "publishedAt": "2026-12-17T11:46:30.000Z"
       },
       {
-        "title_ko": "텍사스 전력망 전력위원회, 데이터센터 전력 소비 감사 결과 발표",
-        "summary_ko": "텍사스 전력 신뢰성 이사회(ERCOT)가 오스틴 및 주 전역에 급증하는 데이터센터의 전력 사용 실태 감사 자료를 규제 당국에 제출했습니다.",
+        "title_ko": "오스틴 도심에 정착한 앵무새 '몬크 패러키트'의 색다른 역사",
+        "summary_ko": "외래종인 몬크 앵무새가 오스틴 도심 환경에 성공적으로 적응하여 번식하게 된 독특한 생태적 배경이 주목받고 있습니다.",
+        "source": "KXAN Austin",
+        "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYWUyeElWZFNLbXRnZnhGR1dtWWN6NkVJZ0I0UVM0ZWducVEzNnpmaFlUcEVZZ0FGYW5laGlqam5aMmtvYUxoVWZrbzJUQkJBczBySFdwWFlEdzRkUDRQNVdnNW5oaGNMckpsSjZkR0QtbTVRZklET2JlUFhQeGpLa2Iwdm01M2V6bTNibjk4bF9UWGlE?oc=5",
+        "publishedAt": "2026-12-17T17:10:46.000Z"
+      },
+      {
+        "title_ko": "퇴임 앞둔 텍사스주 재무관, 직원 임금 인상 및 보너스 500만 달러 책정",
+        "summary_ko": "임기를 마치는 텍사스 주 Comptroller가 퇴임을 앞두고 부서 직원들에게 총 500만 달러 규모의 특별 보너스와 임금 인상을 결정했습니다.",
+        "source": "FOX 7 Austin",
+        "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQSWU3MmlQZU9Ka3JjU0RYRFdDR3JGMWRGU1hRUWhzZjR2UkVCUGktd28xX1RtaWZKYmJfeTdqTWZNRWtGclQtVERYMXJYYXdPLWJMc3puYTBST2RwQ21WaWZjdU9GMlpCakpoZHM0Tm9JeDBqYllqQk92UGgxNFFkMTRCRkZEV1owRFhMYlE3UWh4OUFZSzBzQ1VqU09aMUpUSlHSAacBQVVfeXFMTXhiZDZoWVA4UzdxbVoyU0VCeDdHVDJtd195SUZQNVJRcWtzcUJTVm83TjJaWXFxdDdWWDFnbThsSEF6Q3FDdF8wTEFZUVRfbnowWTR3V2J6SW9SU0ExSXhTUGNFTW5nbnhwWVNHT0VGbXVIYlJHRHJsVHFvX2tBalFzSm5aazRuTWQ5Sm1Kam9pNWdlekZTNzZ1Z09XT0xEWEw5azBuclE?oc=5",
+        "publishedAt": "2026-12-18T01:46:47.000Z"
+      },
+      {
+        "title_ko": "오스틴 버그스트롬 국제공항, 중부 텍사스 경제의 핵심 동력으로 평가",
+        "summary_ko": "최근 발표된 보고서에 따르면 오스틴 공항의 여객 및 물류 증가가 텍사스 중부 지역 경제 성장에 매우 심대한 기여를 하고 있습니다.",
         "source": "Community Impact Newspaper",
-        "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc1cxZUZ4ZTEyODJqLWdjVXQ0WEVlZGFDcmRvd185eEhjZWcwZTd5bW13OHdtNmlQeWRXSUU0MmJITUV0Q2pLQUhjQUUwMVhOR21xb1hwYzk5enBWUlRENm1IOTg1NmRRd19tTUZfNUF1TkpMVHNXZW02T3hzanF4SGZnQW1tVlRqZ3p0YVBMX0lLYVRFLVk2VWhuTkFaRVQwbXlnTG5NNG9kbXI0RG92RjNTS3NmR01kUHc2cmJKYnJrODBrelE?oc=5",
-        "publishedAt": "2026-12-17T15:12:29.000Z"
+        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPYlhBNFBtQndzSjV6WUMwOGRWWVpqa3RTY2sxdUk3R1dpNThDOUN1cXBRLUtmeWxRQ0pmb0tJbG9DTFRBUDU2NDFheEdfYk9Fc2FkMDg2NzNqMHhhR19JUVpMSTRTOGpNUmlYd05oVHE2TnppSS1ZQjJ6MUt6d0JfbVNZN0dqanUxZkZwTDZmZzNzemRJd3EzR3JlbElIbUF5V1FBLWVsQUFmSmh3aU1UREJISVc3LUJRRS1zWEt4bno3bXJY?oc=5",
+        "publishedAt": "2026-12-17T20:00:00.000Z"
       },
       {
-        "title_ko": "텍사스대 여성 농구팀, 리틀록 대파하며 홈 승리 달성",
-        "summary_ko": "오스틴 홈경기장에서 열린 대학 농구 경기에서 텍사스 롱혼스 여성팀이 리틀록을 상대로 압도적인 전력 차로 승리했습니다.",
+        "title_ko": "테슬라 사이버캡, 오스틴 외곽서 회피 구동 중 사고 발생",
+        "summary_ko": "오스틴 인근 도로에서 자율주행 시험 운행 중이던 테슬라의 로보택시 사이버캡 차량이 회피 동작을 하던 중 충돌 사고를 일으켰습니다.",
+        "source": "WSJ",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNRFhCejVnWTZOdGUxUjk4T0lBWTFWOUdtcXh1eThSM3Ewd1UxR0hLU1dWRXktLWV4Q0Y5eURjSGdKaVFsaGFadENIVHdYdWdMSkh6dUJPWWh6RnJ1dVdTNDVCVTRCXzlqWFBjRENTNnRpVVVVWm1uZDNIbkVvUnJxc2pyUlVEcVh2aVNZa3hiampYNVFXbkNJYndGd2ZXSDl0VEJoTTZnUmV3VGJPNVNHMA?oc=5",
+        "publishedAt": "2026-12-17T19:23:03.000Z"
+      },
+      {
+        "title_ko": "오스틴 교육청, 학부모 대상 총기 보관 및 안전 관리 강조",
+        "summary_ko": "최근 학생 총격 사고와 방학 시즌을 맞아 오스틴 통합교육청이 각 가정에 보관 중인 총기의 안전한 잠금장치 관리를 당부했습니다.",
+        "source": "KVUE",
+        "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOLVZIUnltTTZLVkw4d3JGLVd2QUZ4Q3BzcUNJZkVmTFZaR3hKbTZONzNSOUdjU2pQMzdxNHVJcTZkZjlGa0ZxaXJjdFFSYXc3QTEyVGZmdWJPX05kRVQwbWh4N1FMOEs1V0g4TllYV1pwVmlGYzc5Sk1HR21oS1VCcTg0SG1RNUtuSGdnd3ZPMHl4MFZCYS1RYm9xTTA5ZjRyRGhOejZwUkIyTWFOdjBnWEtoMmpDbTgwN0ZrcVNzWkZiX2FUTVk3QnIxV0ZZYzlScnhHT0I0b19TQQ?oc=5",
+        "publishedAt": "2026-12-17T23:36:28.000Z"
+      },
+      {
+        "title_ko": "바네사 푸엔테스 오스틴 시의원, 암 완치 소식 전해",
+        "summary_ko": "오스틴 시의회의 바네사 푸엔테스 의원이 치료를 성공적으로 마치고 암 세포가 완전히 사라졌다는 기쁜 소식을 지역 사회에 공유했습니다.",
+        "source": "KVUE",
+        "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNb0pRVGJQZ1g4NVNQaTBNb1B6VklMT2JaejBlZnEwMjZrVnEyQ0FaUjZfNGZCekxsNGE3cUZ0REJ2V0N6YnlGUFpsSlVfM0s3VHVfM2RYWFl1YkstODBkakdMTF9OM2JPSFhHaExxU3MtQnc2SDhuYlV1azNnZHF3X3VnSWRxVERoM1JlNXMtclNwblNuQmdIOFNqbW91RlpENFRtMHh1dnZpdm43OUZuX0dUSjJ5QXRiWkhzNmhabDZmcnhkNjgzeDAyeHoyQ2hTNXJ2MHZJMzBYblFESEJmdG8wSVk4Rm9Rd1Nzdw?oc=5",
+        "publishedAt": "2026-12-17T22:21:28.000Z"
+      },
+      {
+        "title_ko": "오스틴 시지정 지배인, 차기 소방청장 임명",
+        "summary_ko": "오스틴 시 당국이 오스틴 소방서를 끌어갈 차기 소방청장을 새롭게 지명하고 조직 정비에 나섰습니다.",
+        "source": "KVUE",
+        "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPOWFuOEpiMWhvaEpVc1AyY2N2V1U2cGhlUUV3YjFCMUpFRXpDcGdRVUQ2N1FTem1fbElhMTRyS0tkMngyQm9WU3ZGekhnOGt6U3I0TFp3c2J3U19oN1ppRnREcXc0TURhY3ZRUWtCOENrUkV3Wk5YejJMejg4QTEzcnA0UEtiblJ2aGRlR2l5eXBVa09McDBsb2ZzY0pJUDJVRS1OR09FT0VsLVBlck5FeGZpVnA4dWNPYnBrRF9icmRGLTRhdlY0MTRR?oc=5",
+        "publishedAt": "2026-12-17T21:41:04.000Z"
+      },
+      {
+        "title_ko": "텍사스대 여성 농구팀, 오스틴 홈경기서 리틀록에 승리",
+        "summary_ko": "전국 상위권에 랭크된 텍사스 대학교 여성 농구팀이 리틀록과의 홈경기에서 우세한 경기력으로 승리를 거두었습니다.",
         "source": "KVUE",
         "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNbnJYcWdteVdIaUk3U256WkhVVkhUQWxPTzdwRTh2cHdDeUJVZ2FRTVZkc0d4anJJckFtVEVjMzZ5Y1ZNdzhqQ3ItM3BZeThrUEpwQU9fR0hZdnJndnlIUUg4blZsVFY2OVBvUWhCckFsYVBSeTh0b3Ryalk4cFhWOFhUNWxnc2QwakNiQ3hQM2tndkR0TERWV0hBNUx5VTZYRG5Rd3hmQkl6ZmxQeEY4SC1yZGluNE1LdG9LSUNUNjNfTjdCaWpoT3NSYnVjM0pLYmdDWEFhNDRHLTZNWE5UNkJB?oc=5",
         "publishedAt": "2026-12-17T11:58:37.000Z"
-      },
-      {
-        "title_ko": "텍사스 당국, 연방 정부의 햄프 금지안 미적용 방침 발표",
-        "summary_ko": "텍사스 보건 당국이 대마 관련 연방 제재 규정을 즉각 시행하지 않겠다고 밝힘에 따라 주 내 햄프 관련 산업이 숨통을 트이게 됐습니다.",
-        "source": "Community Impact Newspaper",
-        "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxNdkpnQ0R5Y3JVM1RGcUhGUlpSaXRzM3hENWlVZlFXVk0tdHJDVXhTdFI2RWhUX0tmYjA2RFdpNHBhUjQtV3Nod2RsQV9JZFNnMl91LXpOUFZVU3h4NDQwa3h3M1NZTzdSekd2ak1LelpPTGFCdi1yZVdEREFPaktrSWg0UUJtYnI1YTZjdVJUcVl1WUFqN3p4T2RpbmE4Y25Na0NYcVBUS1B0ekhTWVE0am9hbG1GU3ZVRVo2SWo5X21DVjZCS2FfMjFIeHRyNFl2V0RRZkx0QWdRTUtGVmlLS3Y1VEY2YzNrdTJxRFVzcw?oc=5",
-        "publishedAt": "2026-12-17T05:25:16.000Z"
-      },
-      {
-        "title_ko": "오스틴 에너지, 레이디버드 호수 가로지르는 송전선 보수 공사 실시",
-        "summary_ko": "전력 공기업 오스틴 에너지가 안정적인 전력 공급을 위해 레이디버드 호수 상공을 지나는 노후 송전선 교체 작업을 진행합니다.",
-        "source": "KLBJ-AM - Austin, TX",
-        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTThVVi1lcW9Td0xNV0FYekdWZVpYV3hud3BKUkROeUZ0UU1sbjkzc21EdkZDU19jd3dwOWdSWUJKR0NUYVlCM2pNU2E5RERmZGF6T1BuUnRKTW1VaXNCd3NFWjRqWU1iOTNxLTNzSVpnc295Wm1EVFN5ZXpJZXlFMWVGNDFaU2hlODBncVRGeGQwd2tUX2R3cjRmZGdKT2pyMGIxSnBORzk3T0RuRzN3Zw?oc=5",
-        "publishedAt": "2026-12-17T16:56:30.000Z"
-      },
-      {
-        "title_ko": "오스틴 교육구, 블랙시어 초등학교 폐교 결정 미확정 공식 확인",
-        "summary_ko": "오스틴 통합교육구가 블랙시어 초교 폐교안에 대해 아직 이사회 의결이 이뤄지지 않았으며 내년 5월에 투표할 예정이라고 설명했습니다.",
-        "source": "KVUE",
-        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxNZ0FheWdjejg2ZDIwN25iLVg1NkxQVkUydC1QdGJrQjJIUXowSThTYXNrN2lsY2UtQk9kcy0xYWRjTUNGaU84VWs2bG1KSHQwQW8zVDRqSlJIUW5xUVpUM0Vqb0RMWVJPOGcxWGl3RUg0VXI0Y2JhTW1fUTBaUnBsaVpONUdCcG5BelVoVTZRMUhBR01ERzRBM2hOSXd2aEVwVU5oSEs2emJHaXpoLVRUYnVMWVdQM2NHRzVZTXlyNGRBX0FaVXJpTWFSOW5tXzVZTURLSHF3cEdLYmFnNnVtbTFZdUl2a2lwLTN4NFNkQWs2MGUzaXhfZWJ4dw?oc=5",
-        "publishedAt": "2026-12-17T03:13:17.000Z"
-      },
-      {
-        "title_ko": "삼성전자, 오스틴 및 테일러 반도체 공장에 370억 달러 추가 투자",
-        "summary_ko": "삼성전자가 텍사스주 오스틴과 테일러 파운드리 생산 라인 확충을 위해 대규모 추가 투자를 단행하기로 했습니다.",
-        "source": "Community Impact Newspaper",
-        "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOWm5MN0xQblZ1XzJscnZZZlRscXJqT0pQZEZPcnk2NVZDVWt4NUdNNW5ldkVtNXpNWHA0WDFwN0g4VVV4VV9yYVQxbUViYy00S2MxS050Y2FBS2J2d2o1ZnlUbGZIak9odjdKUWg4MkhGYmQyM0hhNjdrQllkVFZWd09IalRGd0FBOGNiNktuSkZnSjFaZmJQLURXU3VfMGtEVzVUYnJvdDB4cXE0YVBrZmZkYlhsWmt1Ymc1SXFqNXJqY291?oc=5",
-        "publishedAt": "2026-12-17T00:35:27.000Z"
-      },
-      {
-        "title_ko": "스토리텔링으로 일요일 밤의 불안감을 해소하는 오스틴의 오픈 마이크 행사",
-        "summary_ko": "오스틴에서 열리는 한 오픈 마이크 행사가 지역 주민들이 서로의 경험담과 이야기를 나누며 주말이 끝나는 불안을 해소할 수 있는 장을 제공하고 있습니다.",
-        "source": "KUT",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ1RvS29zVXFUYmZsT2pVakRQSlRSbVh1S1VsUlZHWThOOXNJMGJLS2llOW5fWW9IaFEwdzEtQUtpampNMjJxaDhRMkFweDdxUTVIcThXeWZObVlnTjNuMlAzNVZxUmR4ZEtYRlJDbFdVS0tNcE9YbUxZLUN1ZDN5RHRnU0RHbWlsVWtqLXd2LW9UUW5aR0otajk3dmI?oc=5",
-        "publishedAt": "2026-12-17T13:02:43.000Z",
-        "pinned": true
       }
     ]
   },
   "korea": {
-    "fetchedAt": 1797531315327,
+    "fetchedAt": 1797574861352,
     "articles": [
       {
-        "title_ko": "중국 상무부 \"미·중 무역 휴전 합의 연장될 것\"",
-        "summary_ko": "중국 정부가 미중 관세 전쟁 유예를 포함한 무역 휴전 합의가 계속 연장될 것이라며 양국 협상 기류를 전달했습니다.",
-        "source": "KBS 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBvVDZ6M0VyREhKZlFhMkwtZTNaekpid2NxdE50c3RMelMtS2JoN3N3dWMwTy1faHJCZ0lHQTF4WndlSk54Vlh5Q0xCa3p0MVpIdmZYSHd5ZWpxSjFYdEpVYi04ZExSUQ?oc=5",
-        "publishedAt": "2026-12-17T10:22:00.000Z"
-      },
-      {
-        "title_ko": "비 그친 뒤 강추위 시작…전국 아침 기온 영하권 강풍 동반",
-        "summary_ko": "전국에 비가 내린 후 북서쪽에서 찬 공기가 내려오면서 본격적인 겨울 추위가 시작되고 주말에는 눈이 내릴 것으로 예상됩니다.",
+        "title_ko": "이재명 대통령 국정 지지율 31%로 취임 후 최저치 기록",
+        "summary_ko": "한국갤럽 여론조사 결과 이 대통령의 국정 수행 긍정 평가가 31%로 떨어졌으며, 정당 지지도에서는 국민의힘이 민주당을 앞섰습니다.",
         "source": "한겨레",
-        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFAxdW9LcVFYVUtEbWRzLUZkN2Y0YXlXZ1pIcFJtZjZqZE14TWI1WEhmYjhDQzlXOG9IemVlSHh4SlZSMVpqb0ZDS05ELVYyQlBzeC1oT1BXLVdSdHlJbVVzdU5xVThSeFNsdE9wc0gzeUtQZw?oc=5",
-        "publishedAt": "2026-12-17T15:20:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9xemhCVC1aUFhqbzVPek5aMFhWdlNsOU5CRHJWd3dlRHFIc0c0cGM1d0Y3NERjamowdWVrRkN2cUhsZ1hoaDlEeGYyUHF5bHpzRWR1QkEtTEMtTDFPOGh6WWxPaDhlckgyc1M2VGhwMEh3ZUZV?oc=5",
+        "publishedAt": "2026-12-18T02:44:00.000Z"
       },
       {
-        "title_ko": "특검 대상 검사들, '조작기소 특검법'에 대해 헌법소원 제기",
-        "summary_ko": "쌍방울 대북송금 수사 등을 담당했던 검사들이 특검 수사의 불공정성을 주장하며 헌법재판소에 심판을 청구했습니다.",
+        "title_ko": "평택 물류창고 붕괴 사고 현장서 매몰 작업자 2명 숨진 채 발견",
+        "summary_ko": "경기도 평택의 공사 현장에서 발생한 위험물 창고 붕괴 사고로 고립됐던 작업자 2명이 밤샘 수색 끝에 숨진 상태로 구조됐습니다.",
+        "source": "연합뉴스TV",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1XMVdSZlVHeFVjNEcwaHBSMzF2OWN4bTBVajNid2s0WEFxdmdmS2kxbDZpZkZPb1FNeGJSWnBLVkQtRXRjN19ZN0VBUFNQOGNId2diQXNscGZNM3hJdGY2WGpUU2liUlU?oc=5",
+        "publishedAt": "2026-12-18T05:55:00.000Z"
+      },
+      {
+        "title_ko": "대법원, '국회 위증' 혐의 임성근 전 사단장 무죄 취지 파기환송",
+        "summary_ko": "대법원이 국회 청문회에서 거짓 증언을 한 혐의로 기소된 임성근 전 해병대 1사단장의 상고심에서 원심을 깨고 사건을 하급심으로 돌려보냈습니다.",
         "source": "경향신문",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxZDNfc0JsZmVRaURWU3JzWFBwYlV6Vy1QcFRuMDNRcHVhNTlZelFrcDlVTm53TXNFUERxN1FGTGxRSGZrX3BQTFcxQlFsR1lxalF0STZXWWZZQdIBX0FVX3lxTE1kVzN2d3p5UTY5dHBVUVc2M0wtLVVHYURQYU9uTEJ0eGFhZXN4OXdsT1pvV1JqREJGVTliR1h2X2Q1dFVfcm9rRTdzbGRETU9qMS1zNW9qeGc4Zk5YeEJv?oc=5",
-        "publishedAt": "2026-12-17T03:00:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TTjVsSGMwWTZHdkI5Y2FoNDlMYlA5elZxQUI5M0d5alliWHFHeExmb2ZQemh0ZEloM2NvUS02VzlTUTdfaG1xX20wMWUxZk5KdWFzRDhibmFIUdIBX0FVX3lxTE1nQUhuVUtTVjg4eGNjdlZGWl85NXI4V2QybWpJNGVCaFVtMTBMV0hHLVBOQ0VFY25sQXl3eDMweWlOZ0RsM2dxZXM0R3l2VXZ4SnkxN3RxVWdHRC1YSlpV?oc=5",
+        "publishedAt": "2026-12-18T02:00:00.000Z"
       },
       {
-        "title_ko": "한미 국방 수장, 전시작전통제권 전환 원론적 합의…정상회담 주목",
-        "summary_ko": "한미 양국 국방장관이 전작권 전환 추진 방향에 대해 논의했으며 최종 타결 여부는 양국 정상회담에서 가려질 것으로 보입니다.",
+        "title_ko": "주말 전국에 강추위 찾아와… 일요일 강원 지역 대설 예보",
+        "summary_ko": "토요일부터 기온이 영하권으로 급격히 떨어지는 한파가 시작되며, 일요일에는 강원도를 비롯한 전국 곳곳에 많은 눈이 내릴 전망입니다.",
+        "source": "조선일보",
+        "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMVNZWDRrM1ZsSGkyZ2F5dm03QVhWSFpmN0stOGhKMXJmMTYxOFV2Rkh2dS1vcERaMW15X3NocjZkMEROYzhHNXMteVY5SnRXYmFPdE0xa0g5MWZGWEZkaFBqZ1NIYXYtRW9TRUVtQ054eHVaT0R1UVZucHFUZEpXc1AyMm54ZjVtU3huaV9FR2VNYkJVUzJJ?oc=5",
+        "publishedAt": "2026-12-18T01:24:00.000Z"
+      },
+      {
+        "title_ko": "한국은행 지방 이전 추진에 총재 및 임직원 반발 확산",
+        "summary_ko": "정부의 한국은행 이전 계획을 두고 이창용 총재에 이어 간부진과 노조까지 국가 금융 경쟁력 약화를 우려하며 강력히 반대하고 나섰습니다.",
         "source": "한겨레",
-        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE81OTZVMnVlX1RmVFVsNW9hQWJkY1c4bDNCMmdPRTRDOHdpVEV2SnZWR3ZyNzVtcGRCX3dXZWJkam5sMjVmR18yOVduNlVIZUlTS3dUUEV5QTloaHJrMnh2U0tZRmYwYWxI?oc=5",
-        "publishedAt": "2026-12-17T12:22:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9Sc2RGOGtvM2xtLS11OXBGa2h4bXNGSG1xU19RZnZyazBTSm5ueDBCYVdoalF3MF83TTdqTlNNa3BrRFdYMWctQ1JYbGdmaFpBY2VfbDNBbEdKMnFjWVB2MjNaajhPU1U?oc=5",
+        "publishedAt": "2026-12-18T02:23:00.000Z"
       },
       {
-        "title_ko": "한준호 신임 행안부 장관 취임…\"수사기관 정치적 중립 보장\"",
-        "summary_ko": "한준호 신임 행정안전부 장관이 취임식을 갖고 경찰 등 수사기관의 공정성과 중립성을 철저히 지키겠다고 강조했습니다.",
+        "title_ko": "지난해 한국 일반정부 부채 1,427조 원… GDP 대비 53.3%",
+        "summary_ko": "기획재정부 발표에 따르면 지난해 일반정부 부채가 1,400조 원을 넘어섰으며 국가 채무 비율도 지속적인 증가세를 보이고 있습니다.",
+        "source": "KBS 뉴스",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBUYy1OMG5jRzZnYmlhX3pycHQ0SF9uTkhBa3h0Ul9CMVpxQTZUMndSYmhUSV9CUlU1OVZJM3lFTjBHX00zNXk4cGZZZ2FYVVBReHFsZTY3MU11aE0?oc=5",
+        "publishedAt": "2026-12-18T01:03:00.000Z"
+      },
+      {
+        "title_ko": "배우 정은채·제품디자이너 김충재, 3년 열애 마침표",
+        "summary_ko": "공개 연애를 이어오던 배우 정은채와 방송인 김충재가 최근 연인 관계를 정리하고 좋은 동료로 남기로 했습니다.",
+        "source": "연합뉴스TV",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBfVERJS3hsdEhWeVU2c2pLYkY1QXhWZmtib0x1YlRPSXFjbGhmWTdOUlFHZTM1SU9NS2RkLU5rTTB6UHhCM0ZrdW4yR1JxTF9ZaVM5dlB0b2hLaTVERm5UQVNCMDI0cEU?oc=5",
+        "publishedAt": "2026-12-18T04:40:00.000Z"
+      },
+      {
+        "title_ko": "한국 극장가 일본 애니 점령 속 주요 한국 영화 작품 OTT 직행",
+        "summary_ko": "올해 한국 영화 시장에서 화제작 상당수가 극장 개봉 대신 넷플릭스 등 글로벌 OTT 플랫폼을 선택하는 경향이 짙어지고 있습니다.",
+        "source": "씨네21",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE91UWk2enRHakZNLWFVYS1BMFNfN1hheFhSUTZSX24zbzBjcWZmbkhENFRXWWNfRlNIS0NHVklIVENuenFHVkZERzZad2dJeXVwNlhqTnBn?oc=5",
+        "publishedAt": "2026-12-18T05:05:00.000Z"
+      },
+      {
+        "title_ko": "두산 베어스, 외야수 정수빈과 4년 최대 44억 원 FA 계약 체결",
+        "summary_ko": "프로야구 두산 베어스가 팀의 핵심 외야수인 정수빈 선수와 대형 FA 계약을 체결하며 전력 보강에 성공했습니다.",
         "source": "MBC 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Hb3lzT3R6clN3RWxSR1dUYm41ODFMdURrcDBBc3VRV1dnaGowRTBpRkE2NlZxRHlYVHhNdW9IZjlzaFdtVXh4UEhpQk04Z3JBclQxT3VmVGRrZ3dQOTNwcnlCcC1yR2kxbUhtVUJyakV6T0tnQWFOUtIBeEFVX3lxTE83QjY2b1NFUUg1WGhYUTl4S0VCeXp4cFkza2pSeXhfb1JEbjV2RVo4d1k4UHR0UzNrZWV2NU1lRFJZWmhUYzdiOEh5bjBCNS1FRnZLN0FmZVVZYzVTQ3E1YWhEd2hjQnVtT181TUF4LTRvbmttTDlhRA?oc=5",
-        "publishedAt": "2026-12-17T01:22:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1UZGlYcUxYaktmXzYySnNBLVJ5aEF0aVU3VVFMZUpIdEFqMXIzTWVjZlprRU11eVpFekpUZjlYUGl3TXNEbDNPY3NvWmRvNXRNRU9pOS1sdXVYallrSXdwS0YxaDJEeERsQ2VJdmZDRWRDSWRSVXhB0gF3QVVfeXFMTjUzTzNDUEVNcU5Vb2p0NXA3V1p4Nm5zU3lMV0RHZFRGNzRkLXJLUEpfa2QxXzEyNVFCX0JubjBaWS1GYmpFWnZVdUVLNll6Wi1DNnI4ZXg3SW5QMzlKaWpuNW9ESmdYQlFqU1pOdXFfQTJoSVhWTVE?oc=5",
+        "publishedAt": "2026-12-18T05:27:21.000Z"
       },
       {
-        "title_ko": "우리은행·SC제일은행 잇단 해킹 피해…고객 개인정보 유출",
-        "summary_ko": "시중 주요 은행들이 외부 해킹 공격을 받아 고객들의 개인정보가 유출되는 사고가 발생해 금융 당국이 조사에 나섰습니다.",
-        "source": "KBS 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBQcWJocV95U2NiSFZBVHc5UVkzSkFhbDltV1ZpYThfUTdhVEhlUFRIcklEVDZxUjJ0enFVWUJSVzBCQkdjdlU2NTFab0ZPMGZKZXF2dVNxZGVOc0U?oc=5",
-        "publishedAt": "2026-12-17T04:48:00.000Z"
-      },
-      {
-        "title_ko": "삼성전자, 미국 텍사스 반도체 시설에 총 180조 원 대규모 투자",
-        "summary_ko": "한미 정상회담을 앞두고 삼성전자가 미국 텍사스주 파운드리 시설 투자를 전격 확대하여 첨단 팹 3곳을 신설·증설합니다.",
-        "source": "한겨레",
-        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5CamtKYnExMnNhRzVkd21zSUozYkE4c0hQUWdIQ1EzaHJyU1EwRndYY2c3dDlMVndnNk5KZEtYT3FGRWEwdW10MzhaRnZLZ1M0RW5ackp1b1I1STNMMW5FeWRRUUZZczlrMEE?oc=5",
-        "publishedAt": "2026-12-17T10:23:00.000Z"
-      },
-      {
-        "title_ko": "국내외 연구진, 블랙홀 신비 풀 중력파 신호 100건 추가 포착",
-        "summary_ko": "천문학 연구팀이 우주 시공간의 흔들림인 중력파를 대량으로 추가 검출하는 데 성공하여 우주 진화 연구에 물꼬를 텄습니다.",
-        "source": "YTN",
-        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9WRkUtZHlfd3ltVTA0RXd4eHlSOVRsSjVfUkRvMEhkLU5MV3RUZWI5bEZzMFdXMk83Tl9hNUlxNXJOcGVSV0pCNzF5VzRPYV96dlRWaERKY1YwRXctN0E?oc=5",
-        "publishedAt": "2026-12-16T22:44:00.000Z"
-      },
-      {
-        "title_ko": "마블 신작 '어벤져스: 둠스데이' 개봉 이틀 만에 100만 관객 돌파",
-        "summary_ko": "기대를 모은 헐리우드 블록버스터 '어벤져스: 둠스데이'가 흥행 몰이를 시작했으나 실관람객 평가는 극과 극으로 엇갈리고 있습니다.",
-        "source": "연합뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1McWVsWUFuSnBaRGp2UDJXZ2hJOG1WMWpWc2t4TkRtd1dpTjNyYXFyOFllOW1FbWpEQXh3ZVhEbHhneUpIRzNLSWRZdWJHczRITEFPbTRGNHkzcDDSAWBBVV95cUxPTzRRenVYbFM4a19kVzhjOWhlNHhHOWxwb1lpMkpaNEFkeXV1c2hMWnRuckhWQ2VSNTBWb01OMkZzWWh0Q0V1QkZDaUtyUWhjZXF0X2QycnhqNHlQbDNWbVM?oc=5",
-        "publishedAt": "2026-12-17T09:59:34.000Z"
-      },
-      {
-        "title_ko": "이강인, 이적 후 첫 멀티 도움 기록하며 공격 포인트 몰아치기",
-        "summary_ko": "축구 국가대표 이강인이 소속팀 경기에서 절묘한 패스로 2개의 도움을 올리며 팀 승리를 견인했습니다.",
-        "source": "KBS 뉴스",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFAxZ3ZlRWpWM2F6OGhVLWVYaVVJN2RXRHJkbzF5TWpFaXFCYVRibVJudlhvSXh5TWhHbjVjZWt0Z3NqQ0xoNVBZbjFJdWpRb3hyMXJLcE5pNU9jMzN4ZGZaT1BfR0RtUQ?oc=5",
-        "publishedAt": "2026-12-17T12:51:00.000Z"
+        "title_ko": "생선 자주 섭취할수록 우울증 위험 17% 감소 연구 결과",
+        "summary_ko": "육류 종류에 따른 건강 영향 조사 결과, 생선 위주의 식단을 유지하는 사람들이 그렇지 않은 사람들에 비해 우울증 발생 비율이 유의미하게 낮았습니다.",
+        "source": "지디넷코리아",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1UOWdrWlFCUjJ3TGFHWDNkOFFKaVNuNUhTODJENHdGMmFFVnFyMGR6ZjBLaHk5elAzeGRVVmNIWEdvN3VnMHkwRzV5SGd0NEUzVUJhLWN3?oc=5",
+        "publishedAt": "2026-12-18T01:09:32.000Z"
       }
     ]
   },
   "france": {
-    "fetchedAt": 1797531315327,
+    "fetchedAt": 1797574861352,
     "articles": [
       {
-        "title_ko": "프랑스 정계 저널리즘의 거목 서주 모아티 감독 별세",
-        "summary_ko": "수십 년간 프랑스 정계와 사회를 취재하고 다양한 다큐멘터리를 연출해 온 저널리스트 서주 모아티가 세상을 떠났습니다.",
-        "source": "Le Monde.fr",
-        "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQVkhxS3dkQWJuQklfT1FQTnlJMkN6NGhXWkhyQmo1YmJpWDdVaHFQSDJFRVBzVWVNaldrUlRsRFV5d1ItREZSQ2tyQkpDQkpLcmxRbllyN3Y3dEthejV3b2habFpyb2xwcXhGa3dBRy13a01OU1lpS0xQbmJGXzcyZVA5YnJEajl5NFpHNVdNLVltb1hzTm5lRTNKaXY1UzhoOEI5NFM2M0c0d21YZDZyU0xJUVdJUTRsZ19ZNG01Mi1oWXRnT3RfM25Ha2Q3eXhGRUpTUEVnRFZhaGJBYXZKbGF4YjZ2SGhSMjZSVExjRUIwUlRzbkdjaA?oc=5",
-        "publishedAt": "2026-12-17T16:42:03.000Z"
+        "title_ko": "마크롱 대통령, 홀로코스트 생존자 지네트 콜린카 추모식 참석",
+        "summary_ko": "마크롱 프랑스 대통령은 국립 추모 행사에서 나치 수용소의 비극을 폄하하려는 역사 왜곡 시도에 대해 강한 어조로 비판했습니다.",
+        "source": "Public Sénat",
+        "url": "https://news.google.com/rss/articles/CBMiugJBVV95cUxOaWVoY0FrWkxpaWMtTkxoM1Y2bU8yUHJLNkExMjcxd3dnM2RrbUxxQ0ZwTVBZQ25SdHR2SElyejlJRl80djN0bTdmbHpkaVhETlNGUUl6VElyMlR1VzJOSTdMZkZZVUtSYW9UOUExUVFucm5RMnYyODdFTnI1Um5zSXd0cTA5Yjg5b00xblVtLWhrSjU2SDJLbTlvN1JhdGczRHZyanVDSkFndmoyZG84YmtfVGIxQWZUUnFDTEcwa2tjdHdTbEgwS09NUElyTDdET2g0a1hFYUVrRG9hcTlxR28wX3VnWHF1OVZieDBEQTBjYXk4SWNoYU5FVk03VnVBWmxrTGt0Q2M0UjQ0RHVpZnpPelJHM1hFUXhpT0l6eFlReFdrVW5kWl9qekJudWlOY0FCOEd1RVNHZw?oc=5",
+        "publishedAt": "2026-12-17T12:32:00.000Z"
       },
       {
-        "title_ko": "멜랑숑 \"르펜 재판 향방이 2027년 대선 지형 흔들 것\"",
-        "summary_ko": "좌파 진영의 장뤽 멜랑숑 대표가 마린 르펜의 사법 리스크가 차기 프랑스 대선 표심에 미칠 영향에 대해 경계심을 표했습니다.",
-        "source": "Le HuffPost",
-        "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVGV0ZV9MTE9VN0tfS1A4MTFJc2xpcmNJYXZRMmt2akp0bmdyM1VkemNEMTAtdFQwaXZyTXp6a0g2ZU5hUVJWckFjaklMRTJ4eEFMVDNtUXNhTlVoX2tvZzJZdUV6a3A0MHg1WnpPVEJ0VTdOOW1BNzdZUlFwUlRkUFpXSWpoVnJlTW1PSHpNTXR0d0Vrd0NhejJMRE1ia1hZWGh4dEpyT2lfUmgyNTBzNGhDYjh6LVI1YWZ5cVlZTFhqS2tqWk0zUXNNMlU0OGd0MzdqUVlB?oc=5",
-        "publishedAt": "2026-12-17T11:00:13.000Z"
-      },
-      {
-        "title_ko": "프랑스 의회, 미성년자 대상 성범죄 시효 폐지 법안 통과",
-        "summary_ko": "프랑스 의회가 아동 및 청소년을 대상으로 한 성범죄의 공소시효를 완전히 폐지하는 법안을 최종 의결했습니다.",
-        "source": "20 Minutes",
-        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPN1NqVG9UeTBadC0zSFgxMXFtdVVyNzhMelV4aVpSQ1plQUU5WHI4a0h0UWtLVjBVQmJja0hna1NMQ3NZeGZ4VUg3Zld5aDU2TTBEZTlFYmFEWTg2aGdXQnNCdWZCMm8yd1ZuUXJXN0hsNHhxTUpqYkp3UWNRQTlIZ0QxN3lSX0ZhMV9MbmQzMzRRVFA0S1JWcDZlbTQtUG9mc1dIWjd3dDRtUW8tb1A2d2NoZ19Za1NP?oc=5",
-        "publishedAt": "2026-12-17T10:53:00.000Z"
-      },
-      {
-        "title_ko": "프랑스 의회, 민법상 '부부간 성관계 의무' 조항 공식 폐지",
-        "summary_ko": "프랑스 의회가 혼인 관계 내 강요된 성관계를 방지하기 위해 법적 부부간 동침 의무 해석의 근거가 되던 법 조항을 개정했습니다.",
+        "title_ko": "멜랑숑, 마린 르펜 피선거권 박탈 관련 파기원 판결에 놀라움 표명",
+        "summary_ko": "2027년 대선을 앞두고 멜랑숑 굴복하지않는프랑스 리더가 마린 르펜에 대한 법원의 사법적 판단 결과에 대해 입장을 밝혔습니다.",
         "source": "Le Parisien",
-        "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxQeWdXSlJUcHhMQXJHMnJ6ZzNmbzhDbWNKSVFQSTdmQ0d3elVjY0FqSU1YbURlcjdtWjZYMG5xejNIa2VVQWJZQUtreWU2WC1iSHE4SFl0TDl2Q2JsSjRXS0pjLWk2eXJKalRmcFI2VUhmQXFFSmNvQUZLajZNNnhJbjFvNnZPZGczRF9fY0FuX3haNTMyOXZvWFRER1lwQlZsajFHT0t0QVpvYkQ1b3JwNEt1SHdjWWNOc2pPSzh4WDJiN3ZfMUt6UXdXY2ZZSmZrOTVFSnM4SlNsQkp3WmlxNGdBT0dFSGxBUHYwN201TGQtNVlaOVRCMlROMEtBQU05akZEQWMwSmxKSzZPVWFHaHQyLUgzUzBPQVE?oc=5",
-        "publishedAt": "2026-12-17T06:46:26.000Z"
+        "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxPSnZYWHlKNWxFR3JFeEVKc1EteXRDUGJ3UXQySlBOLUdEbjRPMjE2dHB3Z2JEWTdBZ2J0UzdXRWZSclF3dGtIdnVZcFFMQVdpZkcySnVtTGpRV0tDSzVVdTlETl9lcUVOVzItdnhYb2c5LWxTWHRrZmFUYV9NWDNubEg2WEhZbEdnWUttZmdDazBYdTE4ZWZ0eWhHZEdaOFRNVzRmSHpadi1qaFk1eU1RZWEwNk84UXNGUFZuSldlMW9NZlBrOFd5cDZCWmZEekIxNGRLY3FLUlJtbTFnM0NnYjFmZUoyU3B3eVVxQ0NtR3hDWTZKR2pzNFc2cHJYUzFvbGlOQWNSOElpeFppUUtmc21vUWUwUUlheWNmMnk4RQ?oc=5",
+        "publishedAt": "2026-12-17T19:39:03.000Z"
       },
       {
-        "title_ko": "유럽중앙은행 금리 인상 감행…프랑스 경제 냉각 우려 고조",
-        "summary_ko": "ECB가 인플레이션 잡기를 이유로 기준금리를 올리자 프랑스 산업계와 경제학자들 사이에서 경기 침체 경고가 잇따르고 있습니다.",
+        "title_ko": "프랑스 의회, 미성년자 대상 성범죄 공소시효 폐지 법안 가결",
+        "summary_ko": "아동 및 청소년 보호 강화를 위해 미성년자를 대상으로 한 성범죄에 대해 시효 없이 언제든 처벌할 수 있도록 법률이 개정되었습니다.",
+        "source": "Le Figaro",
+        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOdEw0QTlkU1lzbVlZT05JWW1kVUxBQ0gwU3FpX0F0dnFuUXUzc3FBaFdHb3Byc3pXT2x2TGd4ZlFHeV84RnR0NGN4cVVSMExpZGxhaGx0cTlHSVh0WW12ZEMyQTFWQkR6VGV6WXE3N1Q2ZDZHUzM2eEsyOGhLZnBnQ1p5ZUFpNEtFRVdGV2FUb1lQbUppUkI5VlpHU25CMGpsYUFreG1Ca1pTR2RNNXk3enQ1VzF3YzBzazZwTi1zUDRISW41RnBYUFN2V0I?oc=5",
+        "publishedAt": "2026-12-17T18:11:53.000Z"
+      },
+      {
+        "title_ko": "프랑스 법원, 부부간 성관계 의무 규정 민법조항 삭제",
+        "summary_ko": "프랑스 의회가 오랜 기간 유지되어 온 배우자 간의 성적 의무 관련 조항을 공식 폐지함으로써 개인의 성적 자기결정권을 존중하기로 했습니다.",
+        "source": "BFM",
+        "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOOElvR2RlUWEzSi1oY0VnMFNWQTUwdHZtVlRSNXFpNE8tdk8wM0ZYVVpfY3RUcERURDZJX1NJWExuSTFlQ2JjTjBRTlVmMGEyRFNYbG56a1VSYWhDWWJXYWh5a2hRQkpBdXdXTmFaVVNDa0FYS0FIZG9uR3Uwa1B5ZWV2VUp2a1ZCMVpBTVBCUFJxSHFXTUdyMWNiRVJBOWRidlIzZnIzS2x3dDVnOFBsM2Q4MnNYank2T09ZTjQyVDBtUEVDLV9ocnByazN4bUw2MldGTFlEVE92azU4dU9kWk1ycWZ3WXlya3gybVNzazZ2ajBoMC1IWm5yVQ?oc=5",
+        "publishedAt": "2026-12-17T14:23:25.000Z"
+      },
+      {
+        "title_ko": "유럽중앙은행, 인플레이션 장기화 가능성 경고",
+        "summary_ko": "ECB가 유로존의 물가 상승 압력이 당초 예상보다 오래 지속될 수 있다는 경제 전망을 내놓으며 기준금리 정책 변화 가능성을 내비쳤습니다.",
+        "source": "Les Echos",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaEtjMHA0Y3dPOGZKVGVsbW5zcXhPVlBiVEJSOUFjNzQ0eHVlVWtxejctbXAwYVpFbkh0OHRlSjkzY2JFcUJTdTFxZGNOcVVNcTNlWko0MUxZVVhOS2plVjZkWnRPaXM4N185cnlPMHU1NndMNWpnN3FObndRTHVpRk0ySnE5a3JvTi1vUWNCWWMwSjhIdHpGYTBqSGh6UUVTZEROOGlUUjh5enNUVG0zbkhNUjVGdU1rcC0zX2pPaw?oc=5",
+        "publishedAt": "2026-12-17T17:47:41.000Z"
+      },
+      {
+        "title_ko": "소시에테제네랄 은행, IT 부문 700명 감원 계획 발표",
+        "summary_ko": "프랑스 주요 은행인 소시에테제네랄이 비용 절감을 위해 프랑스 내 229명을 포함해 정보기술 분야 인력 대규모 구조조정을 추진합니다.",
+        "source": "Boursorama",
+        "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObUVtb2pHd0pyYzhQVFdlcHRXVllhRWN3b0hhMzl1YWpJV1BPYUtLU19YNUl2YzI1bmZxN184MzE4MlVOUERRcUxXdGRTTG41RGhSaXlKX2hlRTZ0dzFCUjBJR2lseEdkOTdoQ2Fub3ZRTnJtcndPelZRbW9tUXlRQ09KTzVIclZHdG00SDBWQXBRc0JfMFFTY3FDanNaTWRTRlFKeEhkMVVrQjNLSzhJQW9TSzR3bmh5X3ZVR2tSTU1aSFFud3NVbVlmb2c4SXVCV2lkTlU5SVppME03TW9PaFFyOXA2b2JpOVJnLWl4Rl9vMk91b1ZVaFNtcWhfSkp4RVhkV2ZCd2tVaTloaWkxenBDc9IBmAJBVV95cUxNV2M2Xy1CdF9KUWtiZjcyaTFaZjItVnFSQXZSUEEwbDNUdndyWThLbi1DV2ZLczQ2dDdRZEM0Ml84X0oyZUZBMFpBYk1OVTJBcEFpSkYyRUc4OWpqV1pzN3E1bmI0TzBZeTBGdlgwcVhqNzZLTmNfUGQzWUxmLXlrVFFJS29LLVBicnlYZDVVTmJteE9lbzBoQnREYW9hMUplSjYxOTdwckhMZGExcksxMVc5amt4X2JqbVgtTFZXMXREQzl1aW4xN0pfZHVmRUotcENzcTFIVGxYMlR6aGVKV3JnaXA4YXYzajFtQWo0ZVk5QUdfdWY4d1M0YnI4Vm92NnZiOWpycWpiZzNJN3lJX3AyTUFrQlNh?oc=5",
+        "publishedAt": "2026-12-17T21:12:51.000Z"
+      },
+      {
+        "title_ko": "앤트로픽, 분자생물학 AI 연구 지원에 1억 달러 투입",
+        "summary_ko": "AI 스타트업 앤트로픽이 생명과학 분야의 혁신적 발견을 가속화하기 위해 연구자들에게 자금과 기술 자원을 지원하는 프로그램을 공개했습니다.",
         "source": "Le Monde.fr",
-        "url": "https://news.google.com/rss/articles/CBMivgJBVV95cUxPdlhjc1BzMXBUVWtlTFdyM2ZOOWVNTzlzV0FhZDhHcnlIeHR6dnhCZndfZXlYbEw4TXVUSDEtWmpSZ0pWbzNNckw4U2RldVU0eW10dnBNSTFUMGxwQWttTlJfRW9pZUlHWnJBVGFhaklwMHFibkdZSi1HeDBPLVZvSnNHNTVVeUpzQmlubmJUVl82X1Zab2loV2xWLURRbmJlM1BoZUYwV2g1Q3NoYkpGX3NrMHhWdDhkOFpvY2c2YVluZFU1d1o5UEoxaEl6OV93WEU4WGFheG1RRVVDWXoxRWFVY0k2cDNZdzlJOWtrdWdXVS1McDN6NWt0blNRNU1KLXdzY2FWVVR0N2pvaGxEc1hsMXR2bG1RdkNJcExRMl9hUGtSWXhrbFFnX0IzTGpQVUd4ZkdNcDkwWVVzdHc?oc=5",
-        "publishedAt": "2026-12-17T16:38:21.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxNTUF5U1N6dHFlWjV2ZVl5dEhOR2l1ek5kU0tTM2liSVR2TmFsSDNpcDFVZmY2UWFnd0lmU3Rfbmg5NUZULV9wUURzYVZLMzBjZVRlWW9qVG12MGxHYWYycHZWSlpHcWdsbkdYeWFqVHJTUjFWTmU5Mk1mU3hHX3JmaktBejN2N2RUejBhYktBOEpKN3BhZ2RmZ2NKOTh0YUItZGNYdnBRTDdMdTFCYml4eDVMQzFQdVluM1hodHh0dk95U3ZadzQ0bTJJRGU5emo4OXpNRDVqWmRvSFRHZWQ1TGdHbVEzQlV3OVdIQUNjbDB2a3VTQ01jMGdWSDE1LWE0SVlMNmRhZnZob2dMWjBUQUM4eU5yREY2cTdIVHFtTHEySlFfUFQ3aE5kUlBLTzBPZGZzSk14UXRMcVFxQ0pvbA?oc=5",
+        "publishedAt": "2026-12-18T02:14:16.000Z"
       },
       {
-        "title_ko": "EU, 틱톡에 1조 9천억 원 과징금 부과…무한 스크롤 금지 요구",
-        "summary_ko": "유럽연합이 청소년 중독을 유발하는 틱톡의 추천 알고리즘과 무한 스크롤 기능에 대해 천문학적 벌금을 부과했습니다.",
-        "source": "Selectra",
-        "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQM195Ump6bWU4Mk0ya3VZQ1pZQkFleS1xT2VqOGFweGRyMm9TSkZtTWR2ZHlIU1pfX0p4TnVwSGl3X1ViS3ZEVDEwdFVFWTVTSk5tb0ZhUlh5ZGNSbUJEa0pLLVRQYVJLd1IzeFVHMnc4N2pCb25aSlNJRGlXVE9ZWnBVcjhyM2FvTml2NUFwYTNFeXo0YTVEX3dTWkk?oc=5",
-        "publishedAt": "2026-12-17T11:53:00.000Z"
+        "title_ko": "'어벤져스: 둠스데이'와 '둔 3', 프랑스 박스오피스 정상 다툼",
+        "summary_ko": "할리우드 대형 블록버스터 신작 두 편이 연말 프랑스 극장가에서 흥행 1위 자리를 두고 치열한 경쟁을 펼치고 있습니다.",
+        "source": "AlloCiné",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1IS3FDWWEyMERsWFp6b21tM1YwcFNnc3hBSGJWSm5sWE9UZ3h3bjA1bzVmVllNQ21UaG0zWDN2U3Rsd2ROWk5UclkyTnN4QWpRTjZRLTZncnpQOE9sYXJiTVFkbTVrODMwc05hUWE2S1QzZU5nSzU3UGc5WXRHQQ?oc=5",
+        "publishedAt": "2026-12-17T16:15:00.000Z"
       },
       {
-        "title_ko": "빙게고, 신예 폴 세이사 선수 사이클 팀 합류 열렬 환영",
-        "summary_ko": "투르 드 프랑스 챔피언 요나스 빙게고가 프랑스 유망주 폴 세이사의 팀 영입 소식에 기대감을 나타냈습니다.",
-        "source": "L'Équipe",
-        "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPbGhDTDNiX3ROZFFGR2ViOG1VaUt5Qm5CYWNTN3kzZEVpeWxuNWhQTFhTRklTWVd4aDNfdHBwb1otUGVHZk93ZnRQN2tLRTZLNEwxVGdnSXJ0ZFZMcjhpOVY5TzV4ZG95a2Z1RENLRWVyN25HWFlFQ3VCcEFBQ1ZJRnhUWUlMSG5uTlNHZzMxTjRuLVU3WWt1U3ZqWDVhZWUtdzhCZW5mLXlzcEpUN1pORzN0OGlXQzRqemtUZ2VselRmcUdiaGVtck04NUNkN1FkVUxJUTJtaTBYckpVdk9oTFRxZThrblFEb2V1ekk5Qkl1dlRseVhJ?oc=5",
-        "publishedAt": "2026-12-17T16:31:24.000Z"
+        "title_ko": "AS 모나코, 컨퍼런스리그 조 1위로 16강 직행 확정",
+        "summary_ko": "프랑스 프로축구 AS 모나코가 유럽축구연맹 컨퍼런스리그 조별리그를 선두로 마치며 토너먼트 16강 무대에 우선 진출했습니다.",
+        "source": "20 Minutes",
+        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUVJRVU8wNkVKTkUwaHNaLVBjTjJxR3o5Q3E3ZFlrZThBWmROT0tRS2dFSzBDUVBxTGdxMHc2YnFyUnI2MGdOc1VlM1Q5OTc3T0pqU3MwdjNpSnJTSHZBTURSY0JPc2otQnMySkJETXJrVWdoR05qUTJpaHNlbzZQTF94TDB5SXg0RW5hQnFpa3MtQ2ZYcWV5d2EtWHVFX2JWUHE0dVdWSWpiTkRxc1c4WjVzNA?oc=5",
+        "publishedAt": "2026-12-17T20:01:00.000Z"
       },
       {
-        "title_ko": "리그1 중계권 협상 파행…상원 청문회서 방송사간 갈등 폭발",
-        "summary_ko": "프랑스 프로축구 리그1 중계권 계약을 둘러싸고 방송사들의 보증금 미납과 협상 마찰이 상원 청문회에서 도마 위에 올랐습니다.",
-        "source": "RMC Sport",
-        "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxQOW92Nml6WUpmam1MSEZtcWU2ZkotTy04TllGVk9INUM2cU1CVE03cG1YX1VIOHJDLVJZMFl3MHFNM05rT3hwX0dzSnpoVjBVWE51dV84bXpxT0MyZHFxRWFBRmxBenNMSGtZd3AwUXhjTm9yakdKRjVkamlXWkwxQ1E0MHAxRkJiMjNFbkdZalMyRk1yV3VwczlHeWNJaGt0cmt1ejktRGdSZkdISmRsWmlqaG1iMFM5c2l1ekszTmp2ZW95NXREZXNUMjF6NHEtXzJJYl9nVEtwNGFzM2Fjdk4zeVFGYXh6Qnk2al9jNFUxS0lzMGlJU0dJWVVsanlMUFZsSHJwLWhYZVUtLVJyRGJhVEEwWUFyNHQ5czhwckt1UXUxV1V1ZldHNnlCQQ?oc=5",
-        "publishedAt": "2026-12-17T14:29:36.000Z"
-      },
-      {
-        "title_ko": "크리스마스 앞두고 독감·코로나 등 호흡기 바이러스 전국 확산",
-        "summary_ko": "성탄 연휴를 앞두고 프랑스 전역에서 독감과 독감 유행이 급증하면서 의료 당국이 방역 수칙 준수를 당부했습니다.",
-        "source": "Ouest-France",
-        "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOS1hqRThxdVA3bEtRNDVFODFRN3ZXcWNvNjZfM0NuWmlaRjlSekhaa2lKOERJSktkUUhReUtvd1dFTDVvXzBnc3hrZjRVLUZxWWxDeU5OM3gzem4wMGZJRF9IcTVOZ3R3V1VZUzBJck5SLU5VemRNM1owc2FhZVN3ZTVmejFrR1luUkV4RHhzZ3otZmx1TzIwY3ZwbXRCTWpnLU16azNUWkx5akNCaDN2blNYcmtYWWJMS191VWp4WHJ2eHhFVlRvalJpaUVQSlJpYjBHZ0VRMzdYc2MxR21WQWtRY1Y3MDItdTV4bEdLUWFUaXFNeHg3bGpiZEZCYTlPUDVKeXdXUDhUT24x?oc=5",
-        "publishedAt": "2026-12-17T15:17:19.000Z"
-      },
-      {
-        "title_ko": "프랑스, 11~14세 청소년 자궁경부암(HPV) 백신 의무화 추진",
-        "summary_ko": "보건 당국이 암 예방률을 높이기 위해 중학생 연령대 청소년을 대상으로 HPV 백신 접종을 의무화하는 방안을 검토 중입니다.",
-        "source": "franceinfo",
-        "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNWko0Z2U1Q1BtdWo0TGs2TEpOdlphNmJMWm1ISkhqem8xVFhVY1dOTDVfWC0xLWF4bTMwS2RESVFZNVhPZUFHaUhIOHVhemtRZ0JNM0JQb2dYVWJ4T2VTSFg0eGd2bkhvYnZablBnU21yTlhFRmJfRTFlTXlMNl9GWkZrM2tpSVIzU3pPRm14WGJ1ZU8yUURpNElQWnh0WDh6YUZVXzBLV1lnNTA3Z1dVYXRtT3FsUV9BV0p2VGY0VHpPVE1pUGxrc3JRQXdIeGpQVzVUU3R6Y2w?oc=5",
-        "publishedAt": "2026-12-16T19:00:03.000Z"
+        "title_ko": "프랑스 보건당국, 자궁경부암 HPV 백신 의무화 논의 본격화",
+        "summary_ko": "암 예방 효과가 입증된 자궁경부암 인유두종바이러스 백신의 접종률을 높이기 위해 국가 의무 접종 지정이 검토되고 있습니다.",
+        "source": "RTL",
+        "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPRkUzQnlJdVhWMWdOTXhHSllLS1JNVlp3Q1gwR2d4Vk5NUUhoNkQyTWVhNDFLWTJvQzNKd0xJSlZSU1NyS1YyUTNWWWhyLU90VkgxNVVlQ1d2THRhRmszNW9OXzktWnlfUi1xM0VCN1FybjI0eHVZSDRhOW1ZVGgyMFg3VHgyOTMyaXoyTEtacGVMUlpKMmlRQ2lUbjVPbDg1bWF4SlM3b0R1OHFQRjZwZEtzUEpqSC0xYm1WWFVVZnZRelBmSUFhTXg4STNZQ0NVY3h2dUdFNVlkd1NWSmxFR0hITXcwOUdMN0d4VlJERDU?oc=5",
+        "publishedAt": "2026-12-17T13:30:31.000Z"
       }
     ]
   },
   "usa": {
-    "fetchedAt": 1797531315327,
+    "fetchedAt": 1797574861352,
     "articles": [
       {
-        "title_ko": "러트닉 상원 청문회 출석…엔비디아 반도체 대중 수출 규제 증언",
-        "summary_ko": "미 상원 청문회에 출석한 러트닉 지명자가 첨단 AI 반도체의 중국 유출 방지 대책 및 기술 안보 정책을 설명했습니다.",
+        "title_ko": "미 공화당, 트럼프 거부권 뒤집고 엡스타인 공개 법안 의결",
+        "summary_ko": "미국 의회 공화당원들이 트럼프 대통령의 거부권 행사를 무력화하고 엡스타인 관련 문서 공개 법안을 통과시키며 당내 균열을 드러냈습니다.",
         "source": "The New York Times",
-        "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOQXBDS1NQXy1GRGQzM3FaNzdxZkhJQ1Fqa3lSUXR1dzc0SThYa252OTdoTWFWd3VNbnYxMEQ3Wl9BVldWRmFxR3M1NlZsVi0tSTF0c0hoNHpHdVY5ZWlObkFJVFB2Wk1HdGFQOXR3aDk2RDFSalh4bTA5TVZPTDY3YjJENGdiQkE4VkhlNmdHQ3BCQQ?oc=5",
-        "publishedAt": "2026-12-17T16:46:45.000Z"
+        "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPX3dZd0c2dFJMbzZJZVdUV2JXekN1QmwyWEFsVlZRdTB5Nkp1OU9iNDZhU1VxeGJoTVozNXBQc3Bfdi05RnRDQzlxdmdOOHhhcWtMVFMzX1ZITmRmUFdHS041bHo4Q25EZjg1YkxpeF9lVTBGQUhEQjZUd3hfQUVxX0VMdGJKMHU2V2pYa085SnQ1NVplRlE?oc=5",
+        "publishedAt": "2026-12-17T22:37:50.000Z"
       },
       {
-        "title_ko": "트럼프, 엡스타인 관련 정보 공개 법안에 거부권 행사",
-        "summary_ko": "트럼프 대통령이 제프리 엡스타인 관련 기밀 문서 해제를 의무화하는 의회 법안에 대해 거부권을 행사하겠다고 밝혔습니다.",
+        "title_ko": "사형 집행 직전까지 갔던 오클라호마 리차드 글로십 재감금 면해",
+        "summary_ko": "오랜 법정 공방 끝에 억울함을 주장해 온 오클라호마주의 재소자 리차드 글로십이 감옥으로 다시 돌아가지 않게 되는 판결을 받았습니다.",
+        "source": "AP News",
+        "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQWmlSUy1ReGphQWhpVVNCYUwyZTFZMmpsODlOd2lFRWZaSGpzbmloRXUteGloWk9oVUZWVVN4RVc3MHA3dTR3ZlR1ckx5cnVfRzN0eW1fZlktMy1wVFktZ3p5ZkRrQzFOdFZ6ZmFwSTY3WjhTNVpUaURzb2Q5ckc1cTlrVVdzcDRQYzBvWmg3NXhBQWNIQXRtay1SbHVYV2x5eXRTM1V3?oc=5",
+        "publishedAt": "2026-12-18T03:13:00.000Z"
+      },
+      {
+        "title_ko": "플로리다 어린이집서 라쿤 공격으로 영아 사망하는 비극 발생",
+        "summary_ko": "플로리다의 한 보육 시설에서 애완용 라쿤이 어린 아이를 습격해 숨지는 안타까운 사고가 발생해 안전 관리 소홀 논란이 일고 있습니다.",
+        "source": "NBC News",
+        "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDBjY2hiR3hzdDdXT3haVWhkbG9VQ1haR01ESW9pNVNMMFZjVHdWX0o5NVVIc3dRXzdzNW91ODdXMnA5c2N6NlVsbWVQaUotYzVnX1gycXBMN2h3cEp4YlpmQUlYNzQ1UDRQVGQwMUNpUkhUOGxwYldwWmxLemVhZ1B2ZGJuS3dPbGVtWmtncDhKNHdONDkzZUQ3OVlseU9nN1Jka3ZGbWZGa2xDVkt4WUhYRkxrZzZITUE?oc=5",
+        "publishedAt": "2026-12-17T19:58:25.000Z"
+      },
+      {
+        "title_ko": "마이크론 실적 전망 실망감에 나스닥100 선물 지수 하락",
+        "summary_ko": "메모리 반도체 기업 마이크론의 향후 실적 가이던스가 시장 기대치에 미치지 못하면서 기술주 위주의 증시 선물이 약세를 보였습니다.",
+        "source": "CNBC",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB4SmlPYVdCTWJ5WHN3RWdPcFNlOTdUTVlCNUp4RnQzc3M3eF9LbVJSWEYwYk94Und2SlZnSHdVMFlwVXVMWkVUeDViYmx0LXdTTDgwMjNBOXctOGtOYjl1eWRXUkx2TXltRUNpVDlZT3BsbVpYRzhZ0gF8QVVfeXFMT0U0U0FlRkZWZEtLNHB5REJpdG9fdnpzN1AtTUJ0N0VpY1pRZnV4ajh6NkJJakgxaThLMWdwcE05UFBUSUtYanVRMlBKb2g1bUdvZmRJdlVrb1VUTjNWQmN2TU9hUXYyV0VKZW5BX0hYUUY2ak5BZjd4cDQwNg?oc=5",
+        "publishedAt": "2026-12-18T01:22:35.000Z"
+      },
+      {
+        "title_ko": "EU, 중독성 앱 디자인 이유로 틱톡에 20억 달러 과징금 부과",
+        "summary_ko": "유럽연합이 틱톡의 사용자 중독 유도 알고리즘과 인터페이스 구조가 청소년에게 미치는 해악을 인정해 대규모 과징금을 징수했습니다.",
         "source": "NPR",
-        "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmhVUGd3ckVaNzAySm12bHpyejAtZUVyVmxxMkRyN0VOd3ZIcy1FaWlfRjAwZF9tQktWeHFQZWlDUkZHMWdPa0ptYUlBVVVHWXdsV3R3cUYyLVpyZU9HOWs2VlVDc3JkRG5JblNNWFhhRjNMVlk1aEZZaUxIdDFwTzZqcWpmQTF1ZzMzZWRHTzNVTXc0anBFZzJudDB4OG9xNkV0YVZERXplN0IwNTRBb0FlTUlPMU1ndlQ3NERvVV9jeFNDV1pieU5fTUg?oc=5",
-        "publishedAt": "2026-12-17T12:13:24.000Z"
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE82MDQ2Q0FIQ2Zja0hpZk9KNmQ3em9yRlg4UkZmMUFaU016SV9wTVVjQ3d2cGNIMjVBSWJNY1J2eUpfNlo1djRGZk54eGgxMWd5NFJNcGptUFVxRTRkYjVPR2NMVUhvcEJIYVE?oc=5",
+        "publishedAt": "2026-12-17T22:09:22.000Z"
       },
       {
-        "title_ko": "미국 인구 성장세 급격히 둔화…17개 주 인구 감소 기록",
-        "summary_ko": "미국 인구조사국 통계 결과 저출생과 이동 인구 변화로 인해 17개 주와 워싱턴 D.C.의 인구가 감소한 것으로 나타났습니다.",
-        "source": "NPR",
-        "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNT1FaRVd1aVhYd29NZGF3R3NqYTNDX2pndDR4NVlpSWxlcUdQQVE4Skg3LVBnLUFOTi1IVFRNOGJWMlhHYldzR3c3bExtYi1hb0hrenF3T2hqcmdqTVlYYXFEQ1lmZ0w4bTJfeDhDZ05CdWdudEZiVWpQTGFjdFBmR2VpRE4?oc=5",
-        "publishedAt": "2026-12-17T16:34:58.000Z"
+        "title_ko": "팝스타 저스틴 팀버레이크, 어린 시절 성학대 피해 사실 고백",
+        "summary_ko": "유명 가수 저스틴 팀버레이크가 언론 인터뷰를 통해 아주 어린 시절 경험했던 성적 학대 아픔을 솔직하게 털어놓았습니다.",
+        "source": "The Hollywood Reporter",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdFN5MWhoWk9WN3p0V3hkc1YwdDlTUm5ocE13TDVPUVRoSFBxMURBVnZQRmczdVhpbnF2ZnZZSkdKaEVLbGtEM1RiTlR5QUFlb1AtZjZ6QmVzWUxaZHhNOUhVLVE2dTlLcEJiY3dXbTQtSTYxMDlEeENPVWgwWkVQUmwzYklXTmtNa3JPVnJnUWk1bEUzYzBhcUdTMll3YklpcFZyUERsbFJtTHp5aV9sNmttb2VpMlpPWGxfVl80Yw?oc=5",
+        "publishedAt": "2026-12-18T02:00:17.000Z"
       },
       {
-        "title_ko": "미 연방 교도소 과밀화 심각…교정국장 개혁안 제출",
-        "summary_ko": "수용 인원 초과로 위기에 봉착한 미국 연방 교도소 시스템을 개선하기 위해 연방교도국장이 시설 확충 및 제도 개선책을 발표했습니다.",
-        "source": "NPR",
-        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTjVYeHYzRFNUVmlUbzB6T045OVZIUEVydWd5ejlxcGJHZks1MlE5NmlrNTRWZ3BzX29VRlhKbHYtb1puNVRDZmROMEhMMVhSWjltRUMxQ1plcWVpRTVJUlNNTHV6ZVd0MVNOOXFIWXBHZnRCZUFKU3VGNGhwTW5BbUJTWHJCQXEta010TzV5MU5qb0VQaHRCYTZ3?oc=5",
-        "publishedAt": "2026-12-17T10:00:00.000Z"
+        "title_ko": "샌프란시스코 49어스, 차저스 완파하며 NFL 강자 입지 강화",
+        "summary_ko": "미국프로풋볼 샌프란시스코 49어스가 압도적인 전력을 과시하며 LA 차저스를 대파하고 우승 후보로서의 면모를 입증했습니다.",
+        "source": "Yahoo Sports",
+        "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOUno4eEEyT2phNU5WeFFsOHBCbWRfUHFiRzR3RkJBU015aGJIYlhhVkt6cWw3VG44WWtXSDlJLVhKZ3ZpOUEweXhFc01RbGhNWlAwWWJ0M1VJMGdvaFBPTVpWa3FkN2dXeFdDblk4NFRVb3FKVUVQTWQxTHZiaGVYd2JjbG9FZVNiQTB1TkEtVTlHVGdSdUJfMGZ0YmNzb3JrWEcxeTRyTTlkY29UVTZ4VDBiLUpwWGFCVDZ3aU5pcTdSYk56b0g1T1NzQQ?oc=5",
+        "publishedAt": "2026-12-18T03:50:00.000Z"
       },
       {
-        "title_ko": "EU, 체육계 인사 및 암호화폐 포함 제15차 대러시아 제재안 채택",
-        "summary_ko": "유럽연합이 러시아의 우크라이나 침공에 대응해 금융 자산 거래 차단과 스포츠계 인사를 포함한 추가 제재안을 승인했습니다.",
-        "source": "Reuters",
-        "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
-        "publishedAt": "2026-12-17T17:08:48.000Z"
-      },
-      {
-        "title_ko": "뉴욕증시, 기술주 반등 힘입어 상승…유가 상승에 국채금리 흔들",
-        "summary_ko": "빅테크 기업들의 실적 기대감으로 주식 시장은 오름세를 보였으나 국제 유가 상승 영향으로 채권 시장은 불안정한 흐름을 보였습니다.",
-        "source": "Bloomberg",
-        "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZklXeUI0OXFyNHNsTGVEWUV6MThNbFR0QUIyTHZmaDdtZWJvUUFUaTl0U1BSVUViMUJoWGZCZkg4RW1yZGZCSXpvVDNEbF9iUjBGR3NZdnVnR2RrZURDTThiUzg1VHUta1lmTzFHUDgwZmJLcEdyQ2VMbW9fQ2J3cnl5eFJxUHUxNkN5SEp6ZlJvQUJzNDZPTVFiMHpPSUMwcmhsdnhsdzd1bVM3U2pRWUJnbw?oc=5",
-        "publishedAt": "2026-12-17T16:51:57.000Z"
-      },
-      {
-        "title_ko": "미 의회, 2042년까지 중국산 전기차 수입 금지 법안 의결",
-        "summary_ko": "미국 의회가 자국 자동차 산업 보호와 안보 우려를 이유로 중국산 자동차의 판매를 장기간 금지하는 법안을 통과시켰습니다.",
-        "source": "BBC",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCSDVBZUVzaVE0VFM3R1AxNHFoRXNQcmQ2WTJpazRkVmVnN3hySVp5anpRVlBDSjc1V3VsbnBSNGxkQ2pwMm9TLTh1bnpfMDBmMktGZVR0OWxiZ0E?oc=5",
-        "publishedAt": "2026-12-17T16:30:26.000Z"
-      },
-      {
-        "title_ko": "HBO 드라마 시리즈 '해리 포터' 리부트 첫 시사 반응 호평 일색",
-        "summary_ko": "새롭게 제작되는 해리 포터 TV 시리즈의 초반 공개본에 대해 팬들과 평론가들이 원작 재현율과 캐스팅에 찬사를 보냈습니다.",
-        "source": "Variety",
-        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQdXB6VXpUa1kybzAtbnJYMGdkOTVWOTRCSjl3OUJ2bUZCMGZ6OURDOTgtMnk5eFlzUDl0YTZBUWlyV3JLWVcxYjlseE1KWmJmMkF0aVN4SkNnc0FKQ3V0RWRoTDZjbk0yOTgwZW9IdmJkQkdzX0lTTnlJT3N4eS1YLTNMTDVRVnhpcTB4bw?oc=5",
-        "publishedAt": "2026-12-17T15:18:00.000Z"
-      },
-      {
-        "title_ko": "BYU, 42년 만에 대학 풋볼 플레이오프(CFP) 진출 쾌거",
-        "summary_ko": "브리검 영 대학교 풋볼팀이 수십 년 만에 전미 대학 풋볼 챔피언십 플레이오프 무대에 오르며 학교 역사를 다시 썼습니다.",
-        "source": "Deseret News",
-        "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcDFjUzBaZkZSX3VPRTlqWW9rMWlUSU85NFBOR2R1QzVIWWRqVmtNVlRSOWpOcUtkMVlCblNNbTBOLUZWWXhRMFhuZEpyVllNUHZDQjVTblNTVVk5aTNCV2UtbTlmclhpUUtoaXprSGpCWXZ5TGhVeFg1eURuYllENE45V2RhUlZiWk5WM3ZKS0l3eDZvYkMwRmhUQXB1X2c1WVVPVm14QTMxWUVtSzZnTU5jNEJfMEdRb1Vj?oc=5",
-        "publishedAt": "2026-12-17T11:00:00.000Z"
-      },
-      {
-        "title_ko": "펜실베이니아주 홍역 확산세…추가 사망자 발생하며 비상",
-        "summary_ko": "펜실베이니아주에서 홍역 합병증으로 인한 사망자가 추가로 발생하는 등 집단 감염 우려가 커지자 보건 당국이 백신 접종을 독려하고 나섰습니다.",
+        "title_ko": "NASA, 수십억 화소급 고해상도 우주 관측 이미지 공개",
+        "summary_ko": "미국 항공우주국이 최첨단 망원경으로 촬영한 우주의 신비로운 전경을 디테일하게 담아낸 대용량 이미지 데이터를 일반에 선보였습니다.",
         "source": "The Guardian",
-        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNOTJVRGFLbUQ5UWs3aEFmUk1KSmtNQTcwWThoVlpieEFua1V2X3k5YlBuaUloV285YTNIMFMyQXR6YjNQazB0eHl3aUNpZ21za0hrRUVFcF9YOE5UamlnQWJyb3NZQWJETmpSQmtpM093UHNGcEM5cVoyREZtcnlkTg?oc=5",
-        "publishedAt": "2026-12-17T16:44:00.000Z"
+        "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPYkczNnJ5dTZ0VEZRVjRVZ2xLLUZXbzRTT3pYMHNxTlpOMGdjZXVNQWFFSGJvT2FBNlg2WTZBeEhpQ3NNUzFDSm1oVVVObFhjVFlMMV9wUEplSTFkTjNlX21ZS25TaFJHTWk0SVphd2Rtc1plMTBJQmlLNnhxTnZraVJvazlzMUoxWHE4UnpkU2M0ZEhzeDJDY2RBUzJHaXRLVDltMzAxQldZeEt0MXBWaG50Y0FPaU5YaUxmR0NUTDVWLW9zMEVXalZMZlhyNW1lSXlIWTZQM2g2R1E?oc=5",
+        "publishedAt": "2026-12-17T09:58:00.000Z"
+      },
+      {
+        "title_ko": "인디애나주서 홍역으로 영아 포함 2명 추가 사망",
+        "summary_ko": "미국 인디애나 지역에서 확산 중인 홍역 바이러스로 인해 어 어린아이를 포함한 사망자가 추가로 발생하며 보건 당국이 긴장하고 있습니다.",
+        "source": "ABC News - Breaking News, Latest News and Videos",
+        "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOd1RaYjJfejJxT2xwQUJXUTZvRVozeTJSN2pIWVlwT3AwbFN5d0xkWGpTZmlFMW1mYlR2S1Zub3MxYVM1aThJMnNhRFRzX05QMnplUDRFUEhIa0xhOWJGU2FPMVp3Z3VZWjFBNUxTUldpUTFTLTR6ZERUXzJlZWs1amNEZGFmS0JmZm81NV9iYkRseGhfdXFnbVRLQdIBoAFBVV95cUxORVF5YTZjTXVIaU9mWWVvcjVkTzh5REVKRmRCWlBfdmFRaEVSR0ktYjVPVVZ1azN6LTM4MGZ0U3RXUUxhR2g2T2VBcGkydF9SckE1ZDFKa0RfVGpsd1FHNktTVWJRZ0JmeGlodmV0QnVqM0Vxa1UwU2RxTmpZQ2VmVk9pYWY3THlwWkJvbGhHaHpLdUd1ZkVYVW9yY1RwemZY?oc=5",
+        "publishedAt": "2026-12-18T00:56:13.000Z"
+      },
+      {
+        "title_ko": "미 심장학회, 심혈관 질환 위험도 측정 및 예방 새 가이드라인 발표",
+        "summary_ko": "의학계가 개인별 심장병 발생 위험을 한층 정확히 평가하고 생활 습관 개선을 통해 위험을 낮출 수 있는 신규 진단 지침을 내놓았습니다.",
+        "source": "The Conversation",
+        "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPaHJyZ09DRElTa1dpNFhwLXl6SHIxMWVLR3VyNS1NVjR6TlYxOGVmY09namVLd0lhb3lZMGFuM1NOTkpEV0oyNzl2Z1BBamdYZlZPc1c0blhENDJfUkdqbW1ReWVadDZoVTJ1ZnVIXzZGaFc0QngyNHhwTS11MlhZcjJiSEltR2pCRlpRMjdJbnVNM212YW4xQkF2bHNTWXFzd015TXVNbWtXX0FGMG9BcWZzQWx6S0tfR0xzMHpKSQ?oc=5",
+        "publishedAt": "2026-12-17T23:27:42.000Z"
       }
     ]
   }
